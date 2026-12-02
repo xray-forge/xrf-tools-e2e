@@ -56,7 +56,7 @@ describe("level compile ai", () => {
               covers: "full",
               gpu: null,
               guid: "derived",
-              census: { nodes: 4, selfLinks: 0, components: 1 },
+              stats: { nodes: 4, selfLinks: 0, components: 1 },
               graph: { status: "passed" },
             },
           },

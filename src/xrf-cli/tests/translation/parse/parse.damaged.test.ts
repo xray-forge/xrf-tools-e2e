@@ -75,10 +75,10 @@ describe("translation parse meets damaged input", () => {
   // the whole document because only the piped stream is normalized, so the durations either side of
   // this are not the same text even when the run is identical.
   it("should print the same payload it would have written", () => {
-    const pipedResult = envelopeOf(piped).result as { census: unknown };
-    const writtenResult = envelopeAt(box.at("report.json")).result as { census: unknown };
+    const pipedResult = envelopeOf(piped).result as { stats: unknown };
+    const writtenResult = envelopeAt(box.at("report.json")).result as { stats: unknown };
 
-    expect(pipedResult.census).toEqual(writtenResult.census);
+    expect(pipedResult.stats).toEqual(writtenResult.stats);
   });
 
   it("should write the expected files", () => {

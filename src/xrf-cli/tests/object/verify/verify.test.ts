@@ -40,7 +40,7 @@ describe("object verify", () => {
       exitCode: 0,
       result: {
         status: "passed",
-        census: { children: 1, referenceChildren: 1, vertices: 194, verticesMatched: 194, referenceFaces: 192 },
+        stats: { children: 1, referenceChildren: 1, vertices: 194, verticesMatched: 194, referenceFaces: 192 },
       },
     });
     expect(box.json("passed.json")).toMatchSnapshot();

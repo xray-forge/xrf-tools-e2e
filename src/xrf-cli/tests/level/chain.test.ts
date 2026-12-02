@@ -113,7 +113,7 @@ describe("level chain", () => {
           detailTextures: 1,
           aiMapNodes: 221,
         },
-        refused: [],
+        findings: [],
       },
     });
     expect(build).toMatchSnapshot();
@@ -126,9 +126,9 @@ describe("level chain", () => {
         steps: [
           {
             step: "geometry",
-            run: { kind: "geometryCompiler", census: { visuals: 2, triangles: 24, sectors: 1, trees: 0 } },
+            run: { kind: "geometryCompiler", stats: { visuals: 2, triangles: 24, sectors: 1, trees: 0 } },
           },
-          { step: "light", run: { kind: "lightBaker", gpu: null, census: { charts: 1, lightmaps: 1 } } },
+          { step: "light", run: { kind: "lightBaker", gpu: null, stats: { charts: 1, lightmaps: 1 } } },
           {
             step: "details",
             run: { kind: "detailLighter", gpu: null, slots: { lit: 15, unplanted: 1, emptied: 0, untouched: 0 } },
@@ -140,7 +140,7 @@ describe("level chain", () => {
               covers: "full",
               gpu: null,
               guid: "derived",
-              census: { nodes: 221, links: 812, components: 1, oneWayNodes: 0, selfLinks: 0 },
+              stats: { nodes: 221, links: 812, components: 1, oneWayNodes: 0, selfLinks: 0 },
               graph: { status: "passed" },
             },
           },
@@ -165,7 +165,7 @@ describe("level chain", () => {
       exitCode: 0,
       result: {
         status: "passed",
-        census: {
+        stats: {
           visuals: 3,
           drawableVisuals: 2,
           sectors: 1,
@@ -175,7 +175,7 @@ describe("level chain", () => {
           layouts: { lightmapped: 1, vertexLit: 1 },
           bounds: { min: { x: -6, y: 0, z: -6 }, max: { x: 6, y: 1, z: 6 } },
         },
-        aiCensus: { nodes: 221, links: 812, components: 1 },
+        aiStats: { nodes: 221, links: 812, components: 1 },
       },
     });
     expect(verify).toMatchSnapshot();

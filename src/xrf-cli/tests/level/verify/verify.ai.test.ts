@@ -27,7 +27,7 @@ describe("level verify AI map", () => {
       exitCode: 0,
       result: {
         status: "passed",
-        aiCensus: { nodes: 5, oneWayNodes: 1, components: 2, largestComponent: 3 },
+        aiStats: { nodes: 5, oneWayNodes: 1, components: 2, largestComponent: 3 },
         checks: expect.arrayContaining([
           expect.objectContaining({
             id: "level.ai.graph",
@@ -64,7 +64,7 @@ describe("level verify AI map", () => {
     expect(envelopeAt(box.at("triangle.json"))).toMatchObject({
       exitCode: 0,
       result: {
-        aiCensus: null,
+        aiStats: null,
         checks: expect.arrayContaining([
           expect.objectContaining({ id: "level.ai.read", status: "skipped" }),
           expect.objectContaining({ id: "level.ai.links", status: "skipped" }),

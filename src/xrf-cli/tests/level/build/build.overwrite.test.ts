@@ -78,7 +78,7 @@ describe("level build overwrite", () => {
   it("should build into an empty directory", () => {
     expect(envelopeAt(box.at("first.json"))).toMatchObject({
       exitCode: 0,
-      result: { files: BUILT.map((name) => ({ name, previous: "new" })), removed: [], refused: [] },
+      result: { files: BUILT.map((name) => ({ name, previous: "new" })), removed: [], findings: [] },
     });
     expect(first).toMatchSnapshot();
   });
@@ -112,7 +112,7 @@ describe("level build overwrite", () => {
       result: {
         files: BUILT.map((name) => ({ name, previous: name === "level.game" ? "changed" : "same" })),
         removed: ["level.snd_static"],
-        refused: [],
+        findings: [],
       },
     });
     expect(forced).toMatchSnapshot();
