@@ -55,19 +55,6 @@ exports[`translation parse meets damaged input should report what it read and ch
   },
   "exitCode": 0,
   "result": {
-    "census": {
-      "entriesConflicted": 0,
-      "entriesFilled": 0,
-      "entriesInserted": 6,
-      "entriesRead": 7,
-      "entriesUnchanged": 0,
-      "filesCreated": 4,
-      "filesRead": 4,
-      "filesSkipped": 2,
-      "filesUnchanged": 0,
-      "filesUpdated": 0,
-      "placeholdersAdded": 0,
-    },
     "duration": "<duration>",
     "isDryRun": false,
     "language": "eng",
@@ -108,6 +95,19 @@ exports[`translation parse meets damaged input should report what it read and ch
       ],
       "status": "passed",
     },
+    "stats": {
+      "entriesConflicted": 0,
+      "entriesFilled": 0,
+      "entriesInserted": 6,
+      "entriesRead": 7,
+      "entriesUnchanged": 0,
+      "filesCreated": 4,
+      "filesRead": 4,
+      "filesSkipped": 2,
+      "filesUnchanged": 0,
+      "filesUpdated": 0,
+      "placeholdersAdded": 0,
+    },
   },
 }
 `;
@@ -136,8 +136,8 @@ exports[`translation parse meets damaged input should write the expected files 1
   },
   {
     "path": "report.json",
-    "sha256": "e7d47098878f7bb217992f920811c208e8f830a471da6bc69ee36ed147d779f3",
-    "size": 2202,
+    "sha256": "97fb6fb6a5b229551f650cbd97f58a89ce10eacda691ed3a9bfdcf39ca4582f5",
+    "size": 2201,
   },
   {
     "path": "sources/nested/st_items.json",

@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
-exports[`level chain should build the level's root spawn and read it back 1`] = `
+exports[`level chain should build the level's game spawn and read it back 1`] = `
 {
   "exitCode": 0,
   "stderr": [],
@@ -11,7 +11,7 @@ exports[`level chain should build the level's root spawn and read it back 1`] = 
 }
 `;
 
-exports[`level chain should build the level's root spawn and read it back 2`] = `
+exports[`level chain should build the level's game spawn and read it back 2`] = `
 {
   "exitCode": 0,
   "stderr": [],

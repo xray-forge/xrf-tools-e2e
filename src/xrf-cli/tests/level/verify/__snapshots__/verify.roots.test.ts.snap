@@ -14,13 +14,13 @@ exports[`level verify roots should preserve fixture bytes and write only the req
 [
   {
     "path": "archived.json",
-    "sha256": "a184b3d78712f25a924a663a75a18f57d8b4df12d5a8caf7589dc44dd635e075",
-    "size": 1902,
+    "sha256": "390f0b514ec70e75e62812f3b8b92d91a07b58e7bb102af9e96724597f1d3009",
+    "size": 1900,
   },
   {
     "path": "loose.json",
-    "sha256": "a184b3d78712f25a924a663a75a18f57d8b4df12d5a8caf7589dc44dd635e075",
-    "size": 1902,
+    "sha256": "390f0b514ec70e75e62812f3b8b92d91a07b58e7bb102af9e96724597f1d3009",
+    "size": 1900,
   },
   {
     "path": "packed/levels.db",

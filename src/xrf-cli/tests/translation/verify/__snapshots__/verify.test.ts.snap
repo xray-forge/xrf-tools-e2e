@@ -270,7 +270,7 @@ exports[`translation verify should report the gaps it found 1`] = `
         "status": "passed",
       },
     ],
-    "engineProblems": 0,
+    "engineFindings": 0,
     "languages": [
       {
         "checked": 2,
@@ -418,7 +418,7 @@ exports[`translation verify should write only the report 1`] = `
 [
   {
     "path": "report.json",
-    "sha256": "c3042ee6b27614d7048419452950833cefcf1c0fbc09f586c3f8506ec463fcdd",
+    "sha256": "ab68eb2a4d1b64131748874b259db26a3bb04b8355af0b5e00a5c541a5a09a41",
     "size": 8167,
   },
 ]

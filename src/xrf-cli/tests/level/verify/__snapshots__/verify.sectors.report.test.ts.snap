@@ -19,43 +19,7 @@ exports[`level verify sectors and portals should accept linked sectors and porta
   },
   "exitCode": 0,
   "result": {
-    "aiCensus": null,
-    "census": {
-      "bounds": {
-        "max": {
-          "x": 1,
-          "y": 1,
-          "z": 0,
-        },
-        "min": {
-          "x": 0,
-          "y": 0,
-          "z": 0,
-        },
-      },
-      "drawableVisuals": 1,
-      "fastpathVisuals": 1,
-      "hasSun": true,
-      "indices": 3,
-      "layouts": {
-        "positionsOnly": 2,
-      },
-      "lights": 2,
-      "modelTypes": {
-        "MT_NORMAL": 1,
-      },
-      "orphanedDrawables": 0,
-      "portals": 2,
-      "sectorPortalReferences": 4,
-      "sectorVisuals": 2,
-      "sectors": 2,
-      "shaderEntries": 4,
-      "sharedDrawables": 1,
-      "strayNormals": 0,
-      "vertices": 3,
-      "visuals": 1,
-      "widestCoordinate": 0,
-    },
+    "aiStats": null,
     "checks": [
       {
         "duration": "<duration>",
@@ -94,6 +58,42 @@ exports[`level verify sectors and portals should accept linked sectors and porta
         "status": "skipped",
       },
     ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": true,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 2,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 0,
+      "portals": 2,
+      "sectorPortalReferences": 4,
+      "sectorVisuals": 2,
+      "sectors": 2,
+      "shaderEntries": 4,
+      "sharedDrawables": 1,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
     "status": "passed",
   },
 }
@@ -121,8 +121,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
 [
   {
     "path": "invalid-sectors.json",
-    "sha256": "9ca0b57a0b16e61e7c7c8e26bdd635ae19a000e726df4b5add2d122c52274f96",
-    "size": 3508,
+    "sha256": "3d71d5cc3d052ae647ebd46549a887c7e44a5d1eefaf871648564ebd961f5183",
+    "size": 3506,
   },
   {
     "path": "invalid-sectors/level",
@@ -141,8 +141,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
   },
   {
     "path": "sectors.json",
-    "sha256": "69982a535d9bd727efe2c4ffdd123fdea5466128428785cafbbe19b783ba60c3",
-    "size": 1901,
+    "sha256": "b62c4caede5277acfc110b4bcb8d0b0e1549569321c36bbf12430339a2bdbc52",
+    "size": 1899,
   },
   {
     "path": "sectors/level",
@@ -161,8 +161,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
   },
   {
     "path": "truncated-portals.json",
-    "sha256": "56ee6047c97289e76da647649ac03e60e7e42852f04138b2f4b08d01226bb377",
-    "size": 2194,
+    "sha256": "a4341c5627a14b3ddbee19ffe4907a8ec24c8809b011683537d287118adf8b2e",
+    "size": 2192,
   },
   {
     "path": "truncated-portals/level",
@@ -230,43 +230,7 @@ exports[`level verify sectors and portals should reject a partial portal record 
   },
   "exitCode": 3,
   "result": {
-    "aiCensus": null,
-    "census": {
-      "bounds": {
-        "max": {
-          "x": 1,
-          "y": 1,
-          "z": 0,
-        },
-        "min": {
-          "x": 0,
-          "y": 0,
-          "z": 0,
-        },
-      },
-      "drawableVisuals": 1,
-      "fastpathVisuals": 1,
-      "hasSun": false,
-      "indices": 3,
-      "layouts": {
-        "positionsOnly": 2,
-      },
-      "lights": 0,
-      "modelTypes": {
-        "MT_NORMAL": 1,
-      },
-      "orphanedDrawables": 0,
-      "portals": 0,
-      "sectorPortalReferences": 0,
-      "sectorVisuals": 0,
-      "sectors": 0,
-      "shaderEntries": 0,
-      "sharedDrawables": 0,
-      "strayNormals": 0,
-      "vertices": 3,
-      "visuals": 1,
-      "widestCoordinate": 0,
-    },
+    "aiStats": null,
     "checks": [
       {
         "duration": "<duration>",
@@ -312,6 +276,42 @@ exports[`level verify sectors and portals should reject a partial portal record 
         "status": "skipped",
       },
     ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 0,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 0,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
     "status": "failed",
   },
 }
@@ -336,43 +336,7 @@ exports[`level verify sectors and portals should report invalid roots, portal re
   },
   "exitCode": 3,
   "result": {
-    "aiCensus": null,
-    "census": {
-      "bounds": {
-        "max": {
-          "x": 1,
-          "y": 1,
-          "z": 0,
-        },
-        "min": {
-          "x": 0,
-          "y": 0,
-          "z": 0,
-        },
-      },
-      "drawableVisuals": 1,
-      "fastpathVisuals": 1,
-      "hasSun": true,
-      "indices": 3,
-      "layouts": {
-        "positionsOnly": 2,
-      },
-      "lights": 2,
-      "modelTypes": {
-        "MT_NORMAL": 1,
-      },
-      "orphanedDrawables": 0,
-      "portals": 2,
-      "sectorPortalReferences": 4,
-      "sectorVisuals": 2,
-      "sectors": 2,
-      "shaderEntries": 4,
-      "sharedDrawables": 0,
-      "strayNormals": 0,
-      "vertices": 3,
-      "visuals": 1,
-      "widestCoordinate": 0,
-    },
+    "aiStats": null,
     "checks": [
       {
         "duration": "<duration>",
@@ -449,6 +413,42 @@ exports[`level verify sectors and portals should report invalid roots, portal re
         "status": "skipped",
       },
     ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": true,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 2,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 0,
+      "portals": 2,
+      "sectorPortalReferences": 4,
+      "sectorVisuals": 2,
+      "sectors": 2,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
     "status": "failed",
   },
 }

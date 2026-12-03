@@ -9,7 +9,7 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
 /**
  * Every compiler of the chain on one level: a Level Editor scene built with `level build`, compiled with
- * `level compile` by every step, checked with `level verify`, and its root spawn built with `spawn build`.
+ * `level compile` by every step, checked with `level verify`, and its game spawn built with `spawn build`.
  *
  * `levels/chain` is a synthetic scene and the game data beside it: a 12 m ground under a lightmapped compiler shader,
  * two metre boxes under a vertex-lit one, a point light, a grid of 2 m detail slots planting one grass object (one slot
@@ -181,14 +181,14 @@ describe("level chain", () => {
     expect(verify).toMatchSnapshot();
   });
 
-  it("should build the level's root spawn and read it back", () => {
+  it("should build the level's game spawn and read it back", () => {
     expect(envelopeAt(box.at("spawn.json"))).toMatchObject({
       exitCode: 0,
       result: { levels: ["chain"], objects: 1, artefactPoints: 0, patrols: 0, report: { status: "passed" } },
     });
     expect(envelopeAt(box.at("spawn-info.json"))).toMatchObject({
       exitCode: 0,
-      result: { kind: "root", levels: 1, objects: 1, graph: { vertices: 2, edges: 2 } },
+      result: { kind: "game", levels: 1, objects: 1, graph: { vertices: 2, edges: 2 } },
     });
     expect(envelopeAt(box.at("spawn-verify.json"))).toMatchObject({ exitCode: 0 });
     // Its GUIDs are not recorded: they hash the level's AI map, whose covers are traced.

@@ -20,6 +20,14 @@ exports[`level decompile should decompile the compiled level into a scene, its o
   "exitCode": 0,
   "result": {
     "destination": "<sandbox>/scene/rawdata/levels/chain.level",
+    "findings": [
+      {
+        "file": "level.details",
+        "object": "detail object 0",
+        "reason": "No library detail object draws its 8 vertices and 4 triangles; the level keeps only its place in the atlas, not its texture, so its corners plant nothing",
+      },
+    ],
+    "gameSpawn": null,
     "geometry": {
       "breakables": 0,
       "breakablesWithoutPart": 0,
@@ -71,15 +79,7 @@ exports[`level decompile should decompile the compiled level into a scene, its o
       "aiMapSettings",
     ],
     "objectsRoot": "<sandbox>/scene/rawdata/objects",
-    "refused": [
-      {
-        "file": "level.details",
-        "object": "detail object 0",
-        "reason": "No library detail object draws its 8 vertices and 4 triangles; the level keeps only its place in the atlas, not its texture, so its corners plant nothing",
-      },
-    ],
     "removed": [],
-    "rootSpawn": null,
     "sidecar": "<sandbox>/scene/rawdata/levels/chain.level.xrf.json",
     "source": "<sandbox>/gamedata/levels/chain",
     "sources": [

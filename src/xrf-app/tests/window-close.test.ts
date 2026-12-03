@@ -22,7 +22,7 @@ async function isWindowOpen(): Promise<boolean> {
 // Closing ends the application and the session with it, so this spec file holds this one test.
 describe("window close", () => {
   it("closes on one click of the caption's close button, logging no error on the way out", async () => {
-    await $('[data-testid="tool-launcher-catalog"]').waitForExist({ timeout: 10_000 });
+    await $('[data-testid="home-catalog"]').waitForExist({ timeout: 10_000 });
     await $('button[aria-label="Close"]').click();
 
     // One click: the page approves and the window goes, without being asked a second time.

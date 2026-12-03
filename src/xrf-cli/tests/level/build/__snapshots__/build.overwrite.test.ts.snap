@@ -45,13 +45,13 @@ exports[`level build overwrite should write the build's files and only the reque
 [
   {
     "path": "first.json",
-    "sha256": "d6be006c6f5d645d3c413e0e9abcf56ccc4cfc4e34ef7a50ca87582a23e1aa69",
-    "size": 1871,
+    "sha256": "df4c1e73855f494d3f59bd4d3d1a6300366c6ee31b303ad608a2ab7607af0438",
+    "size": 1872,
   },
   {
     "path": "forced.json",
-    "sha256": "e1742b4cb496e27509ec26cb56609824e2dfd80be2cf4ef8b37506a2bdc8de7e",
-    "size": 1913,
+    "sha256": "70dd20ffd3a7172a9bb6adde8d1b28b72a1d2d080b875e8674575c9443801a3e",
+    "size": 1914,
   },
   {
     "path": "gamedata/levels/chain/build.aimap",

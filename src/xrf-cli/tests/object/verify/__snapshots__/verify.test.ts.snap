@@ -19,17 +19,6 @@ exports[`object verify should fail an object against another model with exit 3, 
   },
   "exitCode": 3,
   "result": {
-    "census": {
-      "children": 1,
-      "faces": 192,
-      "facesMatched": 0,
-      "referenceChildren": 1,
-      "referenceFaces": 44,
-      "referenceFlatFaces": 0,
-      "vertices": 194,
-      "verticesMatched": 0,
-      "verticesNormalOnly": 0,
-    },
     "checks": [
       {
         "duration": "<duration>",
@@ -107,6 +96,17 @@ exports[`object verify should fail an object against another model with exit 3, 
         "status": "failed",
       },
     ],
+    "stats": {
+      "children": 1,
+      "faces": 192,
+      "facesMatched": 0,
+      "referenceChildren": 1,
+      "referenceFaces": 44,
+      "referenceFlatFaces": 0,
+      "vertices": 194,
+      "verticesMatched": 0,
+      "verticesNormalOnly": 0,
+    },
     "status": "failed",
   },
 }
@@ -147,17 +147,6 @@ exports[`object verify should pass an object against the OGF it was decompiled f
   },
   "exitCode": 0,
   "result": {
-    "census": {
-      "children": 1,
-      "faces": 192,
-      "facesMatched": 192,
-      "referenceChildren": 1,
-      "referenceFaces": 192,
-      "referenceFlatFaces": 0,
-      "vertices": 194,
-      "verticesMatched": 194,
-      "verticesNormalOnly": 0,
-    },
     "checks": [
       {
         "duration": "<duration>",
@@ -184,6 +173,17 @@ exports[`object verify should pass an object against the OGF it was decompiled f
         "status": "passed",
       },
     ],
+    "stats": {
+      "children": 1,
+      "faces": 192,
+      "facesMatched": 192,
+      "referenceChildren": 1,
+      "referenceFaces": 192,
+      "referenceFlatFaces": 0,
+      "vertices": 194,
+      "verticesMatched": 194,
+      "verticesNormalOnly": 0,
+    },
     "status": "passed",
   },
 }

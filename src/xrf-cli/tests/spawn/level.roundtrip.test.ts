@@ -6,7 +6,7 @@ import { ENGINE_MATERIALS, writeGameMaterials } from "#/xrf-cli/test/game-materi
 import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
 /**
- * Every spawn command over a level's spawn list rather than a root spawn. The suite commits no spawn list, so one is
+ * Every spawn command over a level's spawn list rather than a game spawn. The suite commits no spawn list, so one is
  * made the way a level gets its own: `level build` of the `levels/chain` scene, whose actor it writes into
  * `level.spawn`. That list is then read, checked, unpacked and packed back, repacked in one step, and re-unpacked.
  */

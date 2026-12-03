@@ -24,7 +24,7 @@ async function readViolations(): Promise<Array<ICspViolation>> {
 
 describe("content security policy", () => {
   before(async () => {
-    await $('[data-testid="tool-launcher-catalog"]').waitForExist({ timeout: 10_000 });
+    await $('[data-testid="home-catalog"]').waitForExist({ timeout: 10_000 });
 
     // Installed once the page is up: the tools open in this one document, so the listener sees each of them load.
     await browser.execute((): void => {
@@ -40,17 +40,17 @@ describe("content security policy", () => {
   it("opens every ready tool without a violation", async () => {
     // Every ready tool is a control named after itself; the list's own name is not a tool.
     const labels: Array<string> = (
-      await $$('[data-testid="tool-launcher-catalog"] [aria-label]').map((it) => it.getAttribute("aria-label"))
+      await $$('[data-testid="home-catalog"] [aria-label]').map((it) => it.getAttribute("aria-label"))
     ).filter((label: Nullable<string>): label is string => label !== null && label !== "Tools");
 
     // A floor that a catalog that stopped naming its tools would fall through, not their count.
     await expect(labels.length).toBeGreaterThan(20);
 
     for (const label of labels) {
-      await $(`[data-testid="tool-launcher-catalog"] [aria-label="${label}"]`).click();
+      await $(`[data-testid="home-catalog"] [aria-label="${label}"]`).click();
       await expect($('[data-testid="editor-toolbar"]')).toHaveText(expect.stringContaining(label));
       await closeTool();
-      await $('[data-testid="tool-launcher-catalog"]').waitForDisplayed({ timeout: 10_000 });
+      await $('[data-testid="home-catalog"]').waitForDisplayed({ timeout: 10_000 });
     }
 
     await expect(await readViolations()).toEqual([]);

@@ -699,7 +699,7 @@ exports[`docs generate should render level.md 1`] = `
   "| \`--game-materials <game-materials>\` |  |  | Game material library naming the collision materials; gamemtl.xr in the level's gamedata by default |",
   "| \`--compiler-shaders <compiler-shaders>\` |  |  | Compiler shader library inferred compiler shaders are chosen from; shaders_xrlc.xr in the level's gamedata by default |",
   "| \`--library <library>...\` |  |  | Object library root, such as an SDK's rawdata/objects: its objects found placed in the static geometry and its trees found as tree models are placed by reference and copied beside the objects, the level's detail models are looked up among its objects, and its surfaces' pairings of engine and compiler shaders break ties between compiler shaders that fit; repeatable |",
-  "| \`--spawn <spawn>\` |  |  | Root spawn whose objects on the level replace level.spawn's entities, read from spawns/&lt;spawn&gt;.spawn beside the level's levels directory; all.spawn by default where it exists |",
+  "| \`--spawn <spawn>\` |  |  | Game spawn whose objects on the level replace level.spawn's entities, read from spawns/&lt;spawn&gt;.spawn beside the level's levels directory; all.spawn by default where it exists |",
   "| \`-f, --force\` |  |  | Overwrite an existing .level, its parts, its sidecar, its objects and textures, and remove the parts and objects of the level's own an earlier decompile wrote that this one does not; without it, the scene or the level's objects already there are refused before the level is read |",
   "| \`--refuse-links\` |  |  | Refuse to write through links or junctions already below the destination, instead of following them |",
   "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
@@ -1329,7 +1329,7 @@ exports[`docs generate should render spawn.md 1`] = `
   "",
   "## \`xrf-cli spawn build\`",
   "",
-  "Build a root spawn from a gamedata root's levels, as SDK 0.7's xrAI -s does: each level's level.ai, level.spawn and level.game into one spawn with the game graph, its cross tables, the entities, artefact points and patrols. The same levels give the same file",
+  "Build a game spawn from a gamedata root's levels, as SDK 0.7's xrAI -s does: each level's level.ai, level.spawn and level.game into one spawn with the game graph, its cross tables, the entities, artefact points and patrols. The same levels give the same file",
   "",
   "\`\`\`txt",
   "xrf-cli spawn build [OPTIONS] <path>",
@@ -1361,7 +1361,7 @@ exports[`docs generate should render spawn.md 1`] = `
   "",
   "| Option | Required | Default | Description |",
   "| ------ | -------- | ------- | ----------- |",
-  "| \`<path>\` | yes |  | Path to a root spawn such as all.spawn, or to a level's level.spawn |",
+  "| \`<path>\` | yes |  | Path to a game spawn such as all.spawn, or to a level's level.spawn |",
   "| \`-s, --silent\` |  |  | Turn off logging |",
   "| \`-v, --verbose\` |  |  | Turn on verbose logging |",
   "| \`--json\` |  |  | Write the run's JSON report to stdout, moving human output to stderr |",
@@ -1867,7 +1867,7 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/level.md",
-    "sha256": "09c3112ee5d9404ea85053b1bcf7e9ecbce02475e874323a3638f0e15ed6bba1",
+    "sha256": "b52964a64208a8fc49fafe1aaa2a3c28504a9a9099aed79e065c9e9aecb6f795",
     "size": 14893,
   },
   {
@@ -1897,7 +1897,7 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/spawn.md",
-    "sha256": "12c42183b08e4cb2592c3e4e3e90eece49f30e57f4487dac1636d4fe84b1865a",
+    "sha256": "8f6ffd51454b3b01f4d8b91b0426eb6b9a11cd27a7066db0d8aaa0370e02e535",
     "size": 6107,
   },
   {
@@ -1962,7 +1962,7 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/level.md",
-    "sha256": "09c3112ee5d9404ea85053b1bcf7e9ecbce02475e874323a3638f0e15ed6bba1",
+    "sha256": "b52964a64208a8fc49fafe1aaa2a3c28504a9a9099aed79e065c9e9aecb6f795",
     "size": 14893,
   },
   {
@@ -1997,7 +1997,7 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/spawn.md",
-    "sha256": "12c42183b08e4cb2592c3e4e3e90eece49f30e57f4487dac1636d4fe84b1865a",
+    "sha256": "8f6ffd51454b3b01f4d8b91b0426eb6b9a11cd27a7066db0d8aaa0370e02e535",
     "size": 6107,
   },
   {

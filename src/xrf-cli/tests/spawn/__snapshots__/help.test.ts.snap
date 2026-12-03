@@ -6,7 +6,7 @@ exports[`spawn command help should keep each leaf command's help stable 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Build a root spawn from a gamedata root's levels, as SDK 0.7's xrAI -s does: each level's level.ai, level.spawn and level.game into one spawn with the game graph, its cross tables, the entities, artefact points and patrols. The same levels give the same file",
+      "Build a game spawn from a gamedata root's levels, as SDK 0.7's xrAI -s does: each level's level.ai, level.spawn and level.game into one spawn with the game graph, its cross tables, the entities, artefact points and patrols. The same levels give the same file",
       "",
       "Usage: xrf-cli spawn build [OPTIONS] <path>",
       "",
@@ -38,7 +38,7 @@ exports[`spawn command help should keep each leaf command's help stable 1`] = `
       "Usage: xrf-cli spawn info [OPTIONS] <path>",
       "",
       "Arguments:",
-      "  <path>  Path to a root spawn such as all.spawn, or to a level's level.spawn",
+      "  <path>  Path to a game spawn such as all.spawn, or to a level's level.spawn",
       "",
       "Options:",
       "  -s, --silent         Turn off logging",

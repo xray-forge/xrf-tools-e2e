@@ -95,7 +95,28 @@ exports[`dialog info should report the census and checks it found 1`] = `
   },
   "exitCode": 0,
   "result": {
-    "census": {
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "dialog.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "zat_b30_test_owl_about_stash#1: unknown element 'go_back'",
+            "ruleId": "dialog.unknown-element",
+            "severity": "warning",
+            "subject": "configs\\gameplay\\dialogs_zaton.xml",
+          },
+        ],
+        "id": "dialog.schema",
+        "status": "passed",
+      },
+    ],
+    "stats": {
       "archivedFiles": 0,
       "dialogElements": {
         "dont_has_info": 1,
@@ -131,27 +152,6 @@ exports[`dialog info should report the census and checks it found 1`] = `
       "phrasesWithoutText": 2,
       "unreadableFiles": 0,
     },
-    "checks": [
-      {
-        "duration": "<duration>",
-        "findings": [],
-        "id": "dialog.read",
-        "status": "passed",
-      },
-      {
-        "duration": "<duration>",
-        "findings": [
-          {
-            "message": "zat_b30_test_owl_about_stash#1: unknown element 'go_back'",
-            "ruleId": "dialog.unknown-element",
-            "severity": "warning",
-            "subject": "configs\\gameplay\\dialogs_zaton.xml",
-          },
-        ],
-        "id": "dialog.schema",
-        "status": "passed",
-      },
-    ],
     "status": "passed",
   },
 }
@@ -200,8 +200,8 @@ exports[`dialog info should write only the report 1`] = `
 [
   {
     "path": "report.json",
-    "sha256": "0810133c8707604645fae8a28f0d40f4e300fc3213ae764b91c655780079a84e",
-    "size": 1718,
+    "sha256": "4a690f737c12638540c1adc37bbe1660b8d4bd7b8c82a363f958f27adc81ba55",
+    "size": 1717,
   },
 ]
 `;
