@@ -46,8 +46,8 @@ npm run editor:refresh
 npm run e2e:editor
 ```
 
-| Command                            | Purpose                                                                            |
-| ---------------------------------- | ---------------------------------------------------------------------------------- |
-| `npm run editor:download`          | Download and unpack the current nightly development editor archive.                |
-| `npm run editor:refresh -- [path]` | Copy a local build's `xrf-editor.exe` and `resources/` to the ignored target path. |
-| `npm run e2e:editor`               | Run the editor specs against the target executable.                                |
+| Command                            | Purpose                                                                      |
+| ---------------------------------- | ---------------------------------------------------------------------------- |
+| `npm run editor:download`          | Download and unpack the current nightly development editor archive.          |
+| `npm run editor:refresh -- [path]` | Copy a local build's `xrf-editor.exe` and `bin/` to the ignored target path. |
+| `npm run e2e:editor`               | Run the editor specs against the target executable.                          |

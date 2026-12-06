@@ -10,7 +10,8 @@ if (process.platform !== "win32") {
   process.exit(1);
 }
 
-// The application ships as an archive of one `xrf-editor/` folder: the executable and the resources beside it.
+// The application ships as an install's top level, unpacked into its own folder: the executable beside `bin/`,
+// `gamedata/` and `licenses/`.
 const ASSET_NAME = "xrf-editor-dev-windows-x64.zip";
 const TARGET = path.resolve(PROJECT_ROOT, "target");
 const DESTINATION = path.resolve(TARGET, "xrf-editor");
@@ -33,12 +34,13 @@ try {
   await fs.mkdir(TARGET, { recursive: true });
   await fs.writeFile(DOWNLOAD, contents);
   await fs.rm(DESTINATION, { recursive: true, force: true });
+  await fs.mkdir(DESTINATION, { recursive: true });
   // Windows' own tar reads the archive as the zip it is.
   cp.execFileSync(path.join(process.env.SystemRoot ?? "C:\\Windows", "System32", "tar.exe"), [
     "-xf",
     DOWNLOAD,
     "-C",
-    TARGET,
+    DESTINATION,
   ]);
 
   console.log(`Downloaded ${URL}\n  unpacked to ${DESTINATION}`);

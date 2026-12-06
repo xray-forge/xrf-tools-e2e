@@ -11,7 +11,7 @@ if (process.platform !== "win32" && process.platform !== "linux") {
 }
 
 const WINDOWS = process.platform === "win32";
-// The CLI ships as an archive of one `xrf-cli/` folder: the executable beside its licence notices.
+// The CLI ships as an install's top level: the executable beside a `licenses/` folder of notices.
 const ASSET_NAME = WINDOWS ? "xrf-cli-dev-windows-x64.zip" : "xrf-cli-dev-linux-x64.tar.gz";
 const EXECUTABLE_NAME = WINDOWS ? "xrf-cli.exe" : "xrf-cli";
 const TARGET = path.resolve(PROJECT_ROOT, "target");
@@ -41,7 +41,7 @@ try {
   await fs.mkdir(UNPACKED, { recursive: true });
   cp.execFileSync(TAR, ["-xf", DOWNLOAD, "-C", UNPACKED]);
   await fs.rm(DESTINATION, { force: true });
-  await fs.rename(path.join(UNPACKED, "xrf-cli", EXECUTABLE_NAME), DESTINATION);
+  await fs.rename(path.join(UNPACKED, EXECUTABLE_NAME), DESTINATION);
 
   if (!WINDOWS) {
     await fs.chmod(DESTINATION, 0o755);
