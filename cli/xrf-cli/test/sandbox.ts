@@ -33,6 +33,15 @@ export interface ManifestFile {
   sha256: string;
 }
 
+/**
+ * A file the manifest records by its path alone, because its content differs between correct runs on different
+ * machines.
+ */
+export interface VaryingManifestFile {
+  path: string;
+  varies: true;
+}
+
 export interface RunOptions {
   /**
    * Exit code the command is expected to answer with.
@@ -53,6 +62,15 @@ export interface ManifestOptions {
    * Never for a game asset, whose exact bytes are the thing under test.
    */
   normalized?: Array<string>;
+  /**
+   * Sandbox-relative paths recorded by path alone, taking precedence over `normalized`.
+   *
+   * @remarks
+   * For output whose bytes depend on the machine, such as a BC7 texture, which the encoder writes with whichever SIMD
+   * kernel the CPU supports, and the report measuring it. The test checks such content by what every machine must
+   * agree on, its quality within a bound, never by its bytes.
+   */
+  varying?: Array<string>;
 }
 
 /**
@@ -352,14 +370,21 @@ export class Sandbox {
    * Catches the class of change that output alone misses: a command that starts writing an extra
    * file, or stops writing one, while saying exactly the same thing.
    *
-   * @param options - Paths recorded by normalized content instead of raw bytes.
+   * @param options - Paths recorded by normalized content instead of raw bytes, or by path alone.
    * @returns One entry per file, in stable path order.
    */
-  public manifest(options: ManifestOptions = {}): Array<ManifestFile> {
+  public manifest(options?: Omit<ManifestOptions, "varying">): Array<ManifestFile>;
+  public manifest(options: ManifestOptions): Array<ManifestFile | VaryingManifestFile>;
+  public manifest(options: ManifestOptions = {}): Array<ManifestFile | VaryingManifestFile> {
     const normalized: Array<string> = options.normalized ?? [];
+    const varying: Array<string> = options.varying ?? [];
 
     return collectFiles(this.root).map((relative) => {
       const absolute: string = this.at(relative);
+
+      if (varying.includes(relative)) {
+        return { path: relative, varies: true };
+      }
 
       if (normalized.includes(relative)) {
         // Normalizing can change how many digits a timing had, so the file's own size is as

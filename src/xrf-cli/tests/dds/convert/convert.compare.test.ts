@@ -1,5 +1,6 @@
 import { beforeAll, describe, expect, it } from "@jest/globals";
 
+import { BC7_QUALITY_MATCHERS, expectBc7Quality, type IEncodedQuality } from "#/xrf-cli/test/bc7";
 import { gamedata } from "#/xrf-cli/test/constants";
 import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
@@ -29,8 +30,15 @@ describe("dds convert comparison", () => {
     expect(compared).toMatchSnapshot();
   });
 
+  // BC7, weighed last, depends on the SIMD kernel the CPU runs: its error is recorded by type and checked
+  // against the quality every machine reaches.
   it("should report every candidate against the same levels", () => {
-    expect(box.json("compared.json")).toMatchSnapshot();
+    const report = box.json("compared.json") as {
+      result: { candidates: [IEncodedQuality, IEncodedQuality, IEncodedQuality, IEncodedQuality] };
+    };
+
+    expect(report).toMatchSnapshot({ result: { candidates: [{}, {}, {}, BC7_QUALITY_MATCHERS] } });
+    expectBc7Quality(report.result.candidates[3]);
   });
 
   // Four alternatives, and the written one is not among them: a format reported twice would make a
@@ -43,6 +51,6 @@ describe("dds convert comparison", () => {
   });
 
   it("should write the expected files", () => {
-    expect(box.manifest({ normalized: ["compared.json"] })).toMatchSnapshot();
+    expect(box.manifest({ varying: ["compared.json"] })).toMatchSnapshot();
   });
 });

@@ -112,12 +112,7 @@ exports[`dds convert comparison should report every candidate against the same l
         "psnr": null,
       },
       {
-        "channelRmse": [
-          0.7444865706688402,
-          1.0058119679362292,
-          0.746206225160813,
-          1.5869954906993278,
-        ],
+        "channelRmse": Any<Array>,
         "compatibility": [
           {
             "renderer": "DX9",
@@ -136,7 +131,7 @@ exports[`dds convert comparison should report every candidate against the same l
         "fileBytes": 22052,
         "format": "BC7",
         "gpuBytes": 21904,
-        "psnr": 47.48501049450951,
+        "psnr": Any<Number>,
       },
     ],
     "destination": "<sandbox>/compared.dds",
@@ -184,8 +179,7 @@ exports[`dds convert comparison should write the expected files 1`] = `
   },
   {
     "path": "compared.json",
-    "sha256": "c26b5bfa22109d56fd48ed01b3f15c7db6ddc4aa4109f6a385d62aa25adb18d3",
-    "size": 3559,
+    "varies": true,
   },
 ]
 `;

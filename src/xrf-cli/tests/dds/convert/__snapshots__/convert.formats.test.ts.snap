@@ -94,6 +94,31 @@ exports[`dds convert formats should report what the format cost 1`] = `
 }
 `;
 
+exports[`dds convert formats should write BC7 as faithfully on every machine 1`] = `
+{
+  "channelRmse": Any<Array>,
+  "compatibility": [
+    {
+      "renderer": "DX9",
+      "support": "unsupported",
+    },
+    {
+      "renderer": "DX11",
+      "support": "supported",
+    },
+    {
+      "renderer": "GL",
+      "support": "unverified",
+    },
+  ],
+  "encodeDuration": "<duration>",
+  "fileBytes": 22052,
+  "format": "BC7",
+  "gpuBytes": 21904,
+  "psnr": Any<Number>,
+}
+`;
+
 exports[`dds convert formats should write only the base level when a chain is refused 1`] = `
 {
   "exitCode": 0,
@@ -138,13 +163,11 @@ exports[`dds convert formats should write the expected files 1`] = `
   },
   {
     "path": "bc7.dds",
-    "sha256": "b85851a55a9225e2e3f5fb3afd39be9de72b20351dc61bd2c69b438e6282c416",
-    "size": 22052,
+    "varies": true,
   },
   {
     "path": "bc7.json",
-    "sha256": "c38a09bfc5034b34958f9876589c385e35cf4c1f82cb6a27abb2c4c26728c42d",
-    "size": 1086,
+    "varies": true,
   },
   {
     "path": "flat.dds",

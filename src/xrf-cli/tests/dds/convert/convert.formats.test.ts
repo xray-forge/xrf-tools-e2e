@@ -1,6 +1,7 @@
 import { beforeAll, describe, expect, it } from "@jest/globals";
 
 import type { Nullable } from "#/types";
+import { BC7_QUALITY_MATCHERS, expectBc7Quality, type IEncodedQuality } from "#/xrf-cli/test/bc7";
 import { gamedata } from "#/xrf-cli/test/constants";
 import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
@@ -132,12 +133,22 @@ describe("dds convert formats", () => {
     expect(described.metadataSize).toBe(header);
   });
 
+  // BC7's bytes depend on the SIMD kernel the CPU runs, so its report is judged by everything else it
+  // says and by a quality every machine reaches; the manifest below records the texture by name.
+  it("should write BC7 as faithfully on every machine", () => {
+    const written = (box.json("bc7.json") as { result: { written: IEncodedQuality } }).result.written;
+
+    expect(written).toMatchSnapshot(BC7_QUALITY_MATCHERS);
+    expectBc7Quality(written);
+  });
+
   // Every report the cases above wrote, hashed over normalized text: a report's raw bytes carry the
   // absolute paths and timings of the machine that produced it, which move between two correct runs.
   it("should write the expected files", () => {
     expect(
       box.manifest({
         normalized: CANDIDATES.flatMap(({ flag }) => [`${flag}.json`, `info-${flag}.json`]).concat(["rgba8.json"]),
+        varying: ["bc7.dds", "bc7.json"],
       })
     ).toMatchSnapshot();
   });
