@@ -1,7 +1,7 @@
 import { $, $$, expect } from "@wdio/globals";
 import { describe, it } from "mocha";
 
-import { closeTool } from "#/xrf-app/test/window-menu";
+import { closeTool } from "#/xrf-editor/test/window-menu";
 
 describe("home screen", () => {
   it("renders the tool catalog without a crash surface", async () => {

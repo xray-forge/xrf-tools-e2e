@@ -2,7 +2,7 @@ import { $, $$, browser, expect } from "@wdio/globals";
 import { before, describe, it } from "mocha";
 
 import { type Nullable } from "#/types";
-import { closeTool } from "#/xrf-app/test/window-menu";
+import { closeTool } from "#/xrf-editor/test/window-menu";
 
 /** One violation the page reported, as its `securitypolicyviolation` event names it. */
 interface ICspViolation {

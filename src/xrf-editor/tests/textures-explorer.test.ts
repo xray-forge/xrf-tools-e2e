@@ -3,10 +3,10 @@ import * as path from "node:path";
 import { $, $$, browser, expect } from "@wdio/globals";
 import { before, describe, it } from "mocha";
 
-import { APP_RESOURCES_ROOT } from "#/xrf-app/test/wdio.conf";
+import { EDITOR_RESOURCES_ROOT } from "#/xrf-editor/test/wdio.conf";
 
 /** The committed fixture: a real descriptor declaring a bump pair, beside three 8x8 uncompressed files. */
-const TEXTURE: string = path.resolve(APP_RESOURCES_ROOT, "gamedata/textures/act/act_arm_1.dds");
+const TEXTURE: string = path.resolve(EDITOR_RESOURCES_ROOT, "gamedata/textures/act/act_arm_1.dds");
 
 /** Where the open form reads a remembered path from, which is the only way a spec can fill a read-only field. */
 const TEXTURE_FIELD_KEY: string = "xrf.form.textures-explorer.texture";

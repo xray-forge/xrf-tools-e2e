@@ -1,7 +1,7 @@
 import { $, browser, expect } from "@wdio/globals";
 import { describe, it } from "mocha";
 
-import { readExitedAppLog, selectErrorLines } from "#/xrf-app/test/app-log";
+import { readExitedEditorLog, selectErrorLines } from "#/xrf-editor/test/editor-log";
 
 /**
  * Whether the driven window is still there to answer.
@@ -31,7 +31,7 @@ describe("window close", () => {
       timeoutMsg: "The window stayed open after one click of its close button",
     });
 
-    const lines: Array<string> = await readExitedAppLog();
+    const lines: Array<string> = await readExitedEditorLog();
 
     expect(lines).toContainEqual(expect.stringContaining("Window 'main' destroyed as its page approved"));
     expect(selectErrorLines(lines)).toEqual([]);

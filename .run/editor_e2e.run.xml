@@ -1,9 +1,9 @@
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="app:e2e" type="js.build_tools.npm" folderName="app">
+  <configuration default="false" name="editor:e2e" type="js.build_tools.npm" folderName="editor">
     <package-json value="$PROJECT_DIR$/package.json" />
     <command value="run" />
     <scripts>
-      <script value="e2e:app" />
+      <script value="e2e:editor" />
     </scripts>
     <node-interpreter value="project" />
     <envs />

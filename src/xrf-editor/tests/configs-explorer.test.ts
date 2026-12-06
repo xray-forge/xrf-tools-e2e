@@ -3,11 +3,11 @@ import * as path from "node:path";
 import { $, $$, browser, expect } from "@wdio/globals";
 import { before, describe, it } from "mocha";
 
-import { APP_RESOURCES_ROOT } from "#/xrf-app/test/wdio.conf";
-import { closeTool } from "#/xrf-app/test/window-menu";
+import { EDITOR_RESOURCES_ROOT } from "#/xrf-editor/test/wdio.conf";
+import { closeTool } from "#/xrf-editor/test/window-menu";
 
 /** The committed fixture: one entry point, the file it includes, a scheme declaration, and a broken parent. */
-const CONFIGS: string = path.resolve(APP_RESOURCES_ROOT, "gamedata/configs");
+const CONFIGS: string = path.resolve(EDITOR_RESOURCES_ROOT, "gamedata/configs");
 
 /** Where the open form reads a remembered path from, which is the only way a spec can fill a read-only field. */
 const ROOT_FIELD_KEY: string = "xrf.form.configs-explorer.root";

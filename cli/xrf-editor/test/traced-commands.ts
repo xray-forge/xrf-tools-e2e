@@ -1,6 +1,6 @@
 import { browser } from "@wdio/globals";
 
-import { type Trace } from "#/xrf-app/test/trace";
+import { type Trace } from "#/xrf-editor/test/trace";
 
 /**
  * Element commands a spec acts through.

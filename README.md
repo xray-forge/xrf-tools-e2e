@@ -2,15 +2,14 @@
 
 # XRF Tools E2E
 
-End-to-end suite for the `xrf-cli` command line application and the `xrf-app` desktop application from
+End-to-end suite for the `xrf-cli` command line application and the `xrf-editor` desktop editor from
 [xrf-tools](https://github.com/xray-forge/xrf-tools). CLI tests run real commands against a real gamedata
 tree and snapshot everything the commands produced, so a change in behavior arrives as a reviewable diff rather than as
-something noticed by hand. Application tests drive the built executable through WebDriver and assert what its window
-shows.
+something noticed by hand. Editor tests drive the built executable through WebDriver and assert what its window shows.
 
 The CLI suite is plain Jest, laid out like `xrf-engine`: tooling in `cli/`, suite content in `src/`. Gutter icons,
 running a single test, the debugger, `--watch`, and `-t` filtering all work the way they do everywhere else in the
-workspace. The application suite is WebdriverIO: tooling in `cli/xrf-app/`, specs in `src/xrf-app/tests/`.
+workspace. The editor suite is WebdriverIO: tooling in `cli/xrf-editor/`, specs in `src/xrf-editor/tests/`.
 
 ## Running
 
@@ -35,20 +34,20 @@ report, and Jest cache live under `target/e2e-cli/`, which is deleted before eve
 | `npm run e2e:cli -- -t ogf`     | Run tests matching a name.                          |
 | `npm run e2e:cli:update`        | Record target executable behavior as new snapshots. |
 
-## Application
+## Editor
 
-Application specs live under `src/xrf-app/tests/` and drive ignored `target/xrf-app/xrf-app.exe` through
+Editor specs live under `src/xrf-editor/tests/` and drive ignored `target/xrf-editor/xrf-editor.exe` through
 [tauri-driver](https://v2.tauri.app/develop/tests/webdriver/) and the Edge WebDriver matching the installed WebView2
 runtime. Windows only. Install `tauri-driver` once with `cargo install tauri-driver`; the matching `msedgedriver` is
-downloaded on demand. Driver logs and failure screenshots land under `target/e2e-app/`.
+downloaded on demand. Driver logs and failure screenshots land under `target/e2e-editor/`.
 
 ```bash
-npm run app:refresh
-npm run e2e:app
+npm run editor:refresh
+npm run e2e:editor
 ```
 
-| Command                         | Purpose                                                                         |
-| ------------------------------- | ------------------------------------------------------------------------------- |
-| `npm run app:download`          | Download and unpack the current nightly development application archive.        |
-| `npm run app:refresh -- [path]` | Copy a local build's `xrf-app.exe` and `resources/` to the ignored target path. |
-| `npm run e2e:app`               | Run the application specs against the target executable.                        |
+| Command                            | Purpose                                                                            |
+| ---------------------------------- | ---------------------------------------------------------------------------------- |
+| `npm run editor:download`          | Download and unpack the current nightly development editor archive.                |
+| `npm run editor:refresh -- [path]` | Copy a local build's `xrf-editor.exe` and `resources/` to the ignored target path. |
+| `npm run e2e:editor`               | Run the editor specs against the target executable.                                |

@@ -6,7 +6,7 @@ import { browser } from "@wdio/globals";
 import { type Nullable } from "#/types";
 
 /** Where one run's artifacts are written, and where the next run's wipe reaches. */
-const TRACE_ROOT: string = path.resolve(__dirname, "../../../target/e2e-app/trace");
+const TRACE_ROOT: string = path.resolve(__dirname, "../../../target/e2e-editor/trace");
 
 /** How many digits order the pictures of one spec file, which is more than any spec here will need. */
 const STEP_DIGITS: number = 3;

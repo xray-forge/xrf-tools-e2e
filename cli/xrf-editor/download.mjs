@@ -6,14 +6,14 @@ import { fileURLToPath } from "node:url";
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
 if (process.platform !== "win32") {
-  console.error(`No nightly xrf-app asset is published for '${process.platform}'`);
+  console.error(`No nightly xrf-editor asset is published for '${process.platform}'`);
   process.exit(1);
 }
 
-// The application ships as an archive of one `xrf-app/` folder: the executable and the resources beside it.
-const ASSET_NAME = "xrf-app-dev-windows-x64.zip";
+// The application ships as an archive of one `xrf-editor/` folder: the executable and the resources beside it.
+const ASSET_NAME = "xrf-editor-dev-windows-x64.zip";
 const TARGET = path.resolve(PROJECT_ROOT, "target");
-const DESTINATION = path.resolve(TARGET, "xrf-app");
+const DESTINATION = path.resolve(TARGET, "xrf-editor");
 const DOWNLOAD = path.resolve(TARGET, `${ASSET_NAME}.download`);
 const URL = `https://github.com/xray-forge/xrf-tools/releases/download/nightly/${ASSET_NAME}`;
 
