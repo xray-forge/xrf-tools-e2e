@@ -138,12 +138,12 @@ exports[`dds convert formats should write the expected files 1`] = `
   },
   {
     "path": "bc7.dds",
-    "sha256": "ce514ff4a92749c4d8bbc8b8eb4689a96b8ff34feed480d244811278c774f89c",
+    "sha256": "b85851a55a9225e2e3f5fb3afd39be9de72b20351dc61bd2c69b438e6282c416",
     "size": 22052,
   },
   {
     "path": "bc7.json",
-    "sha256": "ef82aaf45a0f6642bdadd42da17623ed1f34dfb3433acd725f81166e620095c5",
+    "sha256": "c38a09bfc5034b34958f9876589c385e35cf4c1f82cb6a27abb2c4c26728c42d",
     "size": 1086,
   },
   {
