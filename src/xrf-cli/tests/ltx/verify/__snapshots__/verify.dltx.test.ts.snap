@@ -19,8 +19,8 @@ exports[`ltx verify --dltx should refuse patch files without the flag 1`] = `
 {
   "exitCode": 3,
   "stderr": [
-    "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_aaa.ltx' : Ltx parse error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
-    "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_xxx.ltx' : Ltx parse error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
+    "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_aaa.ltx' : Syntax error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
+    "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_xxx.ltx' : Syntax error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
     "Check 'ltx' is failed with 2 finding(s)",
     "Check failed: 2 finding(s)",
   ],

@@ -26,7 +26,7 @@ exports[`ltx verify schemes --dltx report should report a valid section and an u
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Ltx parse error: 4:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
+            "message": "Syntax error: 4:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
             "ruleId": "ltx.unreadable",
             "severity": "failure",
             "subject": "<resources>/ltx-schemes-dltx/configs/mod_system_xxx.ltx",
