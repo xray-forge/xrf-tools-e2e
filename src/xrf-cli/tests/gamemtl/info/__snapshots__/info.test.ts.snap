@@ -16,7 +16,7 @@ exports[`gamemtl info should refuse a version the engine does not load 1`] = `
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Not implemented error: Unexpected game material library version 2 on read, only version 1 is implemented",
+    "Error: Unsupported error: Unexpected game material library version 2 on read, only version 1 is implemented",
   ],
   "stdout": [
     "Read game material library <sandbox>/version.xr",
