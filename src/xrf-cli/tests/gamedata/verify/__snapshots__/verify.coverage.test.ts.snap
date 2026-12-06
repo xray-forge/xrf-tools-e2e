@@ -14,7 +14,7 @@ exports[`gamedata verify meets a declared source it cannot open should carry the
     "verify",
   ],
   "duration": "<duration>",
-  "error": "Verify error: Gamedata project did not complete, status: incomplete",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
   "execution": {
     "workers": "<workers>",
   },
@@ -32,7 +32,7 @@ exports[`gamedata verify meets a declared source it cannot open should carry the
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
             "ruleId": "coverage.skipped-mount",
             "severity": "failure",
             "subject": "db",
@@ -67,7 +67,7 @@ exports[`gamedata verify meets a declared source it cannot open should carry the
       {
         "origin": "$arch_dir$",
         "path": "<sandbox>/install/db",
-        "reason": "Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
       },
     ],
     "status": "incomplete",
@@ -89,7 +89,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
     "verify",
   ],
   "duration": "<duration>",
-  "error": "Verify error: Gamedata project did not complete, status: incomplete",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
   "execution": {
     "workers": "<workers>",
   },
@@ -107,7 +107,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
             "ruleId": "coverage.skipped-mount",
             "severity": "failure",
             "subject": "db",
@@ -142,7 +142,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
       {
         "origin": "$arch_dir$",
         "path": "<sandbox>/install/db",
-        "reason": "Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
       },
     ],
     "status": "incomplete",
@@ -164,7 +164,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
     "verify",
   ],
   "duration": "<duration>",
-  "error": "Verify error: Gamedata project did not complete, status: incomplete",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
   "execution": {
     "workers": "<workers>",
   },
@@ -182,7 +182,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
             "ruleId": "coverage.skipped-mount",
             "severity": "failure",
             "subject": "db",
@@ -217,7 +217,7 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
       {
         "origin": "$arch_dir$",
         "path": "<sandbox>/install/db",
-        "reason": "Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
       },
     ],
     "status": "incomplete",
@@ -305,13 +305,13 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
   },
   {
     "path": "empty-check.json",
-    "sha256": "e27d2975edd6d6519c4d1266ef0e7b5f4ebd3e1e45f86dd9578721f5e735a53d",
-    "size": 1855,
+    "sha256": "9deee1dc530666240057de482d7f75e651a401997eb2a7398bb103ab6da8efcc",
+    "size": 1862,
   },
   {
     "path": "ignore.json",
-    "sha256": "e27d2975edd6d6519c4d1266ef0e7b5f4ebd3e1e45f86dd9578721f5e735a53d",
-    "size": 1855,
+    "sha256": "9deee1dc530666240057de482d7f75e651a401997eb2a7398bb103ab6da8efcc",
+    "size": 1862,
   },
   {
     "path": "install/db/files.db0",
@@ -330,13 +330,13 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
   },
   {
     "path": "report.json",
-    "sha256": "92800e6da50c91b0f19912f3856a86a23d8c7b1ddd6c69d73af2d60d47b62f68",
-    "size": 1877,
+    "sha256": "b1442f9fc63cd6619e6bf1c7435d31e46deb20383d01b95c6ec76b82d56de405",
+    "size": 1884,
   },
   {
     "path": "silent.json",
-    "sha256": "92800e6da50c91b0f19912f3856a86a23d8c7b1ddd6c69d73af2d60d47b62f68",
-    "size": 1877,
+    "sha256": "b1442f9fc63cd6619e6bf1c7435d31e46deb20383d01b95c6ec76b82d56de405",
+    "size": 1884,
   },
 ]
 `;
@@ -345,10 +345,10 @@ exports[`gamedata verify meets a declared source it cannot open should warn whic
 {
   "exitCode": 1,
   "stderr": [
-    "<sandbox>/install/db: Declared source '$arch_dir$' could not be opened, so no result covers it: Read error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+    "<sandbox>/install/db: Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
     "1 declared source(s) could not be opened, so no result covers them",
     "Check 'coverage' is incomplete with 1 finding(s)",
-    "Error: Verify error: Gamedata project did not complete, status: incomplete",
+    "Error: Invalid error: Gamedata project did not complete, status: incomplete",
   ],
   "stdout": [
     "Workers: <workers> (auto)",

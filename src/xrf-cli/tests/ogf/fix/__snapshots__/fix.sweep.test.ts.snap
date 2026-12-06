@@ -14,7 +14,7 @@ exports[`ogf fix sweep should report the sweep beside its findings 1`] = `
     "fix",
   ],
   "duration": "<duration>",
-  "error": "Verify error: Failed to fix 1 of 3 ogf visual(s)",
+  "error": "Invalid error: Failed to fix 1 of 3 ogf visual(s)",
   "execution": {
     "workers": "<workers>",
   },
@@ -49,7 +49,7 @@ exports[`ogf fix sweep should sweep a directory and fail for what it refused 1`]
   "stderr": [
     "Discarding uncounted motion reference 'actors\\stalker_scenario_animation' from <sandbox>/meshes/residue.ogf",
     "Failed to fix <sandbox>/meshes/unaccountable.ogf: Invalid error: Chunk 0x00000011 at position 13875 declares 4343 bytes, 9 remain before source end 13884",
-    "Error: Verify error: Failed to fix 1 of 3 ogf visual(s)",
+    "Error: Invalid error: Failed to fix 1 of 3 ogf visual(s)",
   ],
   "stdout": [
     "Workers: <workers> (requested)",
@@ -80,8 +80,8 @@ exports[`ogf fix sweep should write only the sweep inputs and report 1`] = `
   },
   {
     "path": "tree.json",
-    "sha256": "33b5a71933e7bcc70958a53595870265bc4dbac054aa0043d07e6344cf701dab",
-    "size": 951,
+    "sha256": "6aa74d2f8a4189e5e8fa9bbcd6b9c022de8a7f0fda2422f9a1e4058ee3279749",
+    "size": 952,
   },
 ]
 `;

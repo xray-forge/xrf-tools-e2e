@@ -106,7 +106,7 @@ exports[`gamedata verify scripts should record readable reports and only expecte
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Verify error: Failed to check LuaJIT script file: scripts\\broken.script, errors: error occurred while creating ast: unexpected token \`=\`. (starting from line 1, character 13 and ending on line 1, character 14)
+            "message": "Invalid error: Failed to check LuaJIT script file: scripts\\broken.script, errors: error occurred while creating ast: unexpected token \`=\`. (starting from line 1, character 13 and ending on line 1, character 14)
 additional information: expected an expression",
             "ruleId": "scripts.syntax",
             "severity": "failure",
@@ -134,8 +134,8 @@ exports[`gamedata verify scripts should record readable reports and only expecte
 [
   {
     "path": "malformed.json",
-    "sha256": "ae406ffe0475c95b971a69c14875573cc88add05bd63b62f298b320de8439ebd",
-    "size": 1585,
+    "sha256": "a8c853acbb502fa96908dacf0ba710bf6477b523f9320abc77fdfc8562a70ddd",
+    "size": 1586,
   },
   {
     "path": "malformed/configs/system.ltx",

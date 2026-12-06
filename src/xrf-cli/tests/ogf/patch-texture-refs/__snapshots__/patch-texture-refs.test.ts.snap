@@ -26,7 +26,7 @@ exports[`ogf patch-texture-refs should refuse a reference the visual does not ca
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Verify error: Refused to patch <resources>/gamedata/meshes/ogf/dev_bolt_hud.ogf, no texture reference matched 'wpn\\does_not_exist', found ["wpn\\\\wpn_bolt"]",
+    "Error: Invalid error: Refused to patch <resources>/gamedata/meshes/ogf/dev_bolt_hud.ogf, no texture reference matched 'wpn\\does_not_exist', found ["wpn\\\\wpn_bolt"]",
   ],
   "stdout": [],
 }

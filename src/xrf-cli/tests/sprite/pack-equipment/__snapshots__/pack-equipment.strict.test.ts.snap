@@ -22,7 +22,7 @@ exports[`sprite pack-equipment strict mode should refuse a missing icon under st
   "exitCode": 1,
   "stderr": [
     "Skip icon <sandbox>/icons/test_icon_b.dds / 'test_icon_b', reason: IO error: <missing path>",
-    "Error: Texture processing error: Expected an icon to exist for each of the 1 sections declaring inv_grid_* fields, found none for: test_icon_b",
+    "Error: Invalid error: Expected an icon to exist for each of the 1 sections declaring inv_grid_* fields, found none for: test_icon_b",
   ],
   "stdout": [
     "Packing the equipment sprite",

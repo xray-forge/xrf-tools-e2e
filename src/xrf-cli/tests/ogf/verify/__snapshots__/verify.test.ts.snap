@@ -14,7 +14,7 @@ exports[`ogf verify should report the census and findings of the sweep 1`] = `
     "verify",
   ],
   "duration": "<duration>",
-  "error": "Verify error: Verification of ogf visuals did not complete, status: incomplete",
+  "error": "Invalid error: Verification of ogf visuals did not complete, status: incomplete",
   "execution": {
     "workers": "<workers>",
   },
@@ -130,7 +130,7 @@ exports[`ogf verify should resolve textures from a layered root 1`] = `
   "stderr": [
     "Check 'ogf.geometry' is incomplete with 1 finding(s)",
     "Check 'ogf.textures' is incomplete with 3 finding(s)",
-    "Error: Verify error: Verification of ogf visuals did not complete, status: incomplete",
+    "Error: Invalid error: Verification of ogf visuals did not complete, status: incomplete",
   ],
   "stdout": [
     "Verifying ogf visuals in <resources>/gamedata/meshes/ogf",
@@ -159,7 +159,7 @@ exports[`ogf verify should sweep a directory 1`] = `
   "stderr": [
     "Check 'ogf.geometry' is incomplete with 1 finding(s)",
     "Check 'ogf.textures' is incomplete with 4 finding(s)",
-    "Error: Verify error: Verification of ogf visuals did not complete, status: incomplete",
+    "Error: Invalid error: Verification of ogf visuals did not complete, status: incomplete",
   ],
   "stdout": [
     "Verifying ogf visuals in <resources>/gamedata/meshes/ogf",
@@ -183,7 +183,7 @@ exports[`ogf verify should verify a standalone visual 1`] = `
   "exitCode": 1,
   "stderr": [
     "Check 'ogf.textures' is incomplete with 1 finding(s)",
-    "Error: Verify error: Verification of ogf visuals did not complete, status: incomplete",
+    "Error: Invalid error: Verification of ogf visuals did not complete, status: incomplete",
   ],
   "stdout": [
     "Verifying ogf visuals in <resources>/gamedata/meshes/ogf/wpn_pm_lod.ogf",
@@ -206,8 +206,8 @@ exports[`ogf verify should write a report 1`] = `
 [
   {
     "path": "report.json",
-    "sha256": "8ef87408979a98e2cb4b377ac8e51343d74a41f1277887b2a3dbcb731fa7f6b5",
-    "size": 3270,
+    "sha256": "ce8ed204b04aaa711b8d673f84d76acbb55f6791c17910df8ce07b46347e0fba",
+    "size": 3271,
   },
 ]
 `;

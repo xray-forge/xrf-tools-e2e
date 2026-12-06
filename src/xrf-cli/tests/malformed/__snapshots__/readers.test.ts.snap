@@ -52,7 +52,7 @@ exports[`readers reject damaged input should refuse a truncated texture 1`] = `
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Texture processing error: Failed to read texture by path <sandbox>/bad.dds, error: failed to fill whole buffer",
+    "Error: Invalid error: Failed to read texture by path <sandbox>/bad.dds, error: failed to fill whole buffer",
   ],
   "stdout": [
     "Read dds file <sandbox>/bad.dds",
@@ -106,7 +106,7 @@ exports[`readers reject damaged input should refuse an unparseable translation s
 {
   "exitCode": 3,
   "stderr": [
-    "Provided translations are invalid: Parsing error: Failed to parse translation JSON 'broken.json': expected value at line 1 column 20",
+    "Provided translations are invalid: Invalid error: Failed to parse translation JSON 'broken.json': expected value at line 1 column 20",
     "Check failed: 1 finding(s)",
   ],
   "stdout": [

@@ -4,7 +4,7 @@ exports[`sprite unpack-description unknown file should refuse a name the descrip
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Texture processing error: Expected requested files to be described in <resources>/gamedata/configs/ui/textures_descr/ui_test_sheet.xml, not found: no_such_file, available: ui\\ui_test_sheet",
+    "Error: Invalid error: Expected requested files to be described in <resources>/gamedata/configs/ui/textures_descr/ui_test_sheet.xml, not found: no_such_file, available: ui\\ui_test_sheet",
   ],
   "stdout": [
     "Workers: <workers> (auto)",

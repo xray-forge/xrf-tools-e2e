@@ -130,7 +130,7 @@ exports[`archive verify damaged volume should record the readable archive report
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Read error: Failed to decompress 'payload.ltx' from '<sandbox>/damaged/payload.db': input overrun.",
+            "message": "Invalid error: Failed to decompress 'payload.ltx' from '<sandbox>/damaged/payload.db': input overrun.",
             "ruleId": "archive.payload",
             "severity": "failure",
             "subject": "payload.ltx",
@@ -186,8 +186,8 @@ exports[`archive verify damaged volume should write the expected files 1`] = `
   },
   {
     "path": "verify.json",
-    "sha256": "a2f5384406f7f104bdf0d6a85a4d7ad95be4f7017668ace8c2cf885a0615020d",
-    "size": 820,
+    "sha256": "b668f64b49ccbcae8c2eb6da79b8e9ddccd7dea82608eeb75167449e0edd0fb3",
+    "size": 823,
   },
 ]
 `;

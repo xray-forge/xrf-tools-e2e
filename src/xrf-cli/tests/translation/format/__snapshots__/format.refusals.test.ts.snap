@@ -24,7 +24,7 @@ exports[`translation format refusals should stop on a source it cannot parse 1`]
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Parsing error: Failed to parse translation JSON '<sandbox>/broken/st_broken.json': key must be a string at line 1 column 3",
+    "Error: Invalid error: Failed to parse translation JSON '<sandbox>/broken/st_broken.json': key must be a string at line 1 column 3",
   ],
   "stdout": [
     "Formatting 1 translation source(s)",

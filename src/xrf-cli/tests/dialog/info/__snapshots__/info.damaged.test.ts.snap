@@ -14,7 +14,7 @@ exports[`dialog info meets damaged input should record an unparseable file and r
     "Largest dialog: ok with 1 phrases",
     "Encodings: windows-1251: 1",
     "Phrase elements: text: 1",
-    "  warning [dialog.unreadable] dialogs_broken.xml: Parsing error: Failed to parse XML: the root node was opened but never closed",
+    "  warning [dialog.unreadable] dialogs_broken.xml: Invalid error: Failed to parse XML: the root node was opened but never closed",
     "Reading dialogs in <sandbox>/tree: passed",
   ],
 }
@@ -24,7 +24,7 @@ exports[`dialog info meets damaged input should refuse a path that does not exis
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Verify error: Reading dialogs in <sandbox>/absent did not complete, status: skipped",
+    "Error: Invalid error: Reading dialogs in <sandbox>/absent did not complete, status: skipped",
   ],
   "stdout": [
     "Reading dialogs in <sandbox>/absent (directory)",
@@ -39,7 +39,7 @@ exports[`dialog info meets damaged input should refuse a tree holding no dialog 
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Verify error: Reading dialogs in <sandbox>/portions did not complete, status: skipped",
+    "Error: Invalid error: Reading dialogs in <sandbox>/portions did not complete, status: skipped",
   ],
   "stdout": [
     "Reading dialogs in <sandbox>/portions (directory)",

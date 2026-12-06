@@ -4,7 +4,7 @@ exports[`particle info required chunks should refuse the library with a parse er
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Parsing error: Failed to read particle version chunk: Not found error: Chunk with ID 1 was not found",
+    "Error: Invalid error: Failed to read particle version chunk: Not found error: Chunk with ID 1 was not found",
   ],
   "stdout": [
     "Read particle file <sandbox>/empty-effect.xr",

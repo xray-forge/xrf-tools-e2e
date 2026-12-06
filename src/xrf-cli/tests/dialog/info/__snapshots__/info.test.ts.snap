@@ -65,7 +65,7 @@ exports[`dialog info should refuse a prefix holding no dialogs 1`] = `
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Verify error: Reading dialogs in <resources>/gamedata did not complete, status: skipped",
+    "Error: Invalid error: Reading dialogs in <resources>/gamedata did not complete, status: skipped",
   ],
   "stdout": [
     "Reading dialogs in <resources>/gamedata (containing-installation)",

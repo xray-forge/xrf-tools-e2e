@@ -106,7 +106,7 @@ exports[`gamedata verify texture files should write the expected reports and fil
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Texture processing error: Failed to read DDS from memory: failed to fill whole buffer.",
+            "message": "Invalid error: Failed to read DDS from memory: failed to fill whole buffer.",
             "ruleId": "textures.read",
             "severity": "failure",
             "subject": "textures/truncated.dds",
@@ -133,8 +133,8 @@ exports[`gamedata verify texture files should write the expected reports and fil
 [
   {
     "path": "damaged.json",
-    "sha256": "b9a7b9bef951bd689964a86e218dc3bfda2196d83b279acb87b919a2a18f064c",
-    "size": 1443,
+    "sha256": "ab7d1bdccd84d9e089d7f9a42ab0875deb89dc4b6243cbf17b783a34ea8f5ccb",
+    "size": 1432,
   },
   {
     "path": "damaged/configs/system.ltx",

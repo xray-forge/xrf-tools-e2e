@@ -17,7 +17,7 @@ exports[`archive pack name refusals should refuse source-escaping include names 
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Invalid error: Packing source entry '..\\outside.ltx' is not a name the engine can address: Asset error: invalid X-Ray logical path: ..\\outside.ltx",
+    "Error: Invalid error: Packing source entry '..\\outside.ltx' is not a name the engine can address: Invalid error: invalid X-Ray logical path: ..\\outside.ltx",
   ],
   "stdout": [
     "Pack source: <sandbox>/source",

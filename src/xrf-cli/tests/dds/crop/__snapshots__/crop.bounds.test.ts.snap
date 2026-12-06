@@ -14,7 +14,7 @@ exports[`dds crop bounds should refuse a region that exceeds the edge by one pix
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Texture processing error: Region 193:0 64x64 does not fit in source <resources>/gamedata/textures/ui/ui_test_sheet.dds which is 256x64",
+    "Error: Invalid error: Region 193:0 64x64 does not fit in source <resources>/gamedata/textures/ui/ui_test_sheet.dds which is 256x64",
   ],
   "stdout": [],
 }
@@ -24,7 +24,7 @@ exports[`dds crop bounds should refuse a region that runs past the edge 1`] = `
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Texture processing error: Region 192:0 128x64 does not fit in source <resources>/gamedata/textures/ui/ui_test_sheet.dds which is 256x64",
+    "Error: Invalid error: Region 192:0 128x64 does not fit in source <resources>/gamedata/textures/ui/ui_test_sheet.dds which is 256x64",
   ],
   "stdout": [],
 }

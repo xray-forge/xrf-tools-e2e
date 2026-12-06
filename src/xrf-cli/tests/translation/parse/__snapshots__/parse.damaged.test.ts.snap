@@ -77,7 +77,7 @@ exports[`translation parse meets damaged input should report what it read and ch
               "subject": "configs\\text\\eng\\openxray.xml",
             },
             {
-              "message": "Could not read this file, so its strings were not imported: Parsing error: Failed to parse XML: unexpected end of stream",
+              "message": "Could not read this file, so its strings were not imported: Invalid error: Failed to parse XML: unexpected end of stream",
               "ruleId": "translations.unreadable",
               "severity": "warning",
               "subject": "configs\\text\\eng\\st_broken.xml",
@@ -136,7 +136,7 @@ exports[`translation parse meets damaged input should write the expected files 1
   },
   {
     "path": "report.json",
-    "sha256": "97fb6fb6a5b229551f650cbd97f58a89ce10eacda691ed3a9bfdcf39ca4582f5",
+    "sha256": "972e883b0dfc1ef290fbc2e339f9f232a9f75db7cfe24183a27334ebfa6a8ca5",
     "size": 2201,
   },
   {
