@@ -88,7 +88,7 @@ describe("gamedata verify animations envelopes", () => {
               },
               {
                 subject: "anims/non_finite.ppe",
-                message: "Channel 'colour map influence' evaluates to inf at time -5.000",
+                message: "Channel 'color map influence' evaluates to inf at time -5.000",
                 ruleId: "animations.post-process-value",
               },
               {

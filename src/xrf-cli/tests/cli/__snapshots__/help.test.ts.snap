@@ -443,7 +443,14 @@ exports[`CLI help tree should expose every domain from root help 1`] = `
     "  -V, --version        Print version",
     "",
     "Environment:",
-    "  RUST_LOG  Log filter in env_logger syntax, for example info,wgpu_hal=warn.",
+    "  RUST_LOG                                    Log filter in env_logger syntax, for example info,wgpu_hal=warn.",
+    "  WGPU_VALIDATION                             Turns the graphics API's validation layer on or off: the D3D12 debug layer, Vulkan's validation layers. It slows every submit; wgpu's own API checks run either way.",
+    "  WGPU_DEBUG                                  Turns wgpu's debug labels and markers on GPU objects on or off, for graphics debuggers.",
+    "  WGPU_GPU_BASED_VALIDATION                   Turns on the driver's GPU-based validation. It is much slower and needs WGPU_VALIDATION on.",
+    "  WGPU_VALIDATION_INDIRECT_CALL               Turns wgpu's validation of indirect draw and dispatch arguments on or off.",
+    "  WGPU_DISCARD_HAL_LABELS                     When on, wgpu does not pass labels down to the graphics API's objects.",
+    "  WGPU_ALLOW_UNDERLYING_NONCOMPLIANT_ADAPTER  When on, wgpu also offers adapters it does not consider compliant.",
+    "  WGPU_STRICT_WEBGPU_COMPLIANCE               When on, wgpu enforces WebGPU's limits strictly.",
   ],
 }
 `;

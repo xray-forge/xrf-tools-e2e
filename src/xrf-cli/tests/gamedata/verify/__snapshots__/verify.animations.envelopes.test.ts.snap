@@ -149,7 +149,7 @@ exports[`gamedata verify animations envelopes should record the reports as reada
             "subject": "anims/non_finite.anm",
           },
           {
-            "message": "Channel 'colour map influence' evaluates to inf at time -5.000",
+            "message": "Channel 'color map influence' evaluates to inf at time -5.000",
             "ruleId": "animations.post-process-value",
             "severity": "failure",
             "subject": "anims/non_finite.ppe",
@@ -191,7 +191,7 @@ exports[`gamedata verify animations envelopes should report each damaged motion 
     "anims/extra_chunk.anm: Does not write back to the bytes it was read from: 335 bytes read, 323 written, first difference at byte 323",
     "anims/noise_granularity.ppe: Noise granularity reaches 0.000 at time 1.000, which the engine refuses at full strength",
     "anims/non_finite.anm: Channel 'position x' evaluates to NaN at time 0.200",
-    "anims/non_finite.ppe: Channel 'colour map influence' evaluates to inf at time -5.000",
+    "anims/non_finite.ppe: Channel 'color map influence' evaluates to inf at time -5.000",
     "anims/truncated.anm: Failed to read object motion: Invalid error: Chunk 0x00001100 at position 8 declares 315 bytes, 92 remain before source end 100",
     "anims/truncated.ppe: Failed to read post-process effect: IO error: failed to fill whole buffer",
     "Check 'animations' is failed with 6 finding(s)",
@@ -221,8 +221,8 @@ exports[`gamedata verify animations envelopes should write only its fixture and 
 [
   {
     "path": "damaged.json",
-    "sha256": "63a5466d960b6a302393d58e9a8e8a9d74a2e9939ae10829d345c03e1ce9b3b0",
-    "size": 2962,
+    "sha256": "2c24ffa73d4d67a80cb7d428505e71168d37614df90de2b50c2aa0dda62383a7",
+    "size": 2961,
   },
   {
     "path": "damaged/anims/extra_chunk.anm",

@@ -648,7 +648,7 @@ exports[`docs generate should render level.md 1`] = `
   "| \`<path>\` | yes |  | Path to the scene's .level; its parts are read from the directory beside it named after it |",
   "| \`-d, --dest <dest>\` | yes |  | Path of the level directory to write the files into |",
   "| \`--objects <objects>...\` |  |  | Objects root ($objects$) the scene's objects are read from, repeatable, each object from the first root holding it; by default the objects directory beside the scene's levels directory, where level decompile writes them |",
-  "| \`--textures <textures>\` |  |  | Textures root ($game_textures$) the detail objects' textures are merged from into build_details.dds, and the multi-use objects' impostor strips (lod/lod_&lt;object&gt;.dds and _nm) into level_lods.dds and level_lods_nm.dds; by default gamedata/textures beside the scene's rawdata directory, where level decompile writes them |",
+  "| \`--textures <textures>\` |  |  | Textures root ($game_textures$) the detail objects' textures are merged from into build_details.dds, and the multi-use objects' impostor strips (lod/lod_&lt;object&gt;.dds and _nm) into level_lods.dds and level_lods_nm.dds; by default gamedata/textures beside the scene's rawdata directory, where level decompile writes them. The breakables' engine shaders are checked against shaders.xr in the gamedata holding it, where that exists |",
   "| \`--game-materials <game-materials>\` |  |  | Game material library, gamemtl.xr, the objects' surfaces name their game materials from; with it, the build writes build.prj, level.ltx and the occluders |",
   "| \`--sdk-impostor-atlas\` |  |  | Keep the impostor atlas within SDK 0.7's 2048 by 2048, refusing a level of more than 128 impostors as that Level Editor does; by default it grows to 4096 a side, as Anomaly's largest levels ship it |",
   "| \`-f, --force\` |  |  | Overwrite the files the build writes where the directory already holds them, and remove those of its own an earlier build wrote that this one does not; without it, a directory holding one is refused before the scene is read |",
@@ -674,7 +674,7 @@ exports[`docs generate should render level.md 1`] = `
   "| \`-f, --force\` |  |  | Overwrite what the steps write where the level directory already holds it (the geometry's files and lightmap pages, level.details, level.ai), and remove the lightmap pages of an earlier compile past this one's; without it, a directory holding one is refused before any step runs. A replaced level.ai keeps its identity while its graph is unchanged, so the level's spawn still loads |",
   "| \`--backend <backend>\` |  | \`auto\` | What traces the rays of the light, details and ai steps: auto uses the GPU where it supports ray tracing, else the CPU; gpu uses the GPU only, on D3D12 where dxc/dxcompiler.dll is beside the CLI, else on Vulkan; cpu uses the CPU, the reference result. Possible values: \`cpu\`, \`gpu\`, \`auto\`. |",
   "| \`--ai-covers <ai-covers>\` |  | \`full\` | Covers the ai step computes: full traces them against build.cform, as xrAI -f does; none sets every cover to 0, as xrAI -draft does, and needs no build.cform, for a map to walk before the geometry is compiled. Possible values: \`none\`, \`full\`. |",
-  "| \`--quality <quality>\` |  | \`scene\` | How finely the light step lights the level: scene uses build.prj's own sky, sun, lightmap density and samples; draft is a quick estimate, regenerating the sky and sun (also those written to build.lights) at quality 1, lighting lightmaps at 3 texels a metre with one sample each, and each multi-use object, such as a tree, from one sample. Possible values: \`scene\`, \`draft\`. |",
+  "| \`--quality <quality>\` |  | \`scene\` | How finely the light step lights the level: scene uses build.prj's own sky, sun, lightmap density and samples; draft is a quick estimate, keeping build.prj's sky but regenerating the sun (also the one written to build.lights) at quality 1, lighting lightmaps at 3 texels a metre with one sample each, and each multi-use object, such as a tree, from one sample. Possible values: \`scene\`, \`draft\`. |",
   "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
   "| \`-s, --silent\` |  |  | Turn off logging |",
   "| \`-v, --verbose\` |  |  | Turn on verbose logging |",
@@ -1867,8 +1867,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/level.md",
-    "sha256": "b52964a64208a8fc49fafe1aaa2a3c28504a9a9099aed79e065c9e9aecb6f795",
-    "size": 14893,
+    "sha256": "1e7f2811e2bbf01bba22b7ad312872512a17eb10da22a09da925874d3047f7ac",
+    "size": 15024,
   },
   {
     "path": "docs/ltx.md",
@@ -1962,8 +1962,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/level.md",
-    "sha256": "b52964a64208a8fc49fafe1aaa2a3c28504a9a9099aed79e065c9e9aecb6f795",
-    "size": 14893,
+    "sha256": "1e7f2811e2bbf01bba22b7ad312872512a17eb10da22a09da925874d3047f7ac",
+    "size": 15024,
   },
   {
     "path": "foreign/ltx.md",

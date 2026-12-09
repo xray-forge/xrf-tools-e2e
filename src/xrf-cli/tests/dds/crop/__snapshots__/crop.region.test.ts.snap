@@ -26,7 +26,7 @@ exports[`dds crop regions should report the cropped dimensions 1`] = `
   "stderr": [],
   "stdout": [
     "Read dds file <sandbox>/corner.dds",
-    "File size: 4224 (4.12 KB)",
+    "File size: 4224 (4.13 KB)",
     "Metadata size: 128",
     "Data size: 4096 (4 KB)",
     "Size: 64 x 64",

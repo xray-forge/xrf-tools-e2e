@@ -6,7 +6,7 @@ exports[`dds crop fit should report the fitted dimensions 1`] = `
   "stderr": [],
   "stdout": [
     "Read dds file <sandbox>/fitted.dds",
-    "File size: 1152 (1.12 KB)",
+    "File size: 1152 (1.13 KB)",
     "Metadata size: 128",
     "Data size: 1024 (1 KB)",
     "Size: 32 x 32",
