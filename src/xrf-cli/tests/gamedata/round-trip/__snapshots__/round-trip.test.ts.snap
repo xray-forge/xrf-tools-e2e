@@ -61,7 +61,7 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "gamedata/build.xrf.json",
-    "sha256": "260ef9bf376f9773dbe733efd9026bb7338ad9272cd752ea011cc419611e7973",
+    "sha256": "c0472a1d4585b59fb11a45acfca54b7a5cbc6f60d29356ed1dcc971f6ce02361",
     "size": 2654,
   },
   {
