@@ -562,7 +562,7 @@ exports[`docs generate should render gamedata.md 1`] = `
   "| Option | Required | Default | Description |",
   "| ------ | -------- | ------- | ----------- |",
   "| \`<path>\` | yes |  | Path to the rawdata, as gamedata decompile wrote it |",
-  "| \`-d, --dest <dest>\` | yes |  | Folder of the gamedata to write: a new one, or one an earlier compile wrote |",
+  "| \`-d, --dest <dest>\` | yes |  | Directory of the gamedata to write: a new one, or one an earlier compile wrote |",
   "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
   "| \`-s, --silent\` |  |  | Turn off logging |",
   "| \`-v, --verbose\` |  |  | Turn on verbose logging |",
@@ -580,8 +580,8 @@ exports[`docs generate should render gamedata.md 1`] = `
   "| Option | Required | Default | Description |",
   "| ------ | -------- | ------- | ----------- |",
   "| \`<path>\` | yes |  | Path to a gamedata tree, or to a game installation, its archives read with its loose files |",
-  "| \`-d, --dest <dest>\` | yes |  | Folder of the rawdata to write: a new one, or one an earlier decompile wrote |",
-  "| \`--force <FILE>...\` |  |  | A file to write over even though it was changed since it was decompiled, such as configs/system.ltx. Repeat for several |",
+  "| \`-d, --dest <dest>\` | yes |  | Directory of the rawdata to write: a new one, or one an earlier decompile wrote |",
+  "| \`--force <FILE>...\` |  |  | A file to write over even though it was changed since it was decompiled, such as configs/system.ltx, or particles.xr for every file of its directory. Repeat for several |",
   "| \`--exclude <PATTERN>...\` |  |  | What to leave out of the rawdata; what the last decompile into it left out where not given. Names a file, or a folder with all it holds, its last name ending in * for every name starting so, such as levels/mp_*; repeat for several |",
   "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
   "| \`-s, --silent\` |  |  | Turn off logging |",
@@ -1915,8 +1915,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/gamedata.md",
-    "sha256": "b25998b3ccb879c02e02a76f7cb5a1b2a145859b3edffd5edaf34bd881deb647",
-    "size": 6398,
+    "sha256": "947fa92565c94548118f71a1d6b77c03f7a00641c128ade7bdadf9ea361bf73b",
+    "size": 6453,
   },
   {
     "path": "docs/gamemtl.md",
@@ -2010,8 +2010,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/gamedata.md",
-    "sha256": "b25998b3ccb879c02e02a76f7cb5a1b2a145859b3edffd5edaf34bd881deb647",
-    "size": 6398,
+    "sha256": "947fa92565c94548118f71a1d6b77c03f7a00641c128ade7bdadf9ea361bf73b",
+    "size": 6453,
   },
   {
     "path": "foreign/gamemtl.md",

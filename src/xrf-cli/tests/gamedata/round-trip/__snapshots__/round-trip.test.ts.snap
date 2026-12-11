@@ -4,19 +4,19 @@ exports[`gamedata round trip should print what it did 1`] = `
 [
   [
     "Workers: <workers> (auto)",
-    "Decompiled <sandbox>/install into <sandbox>/rawdata: 3 file(s) written, 0 unchanged, 1 excluded",
+    "Decompiled <sandbox>/install into <sandbox>/rawdata: 18 file(s) written, 0 unchanged, 1 excluded",
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 3 file(s) written, 0 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 5 file(s) written, 0 unchanged",
   ],
   [
     "Workers: <workers> (auto)",
-    "<sandbox>/gamedata is the same as <sandbox>/install: 3 file(s)",
+    "<sandbox>/gamedata is the same as <sandbox>/install: 5 file(s)",
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 3 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 5 unchanged",
   ],
 ]
 `;
@@ -25,43 +25,43 @@ exports[`gamedata round trip should write the expected files 1`] = `
 [
   {
     "path": "again.json",
-    "sha256": "4d9cdccb8463919717579b633a79c945cfe8bddeede3bd732205e2a9c853a676",
-    "size": 383,
+    "sha256": "588585363555f1ba0f9e804ee3d8d1f27de7f165600b1241178694224ea5bbad",
+    "size": 582,
   },
   {
     "path": "compare.json",
-    "sha256": "7af5b2581e8450fac8c9d9f676a407032d4f36846c1a893c1f41da01a13b4606",
+    "sha256": "e20f88c8c16fec25f624bc986dedae59ef530658e267ac314b94fb8500c98c98",
     "size": 403,
   },
   {
     "path": "compile.json",
-    "sha256": "906f9016d03bc8a7ea4b27eb34e2cb9926be672a4d4bebcbdc2681aa0cf396ac",
-    "size": 383,
+    "sha256": "9d5fb05b1e2b2203aa665eee1b10d23073af742c9e5beebd2512cd4491a4db59",
+    "size": 582,
   },
   {
     "path": "decompile.json",
-    "sha256": "45f3a5c002ceaeea3ff9fa1b4f5d04e364eff20bc47c97df18c7a7d0cbab8580",
-    "size": 422,
+    "sha256": "5b68615d6c3351a74342c57c0f3ee3ee1e1f59a2a4c1d7de2c8753d045ae574f",
+    "size": 645,
   },
   {
     "path": "different.json",
-    "sha256": "a4e5ca3a4e165ede85234537cf3a3a1e276eaeb7e019c5a08fa4e42b898270c5",
+    "sha256": "50203a568ac3d862e1744d5d05ff2ce70bfd0c92c61af58d66a557a5800c5c47",
     "size": 546,
   },
   {
     "path": "findings.json",
-    "sha256": "385d30ccc20b6e7f2301b5e138f0d5d6379fed031697a489a8f194c53d8a9637",
-    "size": 545,
+    "sha256": "f6f933074e3e751c97383abf7890b7ca4a53cea88c45b31c2c505868792585f7",
+    "size": 929,
   },
   {
     "path": "forced.json",
-    "sha256": "3333a7adcc7de9a442efe9d050584fd4b8cbf74f7901f30f9cc5f5cf41042adf",
-    "size": 454,
+    "sha256": "d7c78b513675d59fcff8199ffb01fa9d2c7e08cb980f834f97105e259b6a076f",
+    "size": 711,
   },
   {
     "path": "gamedata/build.xrf.json",
-    "sha256": "bcc37c77fed38375bb39807a1a6879a28d3f2faa5a7031dd2043ec6fe0d19501",
-    "size": 619,
+    "sha256": "08fe5a8db040879cbb7b6427da63deb7d1f7d4887f259a857c1b2ad1e6e34bc4",
+    "size": 2247,
   },
   {
     "path": "gamedata/configs/archived.ltx",
@@ -77,6 +77,16 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "path": "gamedata/levels/l01/level",
     "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
     "size": 8,
+  },
+  {
+    "path": "gamedata/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "gamedata/spawns/all.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
   },
   {
     "path": "install/database/gamedata.db",
@@ -104,6 +114,16 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "size": 19,
   },
   {
+    "path": "install/gamedata/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "install/gamedata/spawns/all.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
+  },
+  {
     "path": "rawdata/configs/archived.ltx",
     "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
     "size": 11,
@@ -119,14 +139,89 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "size": 13,
   },
   {
+    "path": "rawdata/particles.xr/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "rawdata/particles.xr/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
     "path": "rawdata/rawdata.xrf.json",
-    "sha256": "a16f2505be21caefae5236b9c43b7c14b65143284794c71da9101972fb960ac7",
-    "size": 433,
+    "sha256": "93968c6b696f5d62fd528be14be7f7f829070289f1f96f7f281b29c69553e15e",
+    "size": 2210,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/alife_spawns.ltx",
+    "sha256": "99333fc8122c1b0aec6e4acc01d268dc39fb1e536d0597f35dcffc236f896380",
+    "size": 277731,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/artefact_spawns.ltx",
+    "sha256": "74f05635921e79abbde4d4d185b12c2175367e111e140d50956376a2eb88dd5f",
+    "size": 23684,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_cross_tables.gct",
+    "sha256": "7a8f76d6ebe399962ca8a70412f7d88690cd4824f791fd7562f18a04ec86032c",
+    "size": 7920,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_edges.ltx",
+    "sha256": "20ee8c896e7091189caf225f62fbcf8c66006beb66ae952cd88ef6dc6e6cf2fd",
+    "size": 136177,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_header.ltx",
+    "sha256": "83976976408c452364be077f229b9170ba9f5cfcfc039591142b201dabc55913",
+    "size": 145,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_levels.ltx",
+    "sha256": "b211789e66b81b85ad51f9ed3bca383888262fbb12ea7b0adb7ef12d62425ff9",
+    "size": 631,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_points.ltx",
+    "sha256": "05ac5885f19c7e927b037b5ece781fdacd3e1b607d4d5ac8080fd3ee1d57cda5",
+    "size": 47239,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_vertices.ltx",
+    "sha256": "7d087b92ee372eef1c259af8f7b3c32b9bffd8c65ed130f83d656d749c98b716",
+    "size": 233422,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/header.ltx",
+    "sha256": "d3f2f2aad94d24ab79954b2dad922479e4e2c5caae16bcf957d8d278004a4284",
+    "size": 152,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/notes.txt",
+    "sha256": "217655f48dde4e0a45408a559183ec410abf98188b35ad563cb8c512f13d2269",
+    "size": 5,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrol_links.ltx",
+    "sha256": "b13ce0589d447cd40926a987fce51f47bcb052306d18b38e28492b51f39b07f1",
+    "size": 346036,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrol_points.ltx",
+    "sha256": "fdb950549ceeee6436e9bde018f0dc7880ebe2ed0c92759cdf1834bab0157b20",
+    "size": 1187401,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrols.ltx",
+    "sha256": "58f44fc39af53c5d9c364acb1b06aca4e29ce41e7168cbdd0d255029ccb51561",
+    "size": 497101,
   },
   {
     "path": "refused.json",
-    "sha256": "f19b25598123177356302a6bb7928c1d3ef580cc03dcd839cee7d6479743bf9c",
-    "size": 602,
+    "sha256": "d56324ca6506a2402412ca621e9efab748b6f22cad4f68ed3ed28de24aa26e98",
+    "size": 859,
   },
   {
     "path": "stage/configs/archived.ltx",
@@ -137,6 +232,81 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "path": "stage/configs/system.ltx",
     "sha256": "2d26d7689b0b3d13af6cae91ebd2f1728860a124da9b3c8457469a1199161af9",
     "size": 18,
+  },
+  {
+    "path": "unpacked/particles.xr/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "unpacked/particles.xr/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
+    "path": "unpacked/particles.xr/header.ltx",
+    "sha256": "40a40cc067c5ae41dec907d61c4abf415bfe05aff3908ca9920aeb4b9768a08c",
+    "size": 49,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/alife_spawns.ltx",
+    "sha256": "99333fc8122c1b0aec6e4acc01d268dc39fb1e536d0597f35dcffc236f896380",
+    "size": 277731,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/artefact_spawns.ltx",
+    "sha256": "74f05635921e79abbde4d4d185b12c2175367e111e140d50956376a2eb88dd5f",
+    "size": 23684,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_cross_tables.gct",
+    "sha256": "7a8f76d6ebe399962ca8a70412f7d88690cd4824f791fd7562f18a04ec86032c",
+    "size": 7920,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_edges.ltx",
+    "sha256": "20ee8c896e7091189caf225f62fbcf8c66006beb66ae952cd88ef6dc6e6cf2fd",
+    "size": 136177,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_header.ltx",
+    "sha256": "83976976408c452364be077f229b9170ba9f5cfcfc039591142b201dabc55913",
+    "size": 145,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_levels.ltx",
+    "sha256": "b211789e66b81b85ad51f9ed3bca383888262fbb12ea7b0adb7ef12d62425ff9",
+    "size": 631,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_points.ltx",
+    "sha256": "05ac5885f19c7e927b037b5ece781fdacd3e1b607d4d5ac8080fd3ee1d57cda5",
+    "size": 47239,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_vertices.ltx",
+    "sha256": "7d087b92ee372eef1c259af8f7b3c32b9bffd8c65ed130f83d656d749c98b716",
+    "size": 233422,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/header.ltx",
+    "sha256": "d3f2f2aad94d24ab79954b2dad922479e4e2c5caae16bcf957d8d278004a4284",
+    "size": 152,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrol_links.ltx",
+    "sha256": "b13ce0589d447cd40926a987fce51f47bcb052306d18b38e28492b51f39b07f1",
+    "size": 346036,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrol_points.ltx",
+    "sha256": "fdb950549ceeee6436e9bde018f0dc7880ebe2ed0c92759cdf1834bab0157b20",
+    "size": 1187401,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrols.ltx",
+    "sha256": "58f44fc39af53c5d9c364acb1b06aca4e29ce41e7168cbdd0d255029ccb51561",
+    "size": 497101,
   },
 ]
 `;

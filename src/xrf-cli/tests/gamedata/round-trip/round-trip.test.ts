@@ -2,6 +2,7 @@ import * as fs from "node:fs";
 
 import { beforeAll, describe, expect, it } from "@jest/globals";
 
+import { gamedata } from "#/xrf-cli/test/constants";
 import { envelopeAt } from "#/xrf-cli/test/envelope";
 import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
@@ -12,8 +13,8 @@ const FSGAME = [
 ].join("\n");
 
 /**
- * A whole gamedata through the tree-level commands: an installation, one file of it only in an archive, decompiled into
- * rawdata, compiled back and compared with the installation. Then the same tree after both sides changed: an edit a
+ * A whole gamedata through the tree-level commands: an installation, one file of it only in an archive and two that
+ * rawdata holds as folders, decompiled into rawdata, compiled back and compared with the installation. Then the same tree after both sides changed: an edit a
  * second decompile must not lose, an SDK source no rule compiles, and a source gone from the rawdata.
  */
 describe("gamedata round trip", () => {
@@ -35,6 +36,9 @@ describe("gamedata round trip", () => {
     box.write("install/gamedata/levels/l01/level", "geometry");
     box.write("install/gamedata/levels/mp_pool/level", "a multiplayer level");
     box.write("install/fsgame.ltx", FSGAME);
+    fs.mkdirSync(box.at("install/gamedata/spawns"), { recursive: true });
+    fs.copyFileSync(gamedata("particles.xr"), box.at("install/gamedata/particles.xr"));
+    fs.copyFileSync(gamedata("spawns/all.spawn"), box.at("install/gamedata/spawns/all.spawn"));
     box.run("archive pack", [box.at("stage"), "--dest", box.at("install/database"), "--name", "gamedata", "--silent"]);
 
     decompile = run("decompile", "decompile", [
@@ -56,6 +60,8 @@ describe("gamedata round trip", () => {
 
     box.write("rawdata/configs/system.ltx", "[edited]\n");
     box.write("rawdata/objects/crate.object", "an SDK source");
+    box.write("rawdata/spawns/all.spawn/notes.txt", "to do");
+    fs.rmSync(box.at("rawdata/particles.xr/header.ltx"));
     fs.rmSync(box.at("rawdata/levels"), { recursive: true });
     box.write("install/gamedata/Configs/System.ltx", "[updated]\n");
 
@@ -68,36 +74,67 @@ describe("gamedata round trip", () => {
   it("should compile back every file the installation gives, archived ones too", () => {
     expect(decompile.exitCode).toBe(0);
     expect(compile.exitCode).toBe(0);
-    expect(report("decompile")).toMatchObject({ written: 3, excluded: 1, refused: [] });
-    expect(report("compile")).toMatchObject({ written: 3, refused: [], orphans: [] });
+    expect(report("decompile")).toMatchObject({
+      rules: { kept: { written: 3 }, particles: { written: 3 }, spawn: { written: 12 } },
+      excluded: 1,
+      unconverted: [],
+      refused: [],
+    });
+    expect(report("compile")).toMatchObject({
+      rules: { kept: { written: 3 }, particles: { written: 1 }, spawn: { written: 1 } },
+      refused: [],
+      orphans: [],
+    });
     expect(compare.exitCode).toBe(0);
-    expect(report("compare")).toMatchObject({ identical: 3, different: [], missing: [], extra: [] });
+    expect(report("compare")).toMatchObject({ identical: 5, different: [], missing: [], extra: [] });
     expect(fs.readFileSync(box.at("gamedata/configs/archived.ltx"), "utf8")).toBe("[archived]\n");
+  });
+
+  it("should hold a packed file as the folder its own command unpacks", () => {
+    for (const [file, command] of [
+      ["particles.xr", "particle unpack"],
+      ["spawns/all.spawn", "spawn unpack"],
+    ] as const) {
+      const unpacked: string = box.at(`unpacked/${file}`);
+
+      box.run(command, [gamedata(file), "--dest", unpacked, "--silent"]);
+
+      // The library's header is gone from the rawdata by now, as the findings need it.
+      for (const name of fs.readdirSync(unpacked).filter((name) => name !== "header.ltx")) {
+        expect(box.sha(`rawdata/${file}/${name}`)).toBe(box.sha(`unpacked/${file}/${name}`));
+      }
+    }
   });
 
   it("should write nothing when nothing changed", () => {
     expect(again.exitCode).toBe(0);
-    expect(report("again")).toMatchObject({ written: 0, unchanged: 3 });
+    expect(report("again")).toMatchObject({
+      rules: {
+        kept: { written: 0, unchanged: 3 },
+        particles: { written: 0, unchanged: 1 },
+        spawn: { written: 0, unchanged: 1 },
+      },
+    });
   });
 
   it("should refuse to lose an edit until told to", () => {
     expect(report("refused")).toMatchObject({
       excluded: 1,
-      edited: ["levels\\l01\\level"],
+      edited: ["levels\\l01\\level", "particles.xr\\header.ltx"],
       refused: [{ path: "configs\\system.ltx" }],
     });
-    expect(report("forced")).toMatchObject({ written: 1, refused: [] });
+    expect(report("forced")).toMatchObject({ rules: { kept: { written: 1 } }, refused: [] });
     expect(fs.readFileSync(box.at("rawdata/configs/system.ltx"), "utf8")).toBe("[updated]\n");
   });
 
   it("should name what no rule takes and what no source gives", () => {
     expect(report("findings")).toMatchObject({
-      written: 1,
-      refused: [{ path: "objects\\crate.object" }],
+      rules: { kept: { written: 1 }, spawn: { unchanged: 1 } },
+      refused: [{ path: "objects\\crate.object" }, { path: "particles.xr" }, { path: "spawns\\all.spawn\\notes.txt" }],
       orphans: ["levels\\l01\\level"],
     });
     expect(report("different")).toMatchObject({
-      identical: 2,
+      identical: 4,
       different: [{ path: "configs\\system.ltx" }],
       missing: ["levels\\mp_pool\\level"],
     });
