@@ -1483,6 +1483,7 @@ exports[`docs generate should render sprite.md 1`] = `
   "| \`-d, --dest <dest>\` |  |  | Folder the packed sheets are written to, defaults to the base folder |",
   "| \`--file <file>...\` |  |  | Name of a described file to pack, repeatable; packs every described file if omitted |",
   "| \`--strict\` |  |  | Fail on a sprite that cannot be read instead of leaving its place empty |",
+  "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
   "| \`--refuse-links\` |  |  | Refuse to write through links or junctions already below the destination, instead of following them |",
   "| \`-s, --silent\` |  |  | Turn off logging |",
   "| \`-v, --verbose\` |  |  | Turn on verbose logging |",
@@ -1902,8 +1903,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/sprite.md",
-    "sha256": "b1425f30394a4b5284b5d12077bd2905edba27d4a0ff41a37712fe861fad6f7c",
-    "size": 5435,
+    "sha256": "bedf0570e2afd671d033cf423c939e857b46a1fb401e2c439dd64a0f0b9df589",
+    "size": 5554,
   },
   {
     "path": "docs/thm.md",
@@ -2002,8 +2003,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/sprite.md",
-    "sha256": "b1425f30394a4b5284b5d12077bd2905edba27d4a0ff41a37712fe861fad6f7c",
-    "size": 5435,
+    "sha256": "bedf0570e2afd671d033cf423c939e857b46a1fb401e2c439dd64a0f0b9df589",
+    "size": 5554,
   },
   {
     "path": "foreign/thm.md",

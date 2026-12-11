@@ -98,10 +98,10 @@ describe("gamedata list source modes", () => {
     const install = box.at("install").replaceAll("\\", "/");
 
     expect(directory.exitCode).toBe(0);
+    // The engine opens a volume as an archive and never as a loose file, so `database\gamedata.db` is not listed.
     expect(report.result).toMatchObject({
       origin: box.at("install"),
       entries: [
-        { container: install, isArchived: false, logicalPath: "database\\gamedata.db" },
         { container: install, isArchived: false, logicalPath: "fsgame.ltx" },
         { container: install, isArchived: false, logicalPath: "gamedata\\configs\\system.ltx" },
       ],

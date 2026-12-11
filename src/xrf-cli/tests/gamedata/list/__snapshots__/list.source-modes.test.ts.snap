@@ -131,11 +131,6 @@ exports[`gamedata list source modes should record every supported source-mode re
       {
         "container": "<sandbox>/install",
         "isArchived": false,
-        "logicalPath": "database\\gamedata.db",
-      },
-      {
-        "container": "<sandbox>/install",
-        "isArchived": false,
         "logicalPath": "fsgame.ltx",
       },
       {
@@ -269,8 +264,8 @@ exports[`gamedata list source modes should write the expected files 1`] = `
   },
   {
     "path": "directory.json",
-    "sha256": "6bb8ffe38de653498bd28645f378740477863c0e158118d9363507ca33a4db4c",
-    "size": 1020,
+    "sha256": "584298f979519492896640c8d979fd5be5a640712920abaebf9873b9ff30ab57",
+    "size": 885,
   },
   {
     "path": "install/database/gamedata.db",

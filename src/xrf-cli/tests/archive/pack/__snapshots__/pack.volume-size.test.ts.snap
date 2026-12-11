@@ -33,7 +33,7 @@ exports[`archive pack volume size should refuse a mistyped cap even with the fla
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Invalid error: Archive volume size must not exceed 34359738368 bytes, got 41943040000. Nothing lifts this bound; check the number for a stray digit.",
+    "Error: Invalid error: Archive volume size must not exceed 4294967295 bytes, the most a volume's 32-bit sizes and offsets declare, got 41943040000. Nothing lifts this bound; check the number for a stray digit.",
   ],
   "stdout": [],
 }

@@ -56,7 +56,7 @@ exports[`externs export invalid declarations should report what the declarations
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Invalid error: Duplicate extern 'xr_effects.give_item' declared in 'externs.ts' and 'externs.ts'.",
+            "message": "Invalid error: Duplicate extern 'xr_effects.give_item' declared at externs.ts:3:1 and externs.ts:4:1.",
             "ruleId": "externs.declarations",
             "severity": "failure",
             "subject": "<sandbox>/duplicate",
@@ -79,8 +79,8 @@ exports[`externs export invalid declarations should write the expected files 1`]
 [
   {
     "path": "duplicate.json",
-    "sha256": "cca72075ab2d983d50dcb62c4a1c7391878bc0dbcdf9dc843800c806e144c111",
-    "size": 892,
+    "sha256": "9eaf996219369b9e1f2dbedaf2cd2cb9a4558dca19fc88c185253d39ad5c8e08",
+    "size": 896,
   },
   {
     "path": "duplicate/externs.ts",
