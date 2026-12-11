@@ -534,7 +534,7 @@ exports[`docs generate should render gamedata.md 1`] = `
   "",
   "## \`xrf-cli gamedata compare\`",
   "",
-  "Compare a gamedata with another, byte for byte. Build records and a repository's own files are no part of either",
+  "Compare a gamedata with another: byte for byte, but for models, which are compared by what the engine reads. Build records and a repository's own files are no part of either",
   "",
   "\`\`\`txt",
   "xrf-cli gamedata compare [OPTIONS] --reference <reference> <path>",
@@ -1915,8 +1915,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/gamedata.md",
-    "sha256": "48303ab218bc8adf6f72e2e2bc96fd86bb724286a75f483c5b85b8eca9993cb4",
-    "size": 6459,
+    "sha256": "e96f50fe4aaaa63c1e93566a9af2cf6e6b133833810bdda7eceed713edcf6740",
+    "size": 6520,
   },
   {
     "path": "docs/gamemtl.md",
@@ -2010,8 +2010,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/gamedata.md",
-    "sha256": "48303ab218bc8adf6f72e2e2bc96fd86bb724286a75f483c5b85b8eca9993cb4",
-    "size": 6459,
+    "sha256": "e96f50fe4aaaa63c1e93566a9af2cf6e6b133833810bdda7eceed713edcf6740",
+    "size": 6520,
   },
   {
     "path": "foreign/gamemtl.md",

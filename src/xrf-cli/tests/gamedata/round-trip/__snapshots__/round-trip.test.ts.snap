@@ -4,19 +4,20 @@ exports[`gamedata round trip should print what it did 1`] = `
 [
   [
     "Workers: <workers> (auto)",
-    "Decompiled <sandbox>/install into <sandbox>/rawdata: 18 file(s) written, 0 unchanged, 1 excluded",
+    "Decompiled <sandbox>/install into <sandbox>/rawdata: 20 file(s) written, 0 unchanged, 1 excluded",
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 5 file(s) written, 0 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 6 file(s) written, 0 unchanged",
   ],
   [
     "Workers: <workers> (auto)",
-    "<sandbox>/gamedata is the same as <sandbox>/install: 5 file(s)",
+    "1 model(s) have other bytes, of which the engine reads the same",
+    "<sandbox>/gamedata is the same as <sandbox>/install: 6 file(s)",
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 5 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 6 unchanged",
   ],
 ]
 `;
@@ -25,43 +26,43 @@ exports[`gamedata round trip should write the expected files 1`] = `
 [
   {
     "path": "again.json",
-    "sha256": "588585363555f1ba0f9e804ee3d8d1f27de7f165600b1241178694224ea5bbad",
-    "size": 582,
+    "sha256": "0dc9313a961cbfd525c95946183dac42e2476e89040dda45132877db2f82f37b",
+    "size": 653,
   },
   {
     "path": "compare.json",
-    "sha256": "e20f88c8c16fec25f624bc986dedae59ef530658e267ac314b94fb8500c98c98",
-    "size": 403,
+    "sha256": "5cbfd29aed11707e56c69ed57ead1cf65ac5a4186c77c3009c9f7fa686120cc9",
+    "size": 445,
   },
   {
     "path": "compile.json",
-    "sha256": "9d5fb05b1e2b2203aa665eee1b10d23073af742c9e5beebd2512cd4491a4db59",
-    "size": 582,
+    "sha256": "4e9cada976c828f0ffeef04d2fc003e19f0466bb43432f4cc5f28052e7abafd2",
+    "size": 653,
   },
   {
     "path": "decompile.json",
-    "sha256": "5b68615d6c3351a74342c57c0f3ee3ee1e1f59a2a4c1d7de2c8753d045ae574f",
-    "size": 645,
+    "sha256": "7c1c28e9b8dc01a4d8816e5dd1d95fcaaec134e125d344a384bca2aba554efc6",
+    "size": 716,
   },
   {
     "path": "different.json",
-    "sha256": "50203a568ac3d862e1744d5d05ff2ce70bfd0c92c61af58d66a557a5800c5c47",
-    "size": 546,
+    "sha256": "f1e586ca6fa2f4b83306e8806f277c147851e13dd5faae8e90b4c6562489d028",
+    "size": 588,
   },
   {
     "path": "findings.json",
-    "sha256": "f6f933074e3e751c97383abf7890b7ca4a53cea88c45b31c2c505868792585f7",
-    "size": 929,
+    "sha256": "e618369d511ccd4885062a7625a9d7fc1dc6f79b836ec5705d9133ffeebae4c0",
+    "size": 994,
   },
   {
     "path": "forced.json",
-    "sha256": "d7c78b513675d59fcff8199ffb01fa9d2c7e08cb980f834f97105e259b6a076f",
-    "size": 711,
+    "sha256": "7076ab553196ec5e1d071e1e17812c7c2ddf29f7c5ae48188d0d10c3c57798c3",
+    "size": 782,
   },
   {
     "path": "gamedata/build.xrf.json",
-    "sha256": "08fe5a8db040879cbb7b6427da63deb7d1f7d4887f259a857c1b2ad1e6e34bc4",
-    "size": 2247,
+    "sha256": "260ef9bf376f9773dbe733efd9026bb7338ad9272cd752ea011cc419611e7973",
+    "size": 2654,
   },
   {
     "path": "gamedata/configs/archived.ltx",
@@ -77,6 +78,11 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "path": "gamedata/levels/l01/level",
     "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
     "size": 8,
+  },
+  {
+    "path": "gamedata/meshes/hud/bolt.ogf",
+    "sha256": "1646f0bdd6a31929ac46a0dfb5dfefd7975714fad6a65d36fdcfcb5af68f3391",
+    "size": 13803,
   },
   {
     "path": "gamedata/particles.xr",
@@ -114,6 +120,11 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "size": 19,
   },
   {
+    "path": "install/gamedata/meshes/hud/bolt.ogf",
+    "sha256": "2c41c8c88a51e20277009d457b479083e7b3719b959d1576d1e2e3208c2cd224",
+    "size": 13867,
+  },
+  {
     "path": "install/gamedata/particles.xr",
     "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
     "size": 1184775,
@@ -134,9 +145,19 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "size": 10,
   },
   {
-    "path": "rawdata/objects/crate.object",
+    "path": "rawdata/maps/l01.level",
     "sha256": "7b6b66782cca00c7499eebd60d0582ea3cdbc4f659710ef375136a83163800aa",
     "size": 13,
+  },
+  {
+    "path": "rawdata/objects/hud/bolt.object",
+    "sha256": "7b512ccf06638d4dc5086790bd1aad58772a567a5d2b3c141eb4b80913ec86ec",
+    "size": 24437,
+  },
+  {
+    "path": "rawdata/objects/hud/bolt.object.xrf.json",
+    "sha256": "930f3addc7e949f8234eba9879ace476c03dcfa880b99d685cf11058e0b10220",
+    "size": 227,
   },
   {
     "path": "rawdata/particles.xr/effects.ltx",
@@ -150,8 +171,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "rawdata/rawdata.xrf.json",
-    "sha256": "93968c6b696f5d62fd528be14be7f7f829070289f1f96f7f281b29c69553e15e",
-    "size": 2210,
+    "sha256": "4ab99ad09ec1da49f2be1f1e94c3a32483033e3ff852fd693f4daaf3325af206",
+    "size": 2439,
   },
   {
     "path": "rawdata/spawns/all.spawn/alife_spawns.ltx",
@@ -220,8 +241,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "refused.json",
-    "sha256": "d56324ca6506a2402412ca621e9efab748b6f22cad4f68ed3ed28de24aa26e98",
-    "size": 859,
+    "sha256": "25f63c6ed00928520bfc2ad9de10a45f994e43422abdaa032d21e9d717ad108b",
+    "size": 930,
   },
   {
     "path": "stage/configs/archived.ltx",
@@ -232,6 +253,21 @@ exports[`gamedata round trip should write the expected files 1`] = `
     "path": "stage/configs/system.ltx",
     "sha256": "2d26d7689b0b3d13af6cae91ebd2f1728860a124da9b3c8457469a1199161af9",
     "size": 18,
+  },
+  {
+    "path": "unpacked/bolt.object",
+    "sha256": "7b512ccf06638d4dc5086790bd1aad58772a567a5d2b3c141eb4b80913ec86ec",
+    "size": 24437,
+  },
+  {
+    "path": "unpacked/bolt.object.xrf.json",
+    "sha256": "930f3addc7e949f8234eba9879ace476c03dcfa880b99d685cf11058e0b10220",
+    "size": 227,
+  },
+  {
+    "path": "unpacked/bolt.ogf",
+    "sha256": "1646f0bdd6a31929ac46a0dfb5dfefd7975714fad6a65d36fdcfcb5af68f3391",
+    "size": 13803,
   },
   {
     "path": "unpacked/particles.xr/effects.ltx",

@@ -6,7 +6,7 @@ exports[`gamedata command help should keep each leaf command's help stable 1`] =
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Compare a gamedata with another, byte for byte. Build records and a repository's own files are no part of either",
+      "Compare a gamedata with another: byte for byte, but for models, which are compared by what the engine reads. Build records and a repository's own files are no part of either",
       "",
       "Usage: xrf-cli gamedata compare [OPTIONS] --reference <reference> <path>",
       "",
