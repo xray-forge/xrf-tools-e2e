@@ -25,7 +25,7 @@ exports[`equipment sprite roundtrip should pack the icons back into a sheet 1`] 
   "stdout": [
     "Packing the equipment sprite",
     "System ltx: <resources>/gamedata/configs/system.ltx",
-    "Source icons folder: <sandbox>/icons",
+    "Source icons directory: <sandbox>/icons",
     "Sprite file: <sandbox>/repacked.dds",
     "Packed 4 icons in BC3RgbaUnorm format",
     "Saved the packed equipment sprite <sandbox>/repacked.dds in <duration>",

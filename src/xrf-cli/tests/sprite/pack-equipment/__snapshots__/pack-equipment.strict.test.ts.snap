@@ -9,7 +9,7 @@ exports[`sprite pack-equipment strict mode should pack what it has when an icon 
   "stdout": [
     "Packing the equipment sprite",
     "System ltx: <resources>/gamedata/configs/system.ltx",
-    "Source icons folder: <sandbox>/icons",
+    "Source icons directory: <sandbox>/icons",
     "Sprite file: <sandbox>/lenient.dds",
     "Packed 3 icons in BC3RgbaUnorm format",
     "Saved the packed equipment sprite <sandbox>/lenient.dds in <duration>",
@@ -27,7 +27,7 @@ exports[`sprite pack-equipment strict mode should refuse a missing icon under st
   "stdout": [
     "Packing the equipment sprite",
     "System ltx: <resources>/gamedata/configs/system.ltx",
-    "Source icons folder: <sandbox>/icons",
+    "Source icons directory: <sandbox>/icons",
     "Sprite file: <sandbox>/strict.dds",
   ],
 }

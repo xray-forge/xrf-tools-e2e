@@ -7,7 +7,7 @@ exports[`sprite pack-equipment gamedata resolution should resolve a custom icon 
   "stdout": [
     "Packing the equipment sprite",
     "System ltx: <sandbox>/custom.ltx",
-    "Source icons folder: <sandbox>/icons",
+    "Source icons directory: <sandbox>/icons",
     "Sprite file: <sandbox>/with-gamedata.dds",
     "Packed 2 icons in BC3RgbaUnorm format",
     "Saved the packed equipment sprite <sandbox>/with-gamedata.dds in <duration>",
@@ -24,7 +24,7 @@ exports[`sprite pack-equipment gamedata resolution should skip a custom icon pat
   "stdout": [
     "Packing the equipment sprite",
     "System ltx: <sandbox>/custom.ltx",
-    "Source icons folder: <sandbox>/icons",
+    "Source icons directory: <sandbox>/icons",
     "Sprite file: <sandbox>/without-gamedata.dds",
     "Packed 1 icons in BC3RgbaUnorm format",
     "Saved the packed equipment sprite <sandbox>/without-gamedata.dds in <duration>",
