@@ -26,7 +26,7 @@ exports[`level compile ai should write level.ai beside the build files and only 
   },
   {
     "path": "draft/level.ai",
-    "sha256": "e923feaba3764ec82d537199f29b4666750b1592e0a4184a3de52d9b770adf13",
+    "sha256": "f54f9f16d80eb9a446be78547cb72deb7a80a1fa836fd58a16a8b2f94e1c0e2d",
     "size": 148,
   },
   {
@@ -66,7 +66,7 @@ exports[`level compile ai should write level.ai beside the build files and only 
   },
   {
     "path": "gamedata/levels/test_level/level.ai",
-    "sha256": "5b3a85529ac781c75a9143742441e0da55d4a05c908b9ef0a94818f77d7844aa",
+    "sha256": "7663de717c75d906bc21838d0cd37ad8a76bce333263f3332653d753a115cbdb",
     "size": 148,
   },
   {

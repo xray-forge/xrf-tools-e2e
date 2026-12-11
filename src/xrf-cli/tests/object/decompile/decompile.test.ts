@@ -8,8 +8,8 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
  * `object decompile` of a skeleton OGF into an SDK `.object` with its provenance sidecar, its refusal of an object
  * already there, and a forced decompile over it.
  *
- * `dev_bolt_hud.ogf` is the corpus's two-bone HUD skeleton. A sidecar names the binary's version and the time it was
- * written, so those two members are masked before it is recorded, and its bytes are kept out of the manifest.
+ * `dev_bolt_hud.ogf` is the corpus's two-bone HUD skeleton. A sidecar names no path, time or version, so its bytes are
+ * recorded as any file's are.
  */
 describe("object decompile", () => {
   const box = new Sandbox(__filename);
@@ -52,12 +52,8 @@ describe("object decompile", () => {
     expect(first).toMatchSnapshot();
   });
 
-  it("should record where the object came from beside it", () => {
-    expect({
-      ...(box.json("objects/bolt.object.xrf.json") as Record<string, unknown>),
-      decompiledAt: "<time>",
-      toolVersion: "<version>",
-    }).toMatchSnapshot();
+  it("should record what it guessed beside the object", () => {
+    expect(box.json("objects/bolt.object.xrf.json")).toMatchSnapshot();
   });
 
   it("should refuse an object already there unforced, writing nothing", () => {
@@ -77,10 +73,6 @@ describe("object decompile", () => {
   });
 
   it("should write the object, its sidecar and only the requested reports", () => {
-    expect(
-      box
-        .manifest({ normalized: ["first.json", "refused.json", "forced.json"] })
-        .map((file) => (file.path.endsWith(".xrf.json") ? { path: file.path } : file))
-    ).toMatchSnapshot();
+    expect(box.manifest({ normalized: ["first.json", "refused.json", "forced.json"] })).toMatchSnapshot();
   });
 });

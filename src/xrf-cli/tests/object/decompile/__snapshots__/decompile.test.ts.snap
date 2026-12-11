@@ -50,9 +50,8 @@ exports[`object decompile should decompile the skeleton into an object 2`] = `
 }
 `;
 
-exports[`object decompile should record where the object came from beside it 1`] = `
+exports[`object decompile should record what it guessed beside the object 1`] = `
 {
-  "decompiledAt": "<time>",
   "inferred": [
     "surfaceNames",
     "surfaceCompilerShaders",
@@ -62,11 +61,7 @@ exports[`object decompile should record where the object came from beside it 1`]
     "smoothing",
     "twoSidedSurfaces",
   ],
-  "source": "<resources>/gamedata/meshes/ogf/dev_bolt_hud.ogf",
-  "sourceSha256": "2c41c8c88a51e20277009d457b479083e7b3719b959d1576d1e2e3208c2cd224",
   "tangents": "actorEditor",
-  "tool": "xrf-cli object decompile",
-  "toolVersion": "<version>",
 }
 `;
 
@@ -109,6 +104,8 @@ exports[`object decompile should write the object, its sidecar and only the requ
   },
   {
     "path": "objects/bolt.object.xrf.json",
+    "sha256": "3f90b2410a8c1f00120231c941d9c5e8254080fa42afe72e29634c4871ddcfc3",
+    "size": 205,
   },
   {
     "path": "refused.json",

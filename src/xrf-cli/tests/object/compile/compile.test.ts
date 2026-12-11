@@ -89,10 +89,6 @@ describe("object compile", () => {
   });
 
   it("should write the models and only the requested reports", () => {
-    expect(
-      box
-        .manifest({ normalized: ["box.json", "grass.json", "refused.json"] })
-        .map((file) => (file.path.endsWith(".xrf.json") ? { path: file.path } : file))
-    ).toMatchSnapshot();
+    expect(box.manifest({ normalized: ["box.json", "grass.json", "refused.json"] })).toMatchSnapshot();
   });
 });

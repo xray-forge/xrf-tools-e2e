@@ -86,6 +86,8 @@ exports[`object compile should write the models and only the requested reports 1
   },
   {
     "path": "back/grass.object.xrf.json",
+    "sha256": "a76c0509604ae3813f8e86ff5f1fdfb8d2b47074a415f163cb541bd5da0d7778",
+    "size": 262,
   },
   {
     "path": "box.json",

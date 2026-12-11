@@ -18,8 +18,8 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
  * gamedata's, also by default.
  *
  * The light, details and AI covers are traced, so the scene's bytes are not recorded: the forced decompile is held to
- * the first's bytes instead, and the recording keeps each file's size alone. A sidecar names the binary's version, the
- * time and the source's absolute path, so its size is not recorded either.
+ * the first's bytes instead, its sidecars' with them, and the recording keeps each file's size alone. A sidecar spells
+ * traced numbers out as text, so its size is not recorded either.
  */
 describe("level decompile", () => {
   const box = new Sandbox(__filename);
@@ -132,7 +132,7 @@ describe("level decompile", () => {
     expect(after[AUTHORED]).toBe(held[AUTHORED]);
     expect(after[NOTES]).toBe(held[NOTES]);
 
-    for (const file of Object.keys(decompiled).filter((it) => !isSidecar(it))) {
+    for (const file of Object.keys(decompiled)) {
       expect([file, after[file]]).toEqual([file, decompiled[file]]);
     }
   });
