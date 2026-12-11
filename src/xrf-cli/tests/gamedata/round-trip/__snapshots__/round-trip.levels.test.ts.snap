@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`gamedata round trip of a level and its spawn should print what it did 1`] = `
+[
+  [
+    "Workers: <workers> (auto)",
+    "Not held as its sources, levels\\chain\\build_details.dds: the level's scene would not give it back",
+    "Not held as its sources, levels\\chain\\level.details: the level's scene would not give it back: No library detail object draws its 8 vertices and 4 triangles; the level keeps only its place in the atlas, not its texture, so its corners plant nothing",
+    "Decompiled <sandbox>/gamedata into <sandbox>/rawdata: 24 file(s) written, 0 unchanged, 0 excluded",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "22 file(s) are the same",
+  ],
+]
+`;

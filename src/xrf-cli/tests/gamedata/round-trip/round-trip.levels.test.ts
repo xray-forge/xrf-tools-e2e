@@ -1,0 +1,102 @@
+import * as fs from "node:fs";
+
+import { beforeAll, describe, expect, it } from "@jest/globals";
+
+import { resource } from "#/xrf-cli/test/constants";
+import { envelopeAt } from "#/xrf-cli/test/envelope";
+import { ENGINE_MATERIALS, writeGameMaterials } from "#/xrf-cli/test/game-materials";
+import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
+
+const LEVEL = "levels/chain";
+const RECIPE = "spawns/all.spawn/game_spawn.ltx";
+
+/**
+ * A level and the game spawn built from it through the tree-level commands: `levels/chain`'s scene and a recipe naming
+ * it, added to a decompiled library of materials, shaders and textures, compiled into a gamedata, decompiled back into
+ * rawdata and compiled again. Then a spawn whose recipe names a level no one compiles, and another profile over what
+ * the first left.
+ *
+ * Every compile is a draft, traced wherever this machine traces, so the level's files are held to each other and their
+ * bytes not recorded.
+ */
+describe("gamedata round trip of a level and its spawn", () => {
+  const box = new Sandbox(__filename);
+
+  let decompile: CliResult;
+  let compare: CliResult;
+  let otherProfile: CliResult;
+  let recipe: string;
+
+  const report = (name: string): unknown => envelopeAt(box.at(`${name}.json`)).result;
+  const run = (name: string, command: string, args: Array<string>, expectExit: number = 0): CliResult =>
+    box.run(`gamedata ${command}`, [...args, "--report", box.at(`${name}.json`)], { expectExit });
+  const compile = (name: string, source: string, destination: string, expectExit: number = 0): CliResult =>
+    run(name, "compile", [box.at(source), "--dest", box.at(destination), "--profile", "dev"], expectExit);
+
+  beforeAll(() => {
+    box.copyIn(resource("levels/chain/gamedata"), "library");
+    writeGameMaterials(box.at("library/gamemtl.xr"), ENGINE_MATERIALS);
+    run("library", "decompile", [box.at("library"), "--dest", box.at("authored")]);
+    fs.cpSync(resource("levels/chain/rawdata"), box.at("authored"), { recursive: true });
+    box.write(`authored/${RECIPE}`, "[game_spawn]\nlevels = chain\n");
+
+    compile("authored", "authored", "gamedata");
+    decompile = run("decompile", "decompile", [box.at("gamedata"), "--dest", box.at("rawdata")]);
+    recipe = fs.readFileSync(box.at(`rawdata/${RECIPE}`), "utf8");
+    compile("compile", "rawdata", "again");
+    compare = run("compare", "compare", [box.at("again"), "--reference", box.at("gamedata")], 3);
+
+    otherProfile = box.run("gamedata compile", [box.at("rawdata"), "--dest", box.at("again")], { expectExit: 1 });
+    box.write(`rawdata/${RECIPE}`, "[game_spawn]\nlevels = chain, missing\n");
+    compile("missing", "rawdata", "again", 3);
+  });
+
+  it("should compile a scene into the files of its level and a recipe into the spawn of it", () => {
+    expect(report("authored")).toMatchObject({
+      rules: { gameSpawn: { written: 1 }, level: { written: 15 } },
+      refused: [],
+      orphans: [],
+      incomplete: [],
+    });
+
+    for (const name of ["level", "level.geom", "level.cform", "level.ai", "level.details", "level.spawn"]) {
+      expect(fs.existsSync(box.at(`gamedata/${LEVEL}/${name}`))).toBe(true);
+    }
+
+    for (const name of ["build.prj", "build.aimap", "build.details"]) {
+      expect(fs.existsSync(box.at(`gamedata/${LEVEL}/${name}`))).toBe(false);
+    }
+  });
+
+  it("should hold the level as its scene and the spawn as the levels it is of", () => {
+    expect(report("decompile")).toMatchObject({
+      rules: { gameSpawn: { written: 1 } },
+      // No `.dm` of the library draws the grass, so the grid stays as it is.
+      unconverted: [{ path: "levels\\chain\\build_details.dds" }, { path: "levels\\chain\\level.details" }],
+      refused: [],
+      incomplete: [],
+    });
+    expect(recipe.replaceAll("\r\n", "\n")).toBe("[game_spawn]\nlevels = chain\n");
+    expect(fs.existsSync(box.at("rawdata/levels/chain.level"))).toBe(true);
+    expect(fs.existsSync(box.at(`rawdata/${LEVEL}/level`))).toBe(false);
+  });
+
+  it("should compile the decompiled tree into the same gamedata but for a sector the scene now names", () => {
+    expect(report("compare")).toMatchObject({
+      different: [{ path: "levels\\chain\\level.ltx", reason: "the reference has no [sub_level_map] 0" }],
+      missing: [],
+      extra: [],
+    });
+  });
+
+  it("should refuse a spawn of a level it does not compile, and another profile over a draft", () => {
+    expect(report("missing")).toMatchObject({
+      refused: [{ path: "spawns\\all.spawn", reason: expect.stringContaining("levels\\missing\\level.ai") }],
+    });
+    expect(otherProfile.stderr.join("\n")).toContain("the profile dev");
+  });
+
+  it("should print what it did", () => {
+    expect([decompile, compare].map((result) => result.stdout)).toMatchSnapshot();
+  });
+});

@@ -80,7 +80,8 @@ describe("gamedata round trip", () => {
     expect(report("decompile")).toMatchObject({
       rules: { kept: { written: 3 }, model: { written: 2 }, particles: { written: 3 }, spawn: { written: 12 } },
       excluded: 1,
-      unconverted: [],
+      // No scene gives back a level that does not read.
+      unconverted: [{ path: "levels\\l01\\level" }],
       refused: [],
     });
     expect(report("compile")).toMatchObject({
