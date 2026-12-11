@@ -13,8 +13,9 @@ const RECIPE = "spawns/all.spawn/game_spawn.ltx";
 /**
  * A level and the game spawn built from it through the tree-level commands: `levels/chain`'s scene and a recipe naming
  * it, added to a decompiled library of materials, shaders and textures, compiled into a gamedata, decompiled back into
- * rawdata and compiled again. Then a compile with nothing changed, the spawn's recipe edited and only the level
- * compiled, a check, a spawn whose recipe names a level no one compiles, and another profile over what the first left.
+ * rawdata and compiled again. Then a compile with nothing changed, a light of the scene edited and everything compiled,
+ * the spawn's recipe edited and only the level compiled, a check, a spawn whose recipe names a level no one compiles,
+ * and another profile over what the first left.
  *
  * Every compile is a draft, traced wherever this machine traces, so the level's files are held to each other and their
  * bytes not recorded.
@@ -27,6 +28,7 @@ describe("gamedata round trip of a level and its spawn", () => {
   let otherProfile: CliResult;
   let targeted: CliResult;
   let recipe: string;
+  let light: string;
 
   const report = (name: string): unknown => envelopeAt(box.at(`${name}.json`)).result;
   const run = (name: string, command: string, args: Array<string>, expectExit: number = 0): CliResult =>
@@ -55,6 +57,9 @@ describe("gamedata round trip of a level and its spawn", () => {
 
     otherProfile = box.run("gamedata compile", [box.at("rawdata"), "--dest", box.at("again")], { expectExit: 1 });
     compile("unchanged", "rawdata", "again");
+    light = fs.readFileSync(box.at(`rawdata/${LEVEL}/light.part`), "utf8");
+    box.write(`rawdata/${LEVEL}/light.part`, light.replace(/(brightness\s*=\s*)1\.0+/, "$10.500000"));
+    compile("relit", "rawdata", "again");
     box.write(`rawdata/${RECIPE}`, "[game_spawn]\nlevels = chain, missing\n");
     targeted = compile("targeted", "rawdata", "again", 3, ["--levels", "chain"]);
     compile("check", "rawdata", "again", 3, ["--check"]);
@@ -115,6 +120,24 @@ describe("gamedata round trip of a level and its spawn", () => {
     expect(report("targeted")).toMatchObject({ rules: { level: { written: 0, current: 13 } }, stale });
     expect(report("targeted")).not.toHaveProperty("rules.gameSpawn");
     expect(report("check")).toMatchObject({ rules: { level: { current: 13 } }, stale, refused: [], orphans: [] });
+  });
+
+  it("should rebuild only the level a light of its scene changed, the spawn and library as they were", () => {
+    const relit = report("relit") as { rules: { level: { written: number } } };
+
+    expect(light).toMatch(/brightness\s*=\s*1\.0+/);
+    expect(relit).toMatchObject({
+      rules: {
+        gameSpawn: { written: 0, current: 1 },
+        level: { current: 0 },
+        kept: { written: 0, current: 8 },
+        model: { written: 0, current: 1 },
+      },
+      stale: [],
+      refused: [],
+    });
+    // Which of the level's files the dimmer light changes depends on how this machine traces; some always do.
+    expect(relit.rules.level.written).toBeGreaterThan(0);
   });
 
   it("should refuse a spawn of a level it does not compile, and another profile over a draft", () => {
