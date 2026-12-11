@@ -13,8 +13,8 @@ const RECIPE = "spawns/all.spawn/game_spawn.ltx";
 /**
  * A level and the game spawn built from it through the tree-level commands: `levels/chain`'s scene and a recipe naming
  * it, added to a decompiled library of materials, shaders and textures, compiled into a gamedata, decompiled back into
- * rawdata and compiled again. Then a spawn whose recipe names a level no one compiles, and another profile over what
- * the first left.
+ * rawdata and compiled again. Then a compile with nothing changed, the spawn's recipe edited and only the level
+ * compiled, a check, a spawn whose recipe names a level no one compiles, and another profile over what the first left.
  *
  * Every compile is a draft, traced wherever this machine traces, so the level's files are held to each other and their
  * bytes not recorded.
@@ -25,13 +25,20 @@ describe("gamedata round trip of a level and its spawn", () => {
   let decompile: CliResult;
   let compare: CliResult;
   let otherProfile: CliResult;
+  let targeted: CliResult;
   let recipe: string;
 
   const report = (name: string): unknown => envelopeAt(box.at(`${name}.json`)).result;
   const run = (name: string, command: string, args: Array<string>, expectExit: number = 0): CliResult =>
     box.run(`gamedata ${command}`, [...args, "--report", box.at(`${name}.json`)], { expectExit });
-  const compile = (name: string, source: string, destination: string, expectExit: number = 0): CliResult =>
-    run(name, "compile", [box.at(source), "--dest", box.at(destination), "--profile", "dev"], expectExit);
+  const compile = (
+    name: string,
+    source: string,
+    destination: string,
+    expectExit: number = 0,
+    args: Array<string> = []
+  ): CliResult =>
+    run(name, "compile", [box.at(source), "--dest", box.at(destination), "--profile", "dev", ...args], expectExit);
 
   beforeAll(() => {
     box.copyIn(resource("levels/chain/gamedata"), "library");
@@ -47,7 +54,10 @@ describe("gamedata round trip of a level and its spawn", () => {
     compare = run("compare", "compare", [box.at("again"), "--reference", box.at("gamedata")], 3);
 
     otherProfile = box.run("gamedata compile", [box.at("rawdata"), "--dest", box.at("again")], { expectExit: 1 });
+    compile("unchanged", "rawdata", "again");
     box.write(`rawdata/${RECIPE}`, "[game_spawn]\nlevels = chain, missing\n");
+    targeted = compile("targeted", "rawdata", "again", 3, ["--levels", "chain"]);
+    compile("check", "rawdata", "again", 3, ["--check"]);
     compile("missing", "rawdata", "again", 3);
   });
 
@@ -89,6 +99,24 @@ describe("gamedata round trip of a level and its spawn", () => {
     });
   });
 
+  it("should leave what nothing changed, build only the targets, and name what it leaves stale", () => {
+    expect(report("unchanged")).toMatchObject({
+      rules: {
+        gameSpawn: { written: 0, current: 1 },
+        // The decompile kept two of the level's 15 files as they are.
+        level: { written: 0, current: 13 },
+        kept: { written: 0, current: 8 },
+      },
+      stale: [],
+    });
+
+    const stale = [{ path: "spawns\\all.spawn", reason: "spawns/all.spawn/game_spawn.ltx changed" }];
+
+    expect(report("targeted")).toMatchObject({ rules: { level: { written: 0, current: 13 } }, stale });
+    expect(report("targeted")).not.toHaveProperty("rules.gameSpawn");
+    expect(report("check")).toMatchObject({ rules: { level: { current: 13 } }, stale, refused: [], orphans: [] });
+  });
+
   it("should refuse a spawn of a level it does not compile, and another profile over a draft", () => {
     expect(report("missing")).toMatchObject({
       refused: [{ path: "spawns\\all.spawn", reason: expect.stringContaining("levels\\missing\\level.ai") }],
@@ -97,6 +125,6 @@ describe("gamedata round trip of a level and its spawn", () => {
   });
 
   it("should print what it did", () => {
-    expect([decompile, compare].map((result) => result.stdout)).toMatchSnapshot();
+    expect([decompile, compare, targeted].map((result) => result.stdout)).toMatchSnapshot();
   });
 });

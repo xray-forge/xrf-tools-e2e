@@ -9,7 +9,7 @@ exports[`gamedata round trip should print what it did 1`] = `
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 6 file(s) written, 0 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 6 file(s) written, 0 unchanged, 0 up to date",
   ],
   [
     "Workers: <workers> (auto)",
@@ -18,7 +18,7 @@ exports[`gamedata round trip should print what it did 1`] = `
   ],
   [
     "Workers: <workers> (auto)",
-    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 6 unchanged",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 6 unchanged, 0 up to date",
   ],
 ]
 `;
@@ -27,8 +27,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
 [
   {
     "path": "again.json",
-    "sha256": "67c1d233283370500a8255b33c54a075615d5976df33d857ebdff5a8beea2025",
-    "size": 675,
+    "sha256": "2b067b12b04fb2c885a0678384bd65193df5e1cc753ec0d96609756192910ab7",
+    "size": 825,
   },
   {
     "path": "compare.json",
@@ -37,13 +37,13 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "compile.json",
-    "sha256": "4a206d8788dc27c1f84dc0a0d221b8f125334d83cc7dc4092e93513a6fca5f49",
-    "size": 675,
+    "sha256": "2f851ca8babd68d54abd95541fd6bf06e28df6d553b81381a2cb433828e78c05",
+    "size": 825,
   },
   {
     "path": "decompile.json",
-    "sha256": "b0f5b10ca9b427b3ee1bd7e12c5ddc291ecd3a2ba11fc33a6b1ede5ece765ea3",
-    "size": 892,
+    "sha256": "34204bbcc37f518870551c4e783afbab6d53b1e3606de81ab90b14c8d392b961",
+    "size": 980,
   },
   {
     "path": "different.json",
@@ -52,13 +52,13 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "findings.json",
-    "sha256": "e562e0b15d31bb90d76521318368d26d871c7c0a1e2e9f52faaa1ea3bf06f88c",
-    "size": 1021,
+    "sha256": "d6047f539e5aabbf108a1f8a433b291c5bb8294d2470ec66cdf6b618f962b49d",
+    "size": 1149,
   },
   {
     "path": "forced.json",
-    "sha256": "620b3715294b9e6cb47eec3612415c082cf5fe54f051d55bc4c2fe063c130766",
-    "size": 958,
+    "sha256": "7cc961eca79201dbd496e4173c10a6bd62a7d64c678b78516b50c49f26273601",
+    "size": 1046,
   },
   {
     "path": "gamedata/build.xrf.json",
@@ -242,8 +242,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "refused.json",
-    "sha256": "af88d2ebca883983ddf2b98f2bcd1282cbed30da42f0e756928d40b11cc5feae",
-    "size": 1106,
+    "sha256": "4da3b398069724d756bc39bc3c0d8710265a1d7bec5f9a729acb397fd5fad33c",
+    "size": 1194,
   },
   {
     "path": "stage/configs/archived.ltx",

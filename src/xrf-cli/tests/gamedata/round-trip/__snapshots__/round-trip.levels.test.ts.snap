@@ -12,5 +12,9 @@ exports[`gamedata round trip of a level and its spawn should print what it did 1
     "Workers: <workers> (auto)",
     "22 file(s) are the same",
   ],
+  [
+    "Workers: <workers> (auto)",
+    "Compiled <sandbox>/rawdata into <sandbox>/again: 0 file(s) written, 0 unchanged, 22 up to date",
+  ],
 ]
 `;
