@@ -113,6 +113,11 @@ const JSON_EXECUTION_BLOCK_PATTERN = /"execution":\s*{[^{}]*}/g;
  */
 const JSON_WORKERS_MEMBER_PATTERN = /"(workers)":\s*\d+/g;
 
+/**
+ * The tool version a record of rawdata or of a build names, with the commit where the build knows it.
+ */
+const JSON_TOOL_VERSION_PATTERN = /"tool":\s*"\d+\.\d+\.\d+[^"]*"/g;
+
 const TOKENIZED_PATH_PATTERN = /<(?:resources|sandbox)>[^\s'"]*/g;
 
 function escapeForRegExp(value: string): string {
@@ -180,6 +185,7 @@ export function normalizeText(text: string, sandboxRoot: string): Array<string> 
   normalized = normalized.replace(JSON_EXECUTION_BLOCK_PATTERN, (block) =>
     block.replace(JSON_WORKERS_MEMBER_PATTERN, '"$1": "<workers>"')
   );
+  normalized = normalized.replace(JSON_TOOL_VERSION_PATTERN, '"tool": "<build>"');
   normalized = normalized.replace(DURATION_PATTERN, "<duration>");
 
   const lines: Array<string> = normalized.split(/\r?\n/).map((line) => line.trimEnd());

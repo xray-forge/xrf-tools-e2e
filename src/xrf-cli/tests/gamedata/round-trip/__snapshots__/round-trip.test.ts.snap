@@ -1,0 +1,142 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`gamedata round trip should print what it did 1`] = `
+[
+  [
+    "Workers: <workers> (auto)",
+    "Decompiled <sandbox>/install into <sandbox>/rawdata: 3 file(s) written, 0 unchanged, 1 excluded",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 3 file(s) written, 0 unchanged",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "<sandbox>/gamedata is the same as <sandbox>/install: 3 file(s)",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 3 unchanged",
+  ],
+]
+`;
+
+exports[`gamedata round trip should write the expected files 1`] = `
+[
+  {
+    "path": "again.json",
+    "sha256": "4d9cdccb8463919717579b633a79c945cfe8bddeede3bd732205e2a9c853a676",
+    "size": 383,
+  },
+  {
+    "path": "compare.json",
+    "sha256": "7af5b2581e8450fac8c9d9f676a407032d4f36846c1a893c1f41da01a13b4606",
+    "size": 403,
+  },
+  {
+    "path": "compile.json",
+    "sha256": "906f9016d03bc8a7ea4b27eb34e2cb9926be672a4d4bebcbdc2681aa0cf396ac",
+    "size": 383,
+  },
+  {
+    "path": "decompile.json",
+    "sha256": "45f3a5c002ceaeea3ff9fa1b4f5d04e364eff20bc47c97df18c7a7d0cbab8580",
+    "size": 422,
+  },
+  {
+    "path": "different.json",
+    "sha256": "a4e5ca3a4e165ede85234537cf3a3a1e276eaeb7e019c5a08fa4e42b898270c5",
+    "size": 546,
+  },
+  {
+    "path": "findings.json",
+    "sha256": "385d30ccc20b6e7f2301b5e138f0d5d6379fed031697a489a8f194c53d8a9637",
+    "size": 545,
+  },
+  {
+    "path": "forced.json",
+    "sha256": "3333a7adcc7de9a442efe9d050584fd4b8cbf74f7901f30f9cc5f5cf41042adf",
+    "size": 454,
+  },
+  {
+    "path": "gamedata/build.xrf.json",
+    "sha256": "bcc37c77fed38375bb39807a1a6879a28d3f2faa5a7031dd2043ec6fe0d19501",
+    "size": 619,
+  },
+  {
+    "path": "gamedata/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "gamedata/configs/system.ltx",
+    "sha256": "45f6864dd33d16dce2649fa92bd9c847f866938a20d1a396c6942df0e883951e",
+    "size": 9,
+  },
+  {
+    "path": "gamedata/levels/l01/level",
+    "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
+    "size": 8,
+  },
+  {
+    "path": "install/database/gamedata.db",
+    "sha256": "b8b7fb22bf2f792af440392882615a3505abd862b6580eabe82ecefb6bac8658",
+    "size": 190,
+  },
+  {
+    "path": "install/fsgame.ltx",
+    "sha256": "1b05e91b88e5aa27004d03d782b9ded55eff3f4b04917bf57444cfc986aff16a",
+    "size": 95,
+  },
+  {
+    "path": "install/gamedata/Configs/System.ltx",
+    "sha256": "94ff1c92cd80e9e935e063fe773352ef46fb9fbc75539ae137f8cc43e2db3327",
+    "size": 10,
+  },
+  {
+    "path": "install/gamedata/levels/l01/level",
+    "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
+    "size": 8,
+  },
+  {
+    "path": "install/gamedata/levels/mp_pool/level",
+    "sha256": "c106bb36596dbca57b47fe0a6187c31c6962d6c64852958676724b635327a0be",
+    "size": 19,
+  },
+  {
+    "path": "rawdata/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "rawdata/configs/system.ltx",
+    "sha256": "94ff1c92cd80e9e935e063fe773352ef46fb9fbc75539ae137f8cc43e2db3327",
+    "size": 10,
+  },
+  {
+    "path": "rawdata/objects/crate.object",
+    "sha256": "7b6b66782cca00c7499eebd60d0582ea3cdbc4f659710ef375136a83163800aa",
+    "size": 13,
+  },
+  {
+    "path": "rawdata/rawdata.xrf.json",
+    "sha256": "a16f2505be21caefae5236b9c43b7c14b65143284794c71da9101972fb960ac7",
+    "size": 433,
+  },
+  {
+    "path": "refused.json",
+    "sha256": "f19b25598123177356302a6bb7928c1d3ef580cc03dcd839cee7d6479743bf9c",
+    "size": 602,
+  },
+  {
+    "path": "stage/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "stage/configs/system.ltx",
+    "sha256": "2d26d7689b0b3d13af6cae91ebd2f1728860a124da9b3c8457469a1199161af9",
+    "size": 18,
+  },
+]
+`;
