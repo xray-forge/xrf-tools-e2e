@@ -61,6 +61,7 @@ exports[`object decompile should record what it guessed beside the object 1`] = 
     "smoothing",
     "twoSidedSurfaces",
   ],
+  "packing": "exact",
   "tangents": "actorEditor",
 }
 `;
@@ -104,8 +105,8 @@ exports[`object decompile should write the object, its sidecar and only the requ
   },
   {
     "path": "objects/bolt.object.xrf.json",
-    "sha256": "3f90b2410a8c1f00120231c941d9c5e8254080fa42afe72e29634c4871ddcfc3",
-    "size": 205,
+    "sha256": "930f3addc7e949f8234eba9879ace476c03dcfa880b99d685cf11058e0b10220",
+    "size": 227,
   },
   {
     "path": "refused.json",
