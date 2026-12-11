@@ -14,8 +14,8 @@ const RECIPE = "spawns/all.spawn/game_spawn.ltx";
  * A level and the game spawn built from it through the tree-level commands: `levels/chain`'s scene and a recipe naming
  * it, added to a decompiled library of materials, shaders and textures, compiled into a gamedata, decompiled back into
  * rawdata and compiled again. Then a compile with nothing changed, a light of the scene edited and everything compiled,
- * the spawn's recipe edited and only the level compiled, a check, a spawn whose recipe names a level no one compiles,
- * and another profile over what the first left.
+ * the actor moved, the level's AI map deleted from the gamedata and then with the store, the spawn's recipe edited and only the level compiled,
+ * a check, a spawn whose recipe names a level no one compiles, and another profile over what the first left.
  *
  * Every compile is a draft, traced wherever this machine traces, so the level's files are held to each other and their
  * bytes not recorded.
@@ -29,6 +29,7 @@ describe("gamedata round trip of a level and its spawn", () => {
   let targeted: CliResult;
   let recipe: string;
   let light: string;
+  let spawn: string;
 
   const report = (name: string): unknown => envelopeAt(box.at(`${name}.json`)).result;
   const run = (name: string, command: string, args: Array<string>, expectExit: number = 0): CliResult =>
@@ -60,6 +61,14 @@ describe("gamedata round trip of a level and its spawn", () => {
     light = fs.readFileSync(box.at(`rawdata/${LEVEL}/light.part`), "utf8");
     box.write(`rawdata/${LEVEL}/light.part`, light.replace(/(brightness\s*=\s*)1\.0+/, "$10.500000"));
     compile("relit", "rawdata", "again");
+    spawn = fs.readFileSync(box.at(`rawdata/${LEVEL}/spawn.part`), "utf8");
+    box.write(`rawdata/${LEVEL}/spawn.part`, spawn.replaceAll("-3.500000", "-3.000000"));
+    compile("respawned", "rawdata", "again");
+    fs.rmSync(box.at(`again/${LEVEL}/level.ai`));
+    compile("remapped", "rawdata", "again");
+    fs.rmSync(box.at("again/.xrf-build"), { recursive: true });
+    fs.rmSync(box.at(`again/${LEVEL}/level.ai`));
+    compile("unstored", "rawdata", "again");
     box.write(`rawdata/${RECIPE}`, "[game_spawn]\nlevels = chain, missing\n");
     targeted = compile("targeted", "rawdata", "again", 3, ["--levels", "chain"]);
     compile("check", "rawdata", "again", 3, ["--check"]);
@@ -138,6 +147,39 @@ describe("gamedata round trip of a level and its spawn", () => {
     });
     // Which of the level's files the dimmer light changes depends on how this machine traces; some always do.
     expect(relit.rules.level.written).toBeGreaterThan(0);
+  });
+
+  it("should rebuild the level's build alone where an edit leaves the built geometry as it was", () => {
+    expect(spawn).toContain("-3.500000");
+    expect(report("respawned")).toMatchObject({
+      // The moved actor rewrites `level.spawn` alone; the geometry, its light and the AI map are left.
+      rules: { gameSpawn: { written: 1 }, level: { written: 1, unchanged: 4, current: 8 } },
+      stale: [],
+      refused: [],
+    });
+  });
+
+  it("should rebuild the AI map alone from what the last compile stored, the geometry and light left", () => {
+    expect(report("remapped")).toMatchObject({
+      rules: { level: { written: 1, current: 12 } },
+      stale: [],
+      refused: [],
+    });
+    expect(fs.existsSync(box.at(`again/.xrf-build/${LEVEL}/build.prj`))).toBe(true);
+    expect(fs.existsSync(box.at(`again/${LEVEL}/level.ai`))).toBe(true);
+  });
+
+  it("should build again the parts whose files the store lost before the one that reads them", () => {
+    const unstored = report("unstored") as { rules: { level: { written: number } } };
+
+    // The AI map reads what the build and the geometry hand on, so both run again for it: no part is left current.
+    expect(unstored).toMatchObject({ rules: { level: { current: 0 } }, stale: [], refused: [] });
+    expect(unstored.rules.level.written).toBeGreaterThan(0);
+    expect(fs.existsSync(box.at(`again/${LEVEL}/level.ai`))).toBe(true);
+
+    for (const name of ["build.prj", "build.aimap", "build.cform"]) {
+      expect(fs.existsSync(box.at(`again/.xrf-build/${LEVEL}/${name}`))).toBe(true);
+    }
   });
 
   it("should refuse a spawn of a level it does not compile, and another profile over a draft", () => {
