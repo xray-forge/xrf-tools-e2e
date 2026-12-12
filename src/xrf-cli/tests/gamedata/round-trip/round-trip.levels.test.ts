@@ -13,8 +13,8 @@ const RECIPE = "spawns/all.spawn/game_spawn.ltx";
 /**
  * A level and the game spawn built from it through the tree-level commands: `levels/chain`'s scene and a recipe naming
  * it, added to a decompiled library of materials, shaders and textures, compiled into a gamedata, decompiled back into
- * rawdata and compiled again. Then a compile with nothing changed, a light of the scene edited and everything compiled,
- * the actor moved, the level's AI map deleted from the gamedata and then with the store, the spawn's recipe edited and only the level compiled,
+ * rawdata and compiled again. Then a compile with nothing changed, a light of the scene edited and everything compiled
+ * and compared by its light, the actor moved, the level's AI map deleted from the gamedata and then with the store, the spawn's recipe edited and only the level compiled,
  * a check, a spawn whose recipe names a level no one compiles, and another profile over what the first left.
  *
  * Every compile is a draft, traced wherever this machine traces, so the level's files are held to each other and their
@@ -61,6 +61,7 @@ describe("gamedata round trip of a level and its spawn", () => {
     light = fs.readFileSync(box.at(`rawdata/${LEVEL}/light.part`), "utf8");
     box.write(`rawdata/${LEVEL}/light.part`, light.replace(/(brightness\s*=\s*)1\.0+/, "$10.500000"));
     compile("relit", "rawdata", "again");
+    run("relit-compare", "compare", [box.at("again"), "--reference", box.at("gamedata")], 3);
     spawn = fs.readFileSync(box.at(`rawdata/${LEVEL}/spawn.part`), "utf8");
     box.write(`rawdata/${LEVEL}/spawn.part`, spawn.replaceAll("-3.500000", "-3.000000"));
     compile("respawned", "rawdata", "again");
@@ -147,6 +148,19 @@ describe("gamedata round trip of a level and its spawn", () => {
     });
     // Which of the level's files the dimmer light changes depends on how this machine traces; some always do.
     expect(relit.rules.level.written).toBeGreaterThan(0);
+  });
+
+  it("should measure the dimmer light on the level's surfaces, wherever each bake placed its lightmaps", () => {
+    const { different } = report("relit-compare") as { different: Array<{ path: string; reason?: string }> };
+    const [first, ...others] = different.filter(({ path }) => /^levels\\chain\\(level\.geom|lmap#.+\.dds)$/.test(path));
+
+    expect(first?.reason).toMatch(
+      /^its lightmapped surfaces' light is the same at [\d.]+% of [1-9]\d* points, .*, the worst [1-9]\d* apart/
+    );
+
+    for (const { reason } of others) {
+      expect(reason).toBe(`its level's light is measured on ${first?.path}`);
+    }
   });
 
   it("should rebuild the level's build alone where an edit leaves the built geometry as it was", () => {
