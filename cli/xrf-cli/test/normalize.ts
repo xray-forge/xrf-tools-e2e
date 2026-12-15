@@ -86,7 +86,7 @@ const JSON_BUILD_BLOCK_PATTERN = /"build":\s*{[^{}]*}/g;
  * records this surface: a recording moves when the reported set of fields changes, not when someone
  * rebuilds. `kind` is included for the same reason it is matched rather than recorded there — it says
  * whether the target executable is a local build or a workflow artifact, so keeping it would make
- * one golden describe one source.
+ * one snapshot describe one source.
  */
 const JSON_BUILD_MEMBER_PATTERN =
   /"(version|kind|commit|reference|isDirty|builtAt|target|rustc|profile|optimization)":\s*(?:"(?:[^"\\]|\\.)*"|true|false|null)/g;
@@ -152,7 +152,7 @@ function replaceRoot(value: string, root: string, token: string): string {
  * Absolute paths, timings, the resolved worker count, and colour codes differ between two correct
  * runs of the same binary; separator style, the executable's file name and the wording of an OS
  * error differ between two correct platforms. Those differences are normalized away, so one recording
- * is the golden everywhere. Anything else that differs is a real change and must reach the diff.
+ * holds everywhere. Anything else that differs is a real change and must reach the diff.
  *
  * @param text - Raw output or file content.
  * @param sandboxRoot - Sandbox whose path becomes the `<sandbox>` token.

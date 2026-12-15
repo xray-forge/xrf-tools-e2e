@@ -59,7 +59,7 @@ describe("CLI version reporting", () => {
 
   /**
    * CI adds its workflow run to the same build report. That provenance is useful in the raw setup
-   * output but optional here so local and published binaries share one structural golden.
+   * output but optional here so local and published binaries share one structural snapshot.
    */
   it("should describe the build through a stable set of fields", () => {
     expect(Object.keys(detailsOf(long)).filter((field) => field !== "workflow run")).toMatchSnapshot();

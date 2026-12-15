@@ -112,7 +112,7 @@ describe("archive extract refusals", () => {
   it("should write the expected files", () => {
     expect(box.json("missing-report.json")).toMatchSnapshot();
     expect(box.json("blocked-report.json")).toMatchSnapshot({ error: expect.any(String) });
-    // The parsed report above pins its contract; its OS-specific error bytes cannot be a portable hash golden.
+    // The parsed report above pins its contract; its OS-specific error bytes cannot be a portable hashed snapshot.
     expect(
       box
         .manifest({ normalized: ["missing-report.json"] })
