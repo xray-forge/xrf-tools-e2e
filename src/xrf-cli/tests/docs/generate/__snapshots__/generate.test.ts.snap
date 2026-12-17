@@ -724,7 +724,7 @@ exports[`docs generate should render icon.md 1`] = `
   "| \`<path>\` | yes |  | Root whose items are drawn: a gamedata directory or an installation; repeat to layer roots |",
   "| \`-d, --dest <dest>\` | yes |  | Directory the icons are written to; textures/ui/item_icons of a tree is where the native game reads them |",
   "| \`--format <format>\` |  | \`dds\` | Files to write: dds textures, as the game reads, or png pictures. Possible values: \`dds\`, \`png\`. |",
-  "| \`--use-config\` |  |  | Draw each item as the section its configs name (inv_icon_render) says, as the native game does; the flags given still come first |",
+  "| \`--use-config\` |  |  | Draw each item as the section its configs name (inv_icon_render) says and leave out those saying none, as the native game does; the flags given still come first |",
   "| \`--strict\` |  |  | Write nothing where an item cannot be drawn, rather than skip it |",
   "| \`-f, --force\` |  |  | Replace the icons that exist |",
   "| \`--section <section>...\` |  |  | Section of an item to draw; repeat for each. Every item with a model by default |",
@@ -2008,8 +2008,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/icon.md",
-    "sha256": "ce2d716c0830e0e0b66e66d3f39293d0ffc2eb809e75dc0378221b0841654756",
-    "size": 6011,
+    "sha256": "5ac16bc6a528648af0d2a727038b7b3de2929a24c18cbf39d4b44d9a506d2b86",
+    "size": 6043,
   },
   {
     "path": "docs/level.md",
@@ -2108,8 +2108,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/icon.md",
-    "sha256": "ce2d716c0830e0e0b66e66d3f39293d0ffc2eb809e75dc0378221b0841654756",
-    "size": 6011,
+    "sha256": "5ac16bc6a528648af0d2a727038b7b3de2929a24c18cbf39d4b44d9a506d2b86",
+    "size": 6043,
   },
   {
     "path": "foreign/level.md",

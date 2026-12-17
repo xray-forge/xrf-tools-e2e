@@ -53,7 +53,7 @@ exports[`icon command help should keep each leaf command's help stable 1`] = `
       "      --format <format>      Files to write: dds textures, as the game reads, or png pictures [default: dds] [possible values: dds, png]",
       "  -v, --verbose              Turn on verbose logging",
       "      --json                 Write the run's JSON report to stdout, moving human output to stderr",
-      "      --use-config           Draw each item as the section its configs name (inv_icon_render) says, as the native game does; the flags given still come first",
+      "      --use-config           Draw each item as the section its configs name (inv_icon_render) says and leave out those saying none, as the native game does; the flags given still come first",
       "      --report <PATH>        Write the run's JSON report to a file",
       "      --strict               Write nothing where an item cannot be drawn, rather than skip it",
       "  -f, --force                Replace the icons that exist",

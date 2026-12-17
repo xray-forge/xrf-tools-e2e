@@ -1,5 +1,17 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
+exports[`icon render-items refusals should draw nothing where the only item asked for keeps the picture it has 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: No item asked for is drawn from a model",
+  ],
+  "stdout": [
+    "1 of the items keep the picture they have, as their configs say",
+  ],
+}
+`;
+
 exports[`icon render-items refusals should refuse a category it does not know 1`] = `
 {
   "exitCode": 2,
@@ -37,8 +49,8 @@ exports[`icon render-items refusals should write nothing 1`] = `
 [
   {
     "path": "configured/configs/system.ltx",
-    "sha256": "3c09b87dba876c86fee010cb28205c1ae81ea1fc7ec7284f009dc3bdaf7d574c",
-    "size": 206,
+    "sha256": "91733b64e425ec2106d65fb41ca25c373f96d6e2eac7f19d331b536709498a3b",
+    "size": 247,
   },
 ]
 `;

@@ -10,6 +10,7 @@ describe("icon render-items refusals", () => {
   let section: CliResult;
   let category: CliResult;
   let render: CliResult;
+  let kept: CliResult;
 
   beforeAll(() => {
     box.write(
@@ -24,6 +25,9 @@ describe("icon render-items refusals", () => {
         "inv_grid_height = 1",
         "inv_icon_render = icon_medkit",
         "",
+        "[bandage]:medkit",
+        "inv_icon_render = none",
+        "",
         "[icon_medkit]",
         "yaw = 270",
         "",
@@ -36,6 +40,11 @@ describe("icon render-items refusals", () => {
     render = box.run(
       "icon render-items",
       [box.at("configured"), "-d", box.at("icons"), "--section", "medkit", "--use-config"],
+      { expectExit: 1 }
+    );
+    kept = box.run(
+      "icon render-items",
+      [box.at("configured"), "-d", box.at("icons"), "--section", "bandage", "--use-config"],
       { expectExit: 1 }
     );
     category = box.run("icon render-items", [gamedata(), "-d", box.at("icons"), "--category", "unknown"], {
@@ -53,6 +62,10 @@ describe("icon render-items refusals", () => {
 
   it("should refuse a render section holding a value past its bounds", () => {
     expect(render).toMatchSnapshot();
+  });
+
+  it("should draw nothing where the only item asked for keeps the picture it has", () => {
+    expect(kept).toMatchSnapshot();
   });
 
   it("should write nothing", () => {
