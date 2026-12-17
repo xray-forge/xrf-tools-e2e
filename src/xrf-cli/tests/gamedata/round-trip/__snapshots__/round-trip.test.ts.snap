@@ -9,6 +9,10 @@ exports[`gamedata round trip should print what it did 1`] = `
   ],
   [
     "Workers: <workers> (auto)",
+    "kept: 3 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "model: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "particles: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "spawn: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
     "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 6 file(s) written, 0 unchanged, 0 up to date",
   ],
   [
@@ -18,6 +22,10 @@ exports[`gamedata round trip should print what it did 1`] = `
   ],
   [
     "Workers: <workers> (auto)",
+    "kept: 3 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "model: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "particles: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "spawn: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
     "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 6 unchanged, 0 up to date",
   ],
 ]
@@ -27,18 +35,18 @@ exports[`gamedata round trip should write the expected files 1`] = `
 [
   {
     "path": "again.json",
-    "sha256": "2b067b12b04fb2c885a0678384bd65193df5e1cc753ec0d96609756192910ab7",
-    "size": 825,
+    "sha256": "421eb3ebceb109409f0b6df80dd33bfddd5909fdfea4757e9b129d1ad18405bf",
+    "size": 1544,
   },
   {
     "path": "compare.json",
-    "sha256": "5cbfd29aed11707e56c69ed57ead1cf65ac5a4186c77c3009c9f7fa686120cc9",
-    "size": 445,
+    "sha256": "80ea429bb85d3f3291b01b6cfaf909e25fed965d9c0d472c55ff840d78e93149",
+    "size": 463,
   },
   {
     "path": "compile.json",
-    "sha256": "2f851ca8babd68d54abd95541fd6bf06e28df6d553b81381a2cb433828e78c05",
-    "size": 825,
+    "sha256": "3aa24a02a441ec24d9dbc23c4eda2ce3737bb49fbeca1263e28d4cc9c33b7caf",
+    "size": 1544,
   },
   {
     "path": "decompile.json",
@@ -47,13 +55,13 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "different.json",
-    "sha256": "f1e586ca6fa2f4b83306e8806f277c147851e13dd5faae8e90b4c6562489d028",
-    "size": 588,
+    "sha256": "18eb3d9f16744f3bedbea6b3010a725f081d0e302eea8972f65370e70f99eb5e",
+    "size": 606,
   },
   {
     "path": "findings.json",
-    "sha256": "d6047f539e5aabbf108a1f8a433b291c5bb8294d2470ec66cdf6b618f962b49d",
-    "size": 1149,
+    "sha256": "a724918758cba688dd2720065dd5188f42312cb5012d2b73d447b7968866abfc",
+    "size": 1868,
   },
   {
     "path": "forced.json",

@@ -68,6 +68,19 @@ const JSON_SPEED_PATTERN = /("(?:sizeWritten|duration)":\s*(?:\d+|"<duration>"),
 const SPEED_PATTERN = /\b\d+(?:\.\d+)? (?:B|KB|MB|GB|TB)\/s\b/g;
 
 /**
+ * The unit a gamedata compile names as a rule's slowest, beside its tokenized duration.
+ *
+ * @remarks
+ * Units of a few bytes take microseconds each, so which of them is the slowest moves between two correct runs.
+ */
+const SLOWEST_UNIT_PATTERN = /\b(the slowest ).+( in <duration>)/g;
+
+/**
+ * The same unit as a json report of the compile carries it.
+ */
+const JSON_SLOWEST_UNIT_PATTERN = /"slowest":\s*"(?:[^"\\]|\\.)*"/g;
+
+/**
  * The `build` block of a report envelope, in both the pretty and the compact encoding.
  *
  * @remarks
@@ -187,6 +200,8 @@ export function normalizeText(text: string, sandboxRoot: string): Array<string> 
   );
   normalized = normalized.replace(JSON_TOOL_VERSION_PATTERN, '"tool": "<build>"');
   normalized = normalized.replace(DURATION_PATTERN, "<duration>");
+  normalized = normalized.replace(SLOWEST_UNIT_PATTERN, "$1<unit>$2");
+  normalized = normalized.replace(JSON_SLOWEST_UNIT_PATTERN, '"slowest": "<unit>"');
 
   const lines: Array<string> = normalized.split(/\r?\n/).map((line) => line.trimEnd());
 

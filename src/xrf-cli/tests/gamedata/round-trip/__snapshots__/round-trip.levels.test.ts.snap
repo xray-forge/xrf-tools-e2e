@@ -14,6 +14,11 @@ exports[`gamedata round trip of a level and its spawn should print what it did 1
   ],
   [
     "Workers: <workers> (auto)",
+    "kept: 8 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "model: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "levels\\chain level-build at <duration>: <duration>",
+    "levels\\chain level-geometry at <duration>: <duration>",
+    "levels\\chain level-ai at <duration>: <duration>",
     "Compiled <sandbox>/rawdata into <sandbox>/again: 0 file(s) written, 0 unchanged, 22 up to date",
   ],
 ]
