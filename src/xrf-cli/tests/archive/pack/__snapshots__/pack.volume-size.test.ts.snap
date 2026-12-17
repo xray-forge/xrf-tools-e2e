@@ -13,7 +13,7 @@ exports[`archive pack volume size should pack past that cap when the flag lifts 
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 0 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.36 KB written",
+    "Size: 11.5 KB source, 5.42 KB written",
     "Speed: <speed>",
   ],
 }
@@ -55,8 +55,8 @@ exports[`archive pack volume size should write the expected files 1`] = `
 [
   {
     "path": "allowed/cfg.db",
-    "sha256": "bd5e46067436b520a9f801d177a7204c8834e7a60185a8aff4af226d32ae038c",
-    "size": 5491,
+    "sha256": "55d63c22c49543d6e35b8e085a5ddefce6d0b0ba532ff49224d93591c7ef92a2",
+    "size": 5554,
   },
 ]
 `;

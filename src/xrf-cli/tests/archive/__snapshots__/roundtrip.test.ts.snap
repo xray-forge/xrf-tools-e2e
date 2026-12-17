@@ -11,7 +11,7 @@ exports[`archive roundtrip should pack a directory into a volume 1`] = `
     "Packed 15 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 1 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.38 KB written",
+    "Size: 11.5 KB source, 5.44 KB written",
     "Speed: <speed>",
   ],
 }
@@ -25,7 +25,7 @@ exports[`archive roundtrip should unpack the volume 1`] = `
     "Workers: <workers> (auto)",
     "Unpack source: <sandbox>/packed/testdata.db",
     "Unpack destination: <sandbox>/unpacked",
-    "Summary: 1 archive(s), 15 file(s), 8 directory record(s), 4.88 KB compressed, 11.5 KB real",
+    "Summary: 1 archive(s), 15 file(s), 8 directory record(s), 4.95 KB compressed, 11.5 KB real",
     "Unpacked archive in <duration> (preparation <duration>, unpack <duration>)",
   ],
 }
@@ -35,8 +35,8 @@ exports[`archive roundtrip should write the expected files 1`] = `
 [
   {
     "path": "packed/testdata.db",
-    "sha256": "af5abed04bd0e5295f5eb490c402ffc967f0ffd5501ebee66ae3671398f92324",
-    "size": 5504,
+    "sha256": "f59a740a8c9db2b04b33b2ed3a0b32478d34eced699b0e679a51e0252d11fd61",
+    "size": 5567,
   },
   {
     "path": "source/alife.ltx",

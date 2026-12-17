@@ -15,8 +15,8 @@ exports[`archive find should write the expected files 1`] = `
 [
   {
     "path": "packed/fixture.db",
-    "sha256": "affadd45ee4b3e9bd516750ad4c4eb5663a5d202c8cab78d3eadfca38779cbf3",
-    "size": 5516,
+    "sha256": "8dff8771dc78932001b7c0c421e6d801c21fb7fd43cfe7644ee9d01a966cc53a",
+    "size": 5579,
   },
   {
     "path": "source/configs/alife.ltx",

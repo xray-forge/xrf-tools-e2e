@@ -24,7 +24,7 @@ exports[`archive verify damaged volume should record the readable archive report
         "isDirectory": false,
         "name": "payload.ltx",
         "sharedWith": [],
-        "sizeCompressed": 188,
+        "sizeCompressed": 144,
         "sizeReal": 32768,
         "source": "<sandbox>/packed/fixture.db",
       },
@@ -55,14 +55,14 @@ exports[`archive verify damaged volume should record the readable archive report
     "directories": 0,
     "files": 1,
     "root": "<sandbox>/damaged/payload.db",
-    "sizeCompressed": 188,
+    "sizeCompressed": 144,
     "sizeReal": 32768,
     "volumes": [
       {
         "entries": 1,
         "path": "<sandbox>/damaged/payload.db",
         "root": "gamedata/",
-        "sizeCompressed": 188,
+        "sizeCompressed": 144,
         "sizeReal": 32768,
       },
     ],
@@ -130,7 +130,7 @@ exports[`archive verify damaged volume should record the readable archive report
         "duration": "<duration>",
         "findings": [
           {
-            "message": "Invalid error: Failed to decompress 'payload.ltx' from '<sandbox>/damaged/payload.db': input overrun.",
+            "message": "Invalid error: Failed to decompress 'payload.ltx' from '<sandbox>/damaged/payload.db': Invalid error: LZO stream ends early.",
             "ruleId": "archive.payload",
             "severity": "failure",
             "subject": "payload.ltx",
@@ -151,13 +151,13 @@ exports[`archive verify damaged volume should write the expected files 1`] = `
 [
   {
     "path": "damaged/payload.db",
-    "sha256": "cc18b3a87cf6383b1f4850f1587dfbdfc51694816153ae0b6cab73d246ecd0a0",
-    "size": 304,
+    "sha256": "a4d5481d62e658afd1ea24ee7a98ce562db99e1823b292d11b3dc6d6e4e3c1dd",
+    "size": 260,
   },
   {
     "path": "damaged/truncated.db",
-    "sha256": "b96ba0008516e08fd1f06cb587c834b38e3ea8ef31e97261ab62f349318972de",
-    "size": 303,
+    "sha256": "162b81d45fe38d5a2c538d5432f0c203d4a05b0e0b0d52bc036045c1d6e04d67",
+    "size": 259,
   },
   {
     "path": "intact.json",
@@ -166,18 +166,18 @@ exports[`archive verify damaged volume should write the expected files 1`] = `
   },
   {
     "path": "listing.json",
-    "sha256": "1a1c47b0bcd789b54219b15b1853199c3705a05f3b1ea5c230b4ae38dd2a9fb0",
+    "sha256": "cd842da7780a1200645c993fd7cba356287049465c5272b9982f91ea3daba1d3",
     "size": 536,
   },
   {
     "path": "opened.json",
-    "sha256": "080aea6bb45056f36e87efeeab109ab667dc7719c165e90ce79e41ff2e72d917",
+    "sha256": "36dc43ca65b26d7c9a4877cdb3cd0dc242b083e6c72f59453f98140146f6ac41",
     "size": 631,
   },
   {
     "path": "packed/fixture.db",
-    "sha256": "8424b34d026c235668902b7715b25c615439a4fa0424f46f8516cb7856160206",
-    "size": 304,
+    "sha256": "2ee31f213dd277b13bcde88cb39721db9593f711d5e23bb78dc5a70d7d6de8fa",
+    "size": 260,
   },
   {
     "path": "source/payload.ltx",
@@ -186,8 +186,8 @@ exports[`archive verify damaged volume should write the expected files 1`] = `
   },
   {
     "path": "verify.json",
-    "sha256": "b668f64b49ccbcae8c2eb6da79b8e9ddccd7dea82608eeb75167449e0edd0fb3",
-    "size": 823,
+    "sha256": "a5a3ce28c09b5841b82c5f072f7657263d9b3ba1c2468eb244357c3e7c47606e",
+    "size": 846,
   },
 ]
 `;

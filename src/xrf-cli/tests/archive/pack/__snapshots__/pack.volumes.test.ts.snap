@@ -35,8 +35,8 @@ exports[`archive pack volumes should write the expected files 1`] = `
 [
   {
     "path": "split/gamedata.db0",
-    "sha256": "86ed8ecc7ad2c72bb685ead804df1cd7f691a3ae6afa56b7afb52c27e14cfcda",
-    "size": 1413132,
+    "sha256": "9a6b45874d0d07fa9ada94385206f7224bedd24e4d7ed8e0e17be0a8975c3bbd",
+    "size": 1413194,
   },
   {
     "path": "split/gamedata.db1",

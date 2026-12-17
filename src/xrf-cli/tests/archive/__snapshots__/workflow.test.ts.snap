@@ -8,7 +8,7 @@ exports[`archive workflow should describe and verify the packed archive 1`] = `
     "Archive root: <sandbox>/packed",
     "Volumes: 1",
     "Entries: 14 file(s), 8 directory record(s)",
-    "Size: 4.88 KB compressed, 11.5 KB unpacked",
+    "Size: 4.95 KB compressed, 11.5 KB unpacked",
     "Read archive information in <duration>",
   ],
 }
@@ -82,7 +82,7 @@ exports[`archive workflow should pack the source tree 1`] = `
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 0 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.39 KB written",
+    "Size: 11.5 KB source, 5.45 KB written",
     "Speed: <speed>",
   ],
 }
@@ -97,8 +97,8 @@ exports[`archive workflow should write the expected files 1`] = `
   },
   {
     "path": "packed/fixture.db",
-    "sha256": "affadd45ee4b3e9bd516750ad4c4eb5663a5d202c8cab78d3eadfca38779cbf3",
-    "size": 5516,
+    "sha256": "8dff8771dc78932001b7c0c421e6d801c21fb7fd43cfe7644ee9d01a966cc53a",
+    "size": 5579,
   },
   {
     "path": "source/configs/alife.ltx",

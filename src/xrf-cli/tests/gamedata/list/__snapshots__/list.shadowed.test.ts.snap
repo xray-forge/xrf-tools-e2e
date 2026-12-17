@@ -205,8 +205,8 @@ exports[`gamedata list across mounts should write only its reports 1`] = `
 [
   {
     "path": "install/database/gamedata.db",
-    "sha256": "f20b216afd1be2e15cfb06f4ce2f0245602f4f9b7e43ac4d4edbcf1adc7e4a9c",
-    "size": 824,
+    "sha256": "4b844424f9607b06a55e436d7745d585b49dadbd4f4eb6ed54622ef666001763",
+    "size": 829,
   },
   {
     "path": "install/fsgame.ltx",

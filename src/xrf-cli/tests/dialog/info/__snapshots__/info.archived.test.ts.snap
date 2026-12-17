@@ -25,8 +25,8 @@ exports[`dialog info over an installation should write only the archive it packe
 [
   {
     "path": "install/database/gamedata.db",
-    "sha256": "12db0adc9fcea51b02f5f74c28078702194806f70eca17dfac5b15ecb3094273",
-    "size": 646,
+    "sha256": "6c1001b51dd7a78006148daa5438fe2a372a65c15f81cf21fca4df9f0ff57e81",
+    "size": 655,
   },
   {
     "path": "install/fsgame.ltx",

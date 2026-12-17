@@ -12,7 +12,7 @@ exports[`archive pack configuration equivalence should honour an xrCompress conf
     "Packed 7 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 7 compressed, 0 stored, 0 aliased, 7 skipped",
-    "Size: 8.33 KB source, 3.83 KB written",
+    "Size: 8.33 KB source, 3.88 KB written",
     "Speed: <speed>",
   ],
 }
@@ -30,7 +30,7 @@ exports[`archive pack configuration equivalence should honour the same configura
     "Packed 7 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 7 compressed, 0 stored, 0 aliased, 7 skipped",
-    "Size: 8.33 KB source, 3.83 KB written",
+    "Size: 8.33 KB source, 3.88 KB written",
     "Speed: <speed>",
   ],
 }
@@ -48,7 +48,7 @@ exports[`archive pack configuration equivalence should pack from direct options 
     "Packed 1 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 1 compressed, 0 stored, 0 aliased, 0 skipped",
-    "Size: 1.1 KB source, 0.71 KB written",
+    "Size: 1.1 KB source, 0.72 KB written",
     "Speed: <speed>",
   ],
 }
@@ -65,7 +65,7 @@ exports[`archive pack configuration equivalence should pack from direct options 
     "Packed 1 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 1 compressed, 0 stored, 0 aliased, 0 skipped",
-    "Size: 1.1 KB source, 0.71 KB written",
+    "Size: 1.1 KB source, 0.72 KB written",
     "Speed: <speed>",
   ],
 }
@@ -85,13 +85,13 @@ exports[`archive pack configuration equivalence should write the expected files 
   },
   {
     "path": "configured-json/cfg.db",
-    "sha256": "c54c4162a2c7a29efaaf21a56214dc4819e06b2d5a8996aebd889ebf2a86a76b",
-    "size": 3921,
+    "sha256": "249c80e251b2cf9c5a9e7e97077c2365c94bd1a93a4d3e6f1e4cc898f423073d",
+    "size": 3970,
   },
   {
     "path": "configured/cfg.db",
-    "sha256": "c54c4162a2c7a29efaaf21a56214dc4819e06b2d5a8996aebd889ebf2a86a76b",
-    "size": 3921,
+    "sha256": "249c80e251b2cf9c5a9e7e97077c2365c94bd1a93a4d3e6f1e4cc898f423073d",
+    "size": 3970,
   },
   {
     "path": "direct.ltx",
@@ -100,13 +100,13 @@ exports[`archive pack configuration equivalence should write the expected files 
   },
   {
     "path": "via-arguments/cfg.db",
-    "sha256": "f45ffed25003f6abcc026c36c18c6b4050040aab9925f23e5fabd7ebbc8e643e",
-    "size": 725,
+    "sha256": "194cfee479c0660556f866774dc2b86954c23160471081cfffa681d1a7327730",
+    "size": 738,
   },
   {
     "path": "via-config/cfg.db",
-    "sha256": "f45ffed25003f6abcc026c36c18c6b4050040aab9925f23e5fabd7ebbc8e643e",
-    "size": 725,
+    "sha256": "194cfee479c0660556f866774dc2b86954c23160471081cfffa681d1a7327730",
+    "size": 738,
   },
 ]
 `;

@@ -15,13 +15,13 @@ exports[`archive extract directory from archive tree should write the expected f
 [
   {
     "path": "archives/configs/configs.db",
-    "sha256": "affadd45ee4b3e9bd516750ad4c4eb5663a5d202c8cab78d3eadfca38779cbf3",
-    "size": 5516,
+    "sha256": "8dff8771dc78932001b7c0c421e6d801c21fb7fd43cfe7644ee9d01a966cc53a",
+    "size": 5579,
   },
   {
     "path": "archives/gameplay/gameplay.db",
-    "sha256": "a5d6cdd0d9044dcd21cbcb13477f991f103d176304f98127dbe178396d68d7c0",
-    "size": 887,
+    "sha256": "1f6c2db2c33e0fff07fc4b345250ffee7815b9095eb548a6ffcb28f7c31957d7",
+    "size": 899,
   },
   {
     "path": "extracted/dialogs.xml",
