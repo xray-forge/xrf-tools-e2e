@@ -21,6 +21,7 @@ exports[`archive list selection should record both machine-readable selectors 1`
   "result": {
     "entries": [
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "nested\\alpha.ltx",
         "sharedWith": [],
@@ -29,6 +30,7 @@ exports[`archive list selection should record both machine-readable selectors 1`
         "source": "<sandbox>/packed/fixture.db",
       },
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "zeta.ltx",
         "sharedWith": [],
@@ -62,6 +64,7 @@ exports[`archive list selection should record both machine-readable selectors 2`
   "result": {
     "entries": [
       {
+        "coding": "raw",
         "isDirectory": true,
         "name": "nested\\",
         "sharedWith": [],
@@ -78,13 +81,13 @@ exports[`archive list selection should write the expected files 1`] = `
 [
   {
     "path": "directories.json",
-    "sha256": "6bc59298a52a9ddfaba46582cc833ced47a0e02f6b4d5aae3622908845d4f8f2",
-    "size": 526,
+    "sha256": "b5eecdfd8d56ba1d870c8c618b41a71e3b1535de7d3156460a3702368f486b28",
+    "size": 551,
   },
   {
     "path": "files.json",
-    "sha256": "0bd1a417d2973f26ed73738897bb22939a9cc3117486c0a486bb4ed81bfe2929",
-    "size": 737,
+    "sha256": "3eb035dcadf1af83e61da88554600832582b2597ff6de6b0ced82b948438d09f",
+    "size": 787,
   },
   {
     "path": "packed/fixture.db",

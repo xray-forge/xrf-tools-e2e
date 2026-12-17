@@ -6,10 +6,10 @@ exports[`archive info should describe a volume set and its entries 1`] = `
   "stderr": [],
   "stdout": [
     "Archive root: <sandbox>/packed/fixture.db",
-    "Volumes: 1",
+    "Volumes: 1, db",
     "Entries: 14 file(s), 7 directory record(s)",
     "Size: 4.95 KB compressed, 11.5 KB unpacked",
-    "  <sandbox>/packed/fixture.db: 21 entry(s), 4.95 KB compressed, 11.5 KB unpacked, root gamedata\\",
+    "  <sandbox>/packed/fixture.db: db, 21 entry(s), 4.95 KB compressed, 11.5 KB unpacked, root gamedata\\",
     "Read archive information in <duration>",
   ],
 }

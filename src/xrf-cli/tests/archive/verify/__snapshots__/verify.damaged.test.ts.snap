@@ -21,6 +21,7 @@ exports[`archive verify damaged volume should record the readable archive report
   "result": {
     "entries": [
       {
+        "coding": "lzo",
         "isDirectory": false,
         "name": "payload.ltx",
         "sharedWith": [],
@@ -60,6 +61,7 @@ exports[`archive verify damaged volume should record the readable archive report
     "volumes": [
       {
         "entries": 1,
+        "format": "db",
         "path": "<sandbox>/damaged/payload.db",
         "root": "gamedata/",
         "sizeCompressed": 144,
@@ -166,13 +168,13 @@ exports[`archive verify damaged volume should write the expected files 1`] = `
   },
   {
     "path": "listing.json",
-    "sha256": "cd842da7780a1200645c993fd7cba356287049465c5272b9982f91ea3daba1d3",
-    "size": 536,
+    "sha256": "65203be79397bd38abc3d02231ad0a903e84001482bd9226453c6a06f0eff226",
+    "size": 561,
   },
   {
     "path": "opened.json",
-    "sha256": "36dc43ca65b26d7c9a4877cdb3cd0dc242b083e6c72f59453f98140146f6ac41",
-    "size": 631,
+    "sha256": "9c5992b7f7123b8fd5e578a02d57e7bc138794c60703df837e3b6662b749af13",
+    "size": 655,
   },
   {
     "path": "packed/fixture.db",

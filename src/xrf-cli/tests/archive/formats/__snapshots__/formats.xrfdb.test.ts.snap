@@ -1,0 +1,115 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive xrfdb volume should name the volume after its format 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Pack source: <sandbox>/source",
+    "Pack destination: <sandbox>/packed",
+    "Wrote <sandbox>/packed/mod.xrfdb",
+    "Packed 3 file(s) into 1 volume(s) in <duration>",
+    "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
+    "Summary: 2 compressed, 1 stored, 0 aliased, 0 skipped",
+    "Size: 99 KB source, 0.64 KB written",
+    "Speed: <speed>",
+  ],
+}
+`;
+
+exports[`archive xrfdb volume should name the volume after its format 2`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Pack source: <sandbox>/source",
+    "Pack destination: <sandbox>/stored",
+    "Wrote <sandbox>/stored/mod.xrfdb",
+    "Packed 3 file(s) into 1 volume(s) in <duration>",
+    "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
+    "Summary: 0 compressed, 3 stored, 0 aliased, 0 skipped",
+    "Size: 99 KB source, 99.2 KB written",
+    "Speed: <speed>",
+  ],
+}
+`;
+
+exports[`archive xrfdb volume should report the format of the set 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Archive root: <sandbox>/packed",
+    "Volumes: 1, xrfdb",
+    "Entries: 3 file(s), 3 directory record(s)",
+    "Size: 0.43 KB compressed, 99 KB unpacked",
+    "  <sandbox>/packed/mod.xrfdb: xrfdb, 6 entry(s), 0.43 KB compressed, 99 KB unpacked, root gamedata\\",
+    "Read archive information in <duration>",
+  ],
+}
+`;
+
+exports[`archive xrfdb volume should write the expected files 1`] = `
+[
+  {
+    "path": "damaged.json",
+    "sha256": "a24e25657d49a6a42ea07876ef9ac9f5b30134fb47b1504ed776a7d56f022096",
+    "size": 866,
+  },
+  {
+    "path": "damaged/mod.xrfdb",
+    "sha256": "f5fd2d69f35fccdc7c8bb5f10c420d4eb44ccfc64be9672e0113be515a4982c2",
+    "size": 656,
+  },
+  {
+    "path": "list.json",
+    "sha256": "21f5b0b61f2fa0aa4c424d9b3239bc3f354a932760dfa229a8f3269e96851674",
+    "size": 1042,
+  },
+  {
+    "path": "packed/mod.xrfdb",
+    "sha256": "afbb834f93c3483396ed394d434008b34204e46d432475967c8efb37a9447808",
+    "size": 656,
+  },
+  {
+    "path": "source/configs/system.ltx",
+    "sha256": "46126723008a0f97f4015bd3b0077dc0f39b4dab2b9196303e9bb9ff7d0b725d",
+    "size": 1408,
+  },
+  {
+    "path": "source/sounds/short.ogg",
+    "sha256": "68d9ed2adb24458ff173db06b41b9d1b6e228764c457030d63fad11b02bfae1e",
+    "size": 4,
+  },
+  {
+    "path": "source/textures/flat.dds",
+    "sha256": "d13ed072b59a4675e31aced9c6b3cd935572e978cd594a8eaf5266009f3e5a95",
+    "size": 100000,
+  },
+  {
+    "path": "stored/mod.xrfdb",
+    "sha256": "d393b2f38f11952c0977c596ad0b60934e832da49f77f863be35d18118417345",
+    "size": 101612,
+  },
+  {
+    "path": "unpacked/gamedata/configs/system.ltx",
+    "sha256": "46126723008a0f97f4015bd3b0077dc0f39b4dab2b9196303e9bb9ff7d0b725d",
+    "size": 1408,
+  },
+  {
+    "path": "unpacked/gamedata/sounds/short.ogg",
+    "sha256": "68d9ed2adb24458ff173db06b41b9d1b6e228764c457030d63fad11b02bfae1e",
+    "size": 4,
+  },
+  {
+    "path": "unpacked/gamedata/textures/flat.dds",
+    "sha256": "d13ed072b59a4675e31aced9c6b3cd935572e978cd594a8eaf5266009f3e5a95",
+    "size": 100000,
+  },
+  {
+    "path": "verify.json",
+    "sha256": "9257a6b4f02befe8cd12d9fb6c4693f73ae3d4d4823766cd6cfc4b3636528a0c",
+    "size": 549,
+  },
+]
+`;

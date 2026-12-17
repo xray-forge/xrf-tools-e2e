@@ -21,6 +21,7 @@ exports[`archive find selection should record each machine-readable selection 1`
   "result": {
     "entries": [
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "nested\\system_copy.ltx",
         "sharedWith": [
@@ -82,6 +83,7 @@ exports[`archive find selection should record each machine-readable selection 3`
   "result": {
     "entries": [
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "nested\\System_Alpha.ltx",
         "sharedWith": [
@@ -92,6 +94,7 @@ exports[`archive find selection should record each machine-readable selection 3`
         "source": "<sandbox>/packed/fixture.db",
       },
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "nested\\system_copy.ltx",
         "sharedWith": [
@@ -102,6 +105,7 @@ exports[`archive find selection should record each machine-readable selection 3`
         "source": "<sandbox>/packed/fixture.db",
       },
       {
+        "coding": "raw",
         "isDirectory": false,
         "name": "zeta.ltx",
         "sharedWith": [],
@@ -136,6 +140,7 @@ exports[`archive find selection should record each machine-readable selection 4`
   "result": {
     "entries": [
       {
+        "coding": "raw",
         "isDirectory": true,
         "name": "nested\\",
         "sharedWith": [],
@@ -158,18 +163,18 @@ exports[`archive find selection should write the expected files 1`] = `
   },
   {
     "path": "case.json",
-    "sha256": "c939934fb9cf79eb53d0d615a3634be03a81cf52cb9123cc4a2c27397c93dc93",
-    "size": 609,
+    "sha256": "2cd8c4ea60787d447e776a38c5277a922ba9dea3e36876c2861d89d256a63b10",
+    "size": 634,
   },
   {
     "path": "directories.json",
-    "sha256": "da80170bb021b031b00b6a3bf8c4fde8b2032085ebbadfc0499e3f5438aefa55",
-    "size": 549,
+    "sha256": "c52fb9c6e8688c9b9968a24af31cc86424b9b522dd126979032b17f7974daac2",
+    "size": 574,
   },
   {
     "path": "ordered.json",
-    "sha256": "49ac79910b6f5c62275f604892a094c3303ddbbeb503dd0c9e2b5b18944ce44a",
-    "size": 1072,
+    "sha256": "6c0668c1e9e4508f7535603a4e7fb389bf52baa508033461a562e78bfb68e162",
+    "size": 1147,
   },
   {
     "path": "packed/fixture.db",

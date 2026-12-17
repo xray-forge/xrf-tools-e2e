@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive volumes of two formats should refuse to open a directory holding both 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: archives of two formats cannot be read as one set: <sandbox>/mixed/mod.db and <sandbox>/mixed/mod.xrfdb",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`archive volumes of two formats should refuse to pack beside the other format, forced or not 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Destination '<sandbox>/db' holds 'mod.db', a volume of another format than 'mod.xrfdb'. Archives of two formats in one directory cannot be read, so neither could this set. Pack it into a directory of its own.",
+  ],
+  "stdout": [
+    "Pack source: <sandbox>/source",
+    "Pack destination: <sandbox>/db",
+  ],
+}
+`;
+
+exports[`archive volumes of two formats should write the expected files 1`] = `
+[
+  {
+    "path": "compare.json",
+    "sha256": "2b1c8b708729ed9bad6ecf65490f4ab977c70c77545d5846e012ca82deffe3d8",
+    "size": 786,
+  },
+  {
+    "path": "db/mod.db",
+    "sha256": "a3e768898053ecf6e4e490baaad0c4539383391271bd6d48a0d48ece09607030",
+    "size": 156,
+  },
+  {
+    "path": "mixed/mod.db",
+    "sha256": "a3e768898053ecf6e4e490baaad0c4539383391271bd6d48a0d48ece09607030",
+    "size": 156,
+  },
+  {
+    "path": "mixed/mod.xrfdb",
+    "sha256": "682b95ef7f1a043eb37903aecf8678f40f0abcb013e40fef2c4bf98f23a5cefc",
+    "size": 131,
+  },
+  {
+    "path": "source/configs/system.ltx",
+    "sha256": "02212559e2d1e88a120eb1eec6d6fdc57c703fdc95307e41f9ba106bd62d7b20",
+    "size": 22,
+  },
+  {
+    "path": "xrfdb/mod.xrfdb",
+    "sha256": "682b95ef7f1a043eb37903aecf8678f40f0abcb013e40fef2c4bf98f23a5cefc",
+    "size": 131,
+  },
+]
+`;

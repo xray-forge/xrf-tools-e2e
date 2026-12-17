@@ -6,11 +6,11 @@ exports[`archive info directory should describe every volume below the directory
   "stderr": [],
   "stdout": [
     "Archive root: <sandbox>/archives",
-    "Volumes: 2",
+    "Volumes: 2, db",
     "Entries: 16 file(s), 8 directory record(s)",
     "Size: 5.68 KB compressed, 13.7 KB unpacked",
-    "  <sandbox>/archives/configs/configs.db: 22 entry(s), 4.95 KB compressed, 11.5 KB unpacked, root gamedata\\",
-    "  <sandbox>/archives/gameplay/gameplay.db: 2 entry(s), 0.73 KB compressed, 2.17 KB unpacked, root gamedata\\",
+    "  <sandbox>/archives/configs/configs.db: db, 22 entry(s), 4.95 KB compressed, 11.5 KB unpacked, root gamedata\\",
+    "  <sandbox>/archives/gameplay/gameplay.db: db, 2 entry(s), 0.73 KB compressed, 2.17 KB unpacked, root gamedata\\",
     "Read archive information in <duration>",
   ],
 }

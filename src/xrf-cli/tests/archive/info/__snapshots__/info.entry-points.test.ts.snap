@@ -27,6 +27,7 @@ exports[`archive info entry points should record the discovered volume roots 1`]
     "volumes": [
       {
         "entries": 1,
+        "format": "db",
         "path": "<sandbox>/archives/configs.db",
         "root": "gamedata/configs/",
         "sizeCompressed": 10,
@@ -34,6 +35,7 @@ exports[`archive info entry points should record the discovered volume roots 1`]
       },
       {
         "entries": 1,
+        "format": "db",
         "path": "<sandbox>/archives/scripts.db",
         "root": "gamedata/scripts/",
         "sizeCompressed": 10,
@@ -63,8 +65,8 @@ exports[`archive info entry points should write the expected files 1`] = `
   },
   {
     "path": "info.json",
-    "sha256": "2e2c4978390b4cd20bcaee0c899c3d8d488a73748b7757640b5538d31bf2a6ab",
-    "size": 800,
+    "sha256": "dc2a28826a60b6f295a9281a10f17fc082f6aa3b20a2c1bc43d5ce375de4e4fe",
+    "size": 848,
   },
   {
     "path": "restored/gamedata/configs/config.ltx",
