@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`icon render refusals should refuse a density outside its bounds 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: invalid value '0' for '--density <density>': 0 is not in 1..=400",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render refusals should refuse a picture format it does not write 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: An icon is written as .dds or .png, not '<sandbox>/icon.jpg'",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render refusals should refuse a view outside its bounds 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: invalid value '500' for '--fov <fov>': expected a number from 0 to 60",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render refusals should refuse to hide a bone the model lacks 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: The model has no bone 'wpn_scope'",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render refusals should write nothing 1`] = `[]`;

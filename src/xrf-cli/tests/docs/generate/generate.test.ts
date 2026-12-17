@@ -15,6 +15,7 @@ const PAGES: ReadonlyArray<string> = [
   "externs.md",
   "gamedata.md",
   "gamemtl.md",
+  "icon.md",
   "level.md",
   "ltx.md",
   "object.md",

@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`icon render-items refusals should refuse a category it does not know 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: invalid value 'unknown' for '--category <category>'",
+    "  [possible values: artefacts, artefact-containers, food, drink, medicine, devices, tools, repair, parts, miscellaneous, notes, quest, upgrades, helmets, attachments, outfits-light, outfits-medium, outfits-heavy, ammo, melee, pistols, shotguns, smg, rifles, sniper-rifles, explosives, weapon-addons, weapons-misc, other]",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render-items refusals should refuse a section the configs do not declare 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: The configs declare no item 'wpn_unknown' with an icon",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render-items refusals should write nothing 1`] = `[]`;
