@@ -13,6 +13,16 @@ exports[`icon render-items refusals should refuse a category it does not know 1`
 }
 `;
 
+exports[`icon render-items refusals should refuse a render section holding a value past its bounds 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: [icon_medkit], which draws 'medkit': yaw is -180 to 180, not 270",
+  ],
+  "stdout": [],
+}
+`;
+
 exports[`icon render-items refusals should refuse a section the configs do not declare 1`] = `
 {
   "exitCode": 1,
@@ -23,4 +33,12 @@ exports[`icon render-items refusals should refuse a section the configs do not d
 }
 `;
 
-exports[`icon render-items refusals should write nothing 1`] = `[]`;
+exports[`icon render-items refusals should write nothing 1`] = `
+[
+  {
+    "path": "configured/configs/system.ltx",
+    "sha256": "3c09b87dba876c86fee010cb28205c1ae81ea1fc7ec7284f009dc3bdaf7d574c",
+    "size": 206,
+  },
+]
+`;
