@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive xrfdb patch should name the header entries an xrfdb volume leaves out, and pack the rest 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "An .xrfdb volume records where it mounts and nothing else of the header, so these entries are left out: creator, level_ver.",
+  ],
+  "stdout": [
+    "Pack source: <sandbox>/base-source",
+    "Pack destination: <sandbox>/base",
+    "Wrote <sandbox>/base/base.xrfdb",
+    "Packed 29 file(s) into 1 volume(s) in <duration>",
+    "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
+    "Summary: 26 compressed, 3 stored, 0 aliased, 0 skipped",
+    "Size: 2.37 MB source, 0.54 MB written",
+    "Speed: <speed>",
+  ],
+}
+`;
+
+exports[`archive xrfdb patch should write the expected files 1`] = `
+[
+  {
+    "path": "base/base.xrfdb",
+    "sha256": "c49912b8f2d72693d3f7c0690bbadcae118ebccf5ab0e854121440b68a14d2b7",
+    "size": 568576,
+  },
+  {
+    "path": "listed.json",
+    "sha256": "d2c08d492f70a3afdc3f19fc2fb7ea1a47500cbd3ffa3b977fbf5d7ec656ba6e",
+    "size": 1289,
+  },
+  {
+    "path": "patch/patch_01.xrfdb",
+    "sha256": "62b95f9e136b4deeb648b4338711520092a8e55a70f260826e62a49238c434d1",
+    "size": 210,
+  },
+  {
+    "path": "patched.json",
+    "sha256": "d095f2a004d971eed1535d2611e349a02d859428fcb3fe525d132ced3a28ce59",
+    "size": 1743,
+  },
+]
+`;
+
+exports[`archive xrfdb patch should write the patch as one xrfdb volume over an xrfdb base 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "An .xrfdb volume records where it mounts and nothing else of the header, so these entries are left out: creator.",
+  ],
+  "stdout": [
+    "Patch input: <sandbox>/base",
+    "Patch target: <sandbox>/target",
+    "Patch destination: <sandbox>/patch",
+    "Wrote <sandbox>/patch/patch_01.xrfdb",
+    "Patched 2 file(s) into 1 volume(s) in <duration>",
+    "Phases: <duration> comparing, <duration> packing",
+    "Summary: 1 added, 1 modified, 28 unchanged, 28 payload(s) read to decide",
+    "Size: 51 B carried, 210 B written",
+  ],
+}
+`;

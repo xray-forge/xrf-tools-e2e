@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive xrfdb damaged compressed entry should write the expected files 1`] = `
+[
+  {
+    "path": "damaged.json",
+    "sha256": "5992bbb43c123c620a10913d9ee253cef61fcb1ca942f5ba099ec8650bdd000d",
+    "size": 870,
+  },
+  {
+    "path": "damaged/mod.xrfdb",
+    "sha256": "ac0fa00f4653bfc079c2a8364c3f6e8c40ce5578f9f2b2a5243d1d72ded6b201",
+    "size": 239578,
+  },
+  {
+    "path": "list.json",
+    "sha256": "caf9a3659c8f6bc91b32827fa1236c0e09d8e826296fc0a7c374cb7d44fab979",
+    "size": 572,
+  },
+  {
+    "path": "packed/mod.xrfdb",
+    "sha256": "9c00338aa84461cadb24c62337b49852ccb6c61593b34a2a60e5b196ea33a041",
+    "size": 239578,
+  },
+  {
+    "path": "source/configs/system.ltx",
+    "sha256": "5755915ffe326e569ae454ba16f4284558d470693171251589d377299ff35d2c",
+    "size": 766670,
+  },
+]
+`;

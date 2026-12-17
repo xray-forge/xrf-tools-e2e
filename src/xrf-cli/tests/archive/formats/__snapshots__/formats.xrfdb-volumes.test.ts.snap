@@ -1,0 +1,100 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive xrfdb volume set should split the pack into numbered volumes under the cap 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Pack source: <sandbox>/source",
+    "Pack destination: <sandbox>/packed",
+    "Wrote <sandbox>/packed/mod.xrfdb0",
+    "Wrote <sandbox>/packed/mod.xrfdb1",
+    "Wrote <sandbox>/packed/mod.xrfdb2",
+    "Packed 4 file(s) into 3 volume(s) in <duration>",
+    "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
+    "Summary: 1 compressed, 3 stored, 0 aliased, 0 skipped",
+    "Size: 1.72 MB source, 1.72 MB written",
+    "Speed: <speed>",
+  ],
+}
+`;
+
+exports[`archive xrfdb volume set should write the expected files 1`] = `
+[
+  {
+    "path": "extracted/c.dds",
+    "sha256": "7898c11882d2d58f3e0d3d47ceb933964d21b2a4ece91b57199f16a169fa98a9",
+    "size": 600000,
+  },
+  {
+    "path": "extracted/textures/a.dds",
+    "sha256": "a67be6c91ab9a10ce8af6a205b461da25eaa5403bdb2f0da7c68c5119406c3da",
+    "size": 600000,
+  },
+  {
+    "path": "extracted/textures/b.dds",
+    "sha256": "fa3f5d35f32abe3bda410ee60694b2876ef7b5472fd8b8288818ec6d32095365",
+    "size": 600000,
+  },
+  {
+    "path": "extracted/textures/c.dds",
+    "sha256": "7898c11882d2d58f3e0d3d47ceb933964d21b2a4ece91b57199f16a169fa98a9",
+    "size": 600000,
+  },
+  {
+    "path": "packed/mod.xrfdb0",
+    "sha256": "d6a717ad9cc97e92b3023e02abe17b566878a0aae3fdca1f51e7f640d95009ca",
+    "size": 600196,
+  },
+  {
+    "path": "packed/mod.xrfdb1",
+    "sha256": "2c2a1f0b1ec8ec22d5655640d88d6dbfed621c830615c50c48d047988ec26dc0",
+    "size": 600121,
+  },
+  {
+    "path": "packed/mod.xrfdb2",
+    "sha256": "35527dbd996f10738b92bc4a4308233a38fbf0872bfa28458166ea2f0636ccff",
+    "size": 600121,
+  },
+  {
+    "path": "source/configs/system.ltx",
+    "sha256": "46126723008a0f97f4015bd3b0077dc0f39b4dab2b9196303e9bb9ff7d0b725d",
+    "size": 1408,
+  },
+  {
+    "path": "source/textures/a.dds",
+    "sha256": "a67be6c91ab9a10ce8af6a205b461da25eaa5403bdb2f0da7c68c5119406c3da",
+    "size": 600000,
+  },
+  {
+    "path": "source/textures/b.dds",
+    "sha256": "fa3f5d35f32abe3bda410ee60694b2876ef7b5472fd8b8288818ec6d32095365",
+    "size": 600000,
+  },
+  {
+    "path": "source/textures/c.dds",
+    "sha256": "7898c11882d2d58f3e0d3d47ceb933964d21b2a4ece91b57199f16a169fa98a9",
+    "size": 600000,
+  },
+  {
+    "path": "unpacked/gamedata/configs/system.ltx",
+    "sha256": "46126723008a0f97f4015bd3b0077dc0f39b4dab2b9196303e9bb9ff7d0b725d",
+    "size": 1408,
+  },
+  {
+    "path": "unpacked/gamedata/textures/a.dds",
+    "sha256": "a67be6c91ab9a10ce8af6a205b461da25eaa5403bdb2f0da7c68c5119406c3da",
+    "size": 600000,
+  },
+  {
+    "path": "unpacked/gamedata/textures/b.dds",
+    "sha256": "fa3f5d35f32abe3bda410ee60694b2876ef7b5472fd8b8288818ec6d32095365",
+    "size": 600000,
+  },
+  {
+    "path": "unpacked/gamedata/textures/c.dds",
+    "sha256": "7898c11882d2d58f3e0d3d47ceb933964d21b2a4ece91b57199f16a169fa98a9",
+    "size": 600000,
+  },
+]
+`;

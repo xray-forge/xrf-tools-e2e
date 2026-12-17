@@ -1,0 +1,123 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`archive xrfdb installation should resolve a section from xrfdb volumes as from loose files and db volumes 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "ltx",
+    "inspect",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "diagnostics": [],
+    "dialect": "ltx",
+    "section": {
+      "entry": "configs\\system.ltx",
+      "fields": [
+        {
+          "key": "cost",
+          "origin": {
+            "file": "configs\\items\\weapons.ltx",
+            "kind": "declared",
+          },
+          "value": "25",
+        },
+        {
+          "key": "weight",
+          "origin": {
+            "file": "configs\\system.ltx",
+            "kind": "inherited",
+            "section": "base",
+          },
+          "value": "1.5",
+        },
+      ],
+      "name": "wpn_child",
+      "origin": "configs\\items\\weapons.ltx",
+      "parents": [
+        "base",
+      ],
+    },
+  },
+}
+`;
+
+exports[`archive xrfdb installation should write the expected files 1`] = `
+[
+  {
+    "path": "db.json",
+    "sha256": "9c7d19aebaa9d803becd14ef62e501215ea76915ec5724991866d801457bab23",
+    "size": 952,
+  },
+  {
+    "path": "db/database/gamedata.db",
+    "sha256": "b520b247fef0bca9d06dc2638778f5a98afce76a1ebe6a81b5b4795ece8afa9d",
+    "size": 281,
+  },
+  {
+    "path": "db/fsgame.ltx",
+    "sha256": "1b05e91b88e5aa27004d03d782b9ded55eff3f4b04917bf57444cfc986aff16a",
+    "size": 95,
+  },
+  {
+    "path": "list.json",
+    "sha256": "307d691d63877b9ec9779bce431d4f41af3c7e4ed788a250896943ee663a468a",
+    "size": 838,
+  },
+  {
+    "path": "loose.json",
+    "sha256": "9c7d19aebaa9d803becd14ef62e501215ea76915ec5724991866d801457bab23",
+    "size": 952,
+  },
+  {
+    "path": "loose/fsgame.ltx",
+    "sha256": "1b05e91b88e5aa27004d03d782b9ded55eff3f4b04917bf57444cfc986aff16a",
+    "size": 95,
+  },
+  {
+    "path": "loose/gamedata/configs/items/weapons.ltx",
+    "sha256": "34a8621e4122136c5d6985777b5a8dbf59efcb1d1612803b7101eec3ae300805",
+    "size": 27,
+  },
+  {
+    "path": "loose/gamedata/configs/system.ltx",
+    "sha256": "8cbf362ba0bc18dcede813ed7346000f6548bcbacc05c8d691120698c5cab521",
+    "size": 1271,
+  },
+  {
+    "path": "stage/configs/items/weapons.ltx",
+    "sha256": "34a8621e4122136c5d6985777b5a8dbf59efcb1d1612803b7101eec3ae300805",
+    "size": 27,
+  },
+  {
+    "path": "stage/configs/system.ltx",
+    "sha256": "8cbf362ba0bc18dcede813ed7346000f6548bcbacc05c8d691120698c5cab521",
+    "size": 1271,
+  },
+  {
+    "path": "xrfdb.json",
+    "sha256": "9c7d19aebaa9d803becd14ef62e501215ea76915ec5724991866d801457bab23",
+    "size": 952,
+  },
+  {
+    "path": "xrfdb/database/gamedata.xrfdb",
+    "sha256": "3ef9742fb6dd7dee30f40ba7b38b1c98e69805d29c39690aa83bdee522664cea",
+    "size": 270,
+  },
+  {
+    "path": "xrfdb/fsgame.ltx",
+    "sha256": "1b05e91b88e5aa27004d03d782b9ded55eff3f4b04917bf57444cfc986aff16a",
+    "size": 95,
+  },
+]
+`;
