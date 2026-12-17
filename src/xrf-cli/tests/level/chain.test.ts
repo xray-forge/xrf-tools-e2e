@@ -128,17 +128,24 @@ describe("level chain", () => {
             step: "geometry",
             run: { kind: "geometryCompiler", stats: { visuals: 2, triangles: 24, sectors: 1, trees: 0 } },
           },
-          { step: "light", run: { kind: "lightBaker", gpu: null, stats: { charts: 1, lightmaps: 1 } } },
+          {
+            step: "light",
+            run: { kind: "lightBaker", tracedOn: { kind: "cpu", fallback: null }, stats: { charts: 1, lightmaps: 1 } },
+          },
           {
             step: "details",
-            run: { kind: "detailLighter", gpu: null, slots: { lit: 15, unplanted: 1, emptied: 0, untouched: 0 } },
+            run: {
+              kind: "detailLighter",
+              tracedOn: { kind: "cpu", fallback: null },
+              slots: { lit: 15, unplanted: 1, emptied: 0, untouched: 0 },
+            },
           },
           {
             step: "ai",
             run: {
               kind: "aiMapCompiler",
               covers: "full",
-              gpu: null,
+              tracedOn: { kind: "cpu", fallback: null },
               guid: "derived",
               stats: { nodes: 221, links: 812, components: 1, oneWayNodes: 0, selfLinks: 0 },
               graph: { status: "passed" },

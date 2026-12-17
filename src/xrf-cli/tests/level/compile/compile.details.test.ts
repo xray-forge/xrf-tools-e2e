@@ -45,7 +45,11 @@ describe("level compile details", () => {
         steps: [
           {
             step: "details",
-            run: { kind: "detailLighter", slots: { unplanted: 1, emptied: 1, untouched: 1, lit: 2 }, gpu: null },
+            run: {
+              kind: "detailLighter",
+              slots: { unplanted: 1, emptied: 1, untouched: 1, lit: 2 },
+              tracedOn: { kind: "cpu", fallback: null },
+            },
           },
         ],
       },

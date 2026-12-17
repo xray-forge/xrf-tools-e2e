@@ -73,8 +73,8 @@ exports[`level compile details should write level.details beside the build files
   },
   {
     "path": "lit.json",
-    "sha256": "8f9615d41ad33d90f0a241a90746605b5220dc7c6eab671fb9c5de05609a55f2",
-    "size": 699,
+    "sha256": "c2b3ca4021cb77a91d291cf3ad7feb0dadb3932613fa63c566148cf818304ca1",
+    "size": 769,
   },
   {
     "path": "refused.json",

@@ -54,7 +54,7 @@ describe("level compile ai", () => {
             run: {
               kind: "aiMapCompiler",
               covers: "full",
-              gpu: null,
+              tracedOn: { kind: "cpu", fallback: null },
               guid: "derived",
               stats: { nodes: 4, selfLinks: 0, components: 1 },
               graph: { status: "passed" },
@@ -81,7 +81,7 @@ describe("level compile ai", () => {
   it("should compile with no covers from the nodes alone", () => {
     expect(draft.exitCode).toBe(0);
     expect(envelopeAt(box.at("draft.json"))).toMatchObject({
-      result: { steps: [{ step: "ai", run: { kind: "aiMapCompiler", covers: "none", gpu: null } }] },
+      result: { steps: [{ step: "ai", run: { kind: "aiMapCompiler", covers: "none", tracedOn: null } }] },
     });
   });
 

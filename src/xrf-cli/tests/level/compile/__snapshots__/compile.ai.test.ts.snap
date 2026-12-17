@@ -16,8 +16,8 @@ exports[`level compile ai should write level.ai beside the build files and only 
 [
   {
     "path": "draft.json",
-    "sha256": "ca8f8465b04b79501f354b029590ce363cfceede40b8dd0204c0ceb813cd9e33",
-    "size": 1942,
+    "sha256": "3f63718ea4c98d7e415b3d8af8fe95a65de57a7c4171b9b34d77e3fc81d98468",
+    "size": 1947,
   },
   {
     "path": "draft/build.aimap",
@@ -31,13 +31,13 @@ exports[`level compile ai should write level.ai beside the build files and only 
   },
   {
     "path": "forced.json",
-    "sha256": "81260de5048ed888b7a8a68e0201afcbc4f219c4fab7d867c54d07c20237809e",
-    "size": 2351,
+    "sha256": "5751eb73573860fc50c34df3578190c38b8675f154f53f44b36a250d9aafb0b9",
+    "size": 2421,
   },
   {
     "path": "full.json",
-    "sha256": "b61069ecbcd7b8a8c258d711723c6603363617d4a8984a06484ec787ba611823",
-    "size": 2354,
+    "sha256": "28c7ba5541de87450090551f81edb58e79e3e91d4b434c90a1ed835f96cf027a",
+    "size": 2424,
   },
   {
     "path": "gamedata/levels/test_level/build.aimap",
