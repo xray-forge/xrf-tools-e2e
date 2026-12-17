@@ -4,7 +4,7 @@ exports[`gamedata verify meets unreachable files should answer non-zero and name
 {
   "exitCode": 3,
   "stderr": [
-    "textures/k.dds: File '<sandbox>/gamedata/textures/K.dds' cannot be reached, '<sandbox>/gamedata/textures/k.dds' claims this path",
+    "textures/k.dds: File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
     "Check 'collisions' is failed with 1 finding(s)",
     "Check failed: 1 finding(s)",
   ],
@@ -66,7 +66,7 @@ exports[`gamedata verify meets unreachable files should carry the collision as i
         "duration": "<duration>",
         "findings": [
           {
-            "message": "File '<sandbox>/gamedata/textures/K.dds' cannot be reached, '<sandbox>/gamedata/textures/k.dds' claims this path",
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
             "ruleId": "collisions.unreachable",
             "severity": "failure",
             "subject": "textures/k.dds",
@@ -134,7 +134,7 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
         "duration": "<duration>",
         "findings": [
           {
-            "message": "File '<sandbox>/gamedata/textures/K.dds' cannot be reached, '<sandbox>/gamedata/textures/k.dds' claims this path",
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
             "ruleId": "collisions.unreachable",
             "severity": "failure",
             "subject": "textures/k.dds",
@@ -202,7 +202,7 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
         "duration": "<duration>",
         "findings": [
           {
-            "message": "File '<sandbox>/gamedata/textures/K.dds' cannot be reached, '<sandbox>/gamedata/textures/k.dds' claims this path",
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
             "ruleId": "collisions.unreachable",
             "severity": "failure",
             "subject": "textures/k.dds",
@@ -373,8 +373,8 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
   },
   {
     "path": "empty-check.json",
-    "sha256": "77b133cc02427e750cfb601e21b2b3f4f62c1cdac3ce883ae1cc25092cbaa74a",
-    "size": 1480,
+    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
+    "size": 1478,
   },
   {
     "path": "gamedata/configs/system.ltx",
@@ -382,12 +382,12 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
     "size": 22,
   },
   {
-    "path": "gamedata/textures/k.dds",
+    "path": "gamedata/textures/K.dds",
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "size": 0,
   },
   {
-    "path": "gamedata/textures/K.dds",
+    "path": "gamedata/textures/k.dds",
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "size": 0,
   },
@@ -398,13 +398,13 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
   },
   {
     "path": "report.json",
-    "sha256": "677a58a16307d16d71ed8cd00f0bb73b9b72fcc1ebf9a01dfb3421f74c31a0da",
-    "size": 1502,
+    "sha256": "01c4396309faebf6abc50382568e67956972409bd35c40674c84c4ce6c73424c",
+    "size": 1500,
   },
   {
     "path": "unrelated-ignore.json",
-    "sha256": "77b133cc02427e750cfb601e21b2b3f4f62c1cdac3ce883ae1cc25092cbaa74a",
-    "size": 1480,
+    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
+    "size": 1478,
   },
 ]
 `;

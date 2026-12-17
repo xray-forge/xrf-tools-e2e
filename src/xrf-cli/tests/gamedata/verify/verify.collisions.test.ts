@@ -10,30 +10,28 @@ import { Sandbox, type CliResult, type ManifestFile } from "#/xrf-cli/test/sandb
  * A file whose name folds onto `k.dds` for the engine while the host keeps the two apart.
  *
  * @remarks
- * The engine lower-cases a name before looking it up, so two files of one source can normalize onto a single identity
- * and leave one of them unreachable. The obvious pair is `a.dds` beside `A.dds`, which needs a case-sensitive
- * filesystem to exist at all. U+212A KELVIN SIGN lower-cases to `k` in Unicode but is its own letter to NTFS's upcase
- * table and to ext4's byte comparison, so on Windows and Linux the pair is two files and one engine identity.
+ * The engine lower-cases the ASCII letters of a name before looking it up, so two files of one source can normalize
+ * onto a single identity and leave one of them unreachable. Letters outside ASCII keep their case, so only an ASCII
+ * case pair is one identity, and only a case-sensitive directory can hold both files.
  */
-const KELVIN_TEXTURE = "textures/\u212A.dds";
+const UPPER_CASE_TEXTURE = "textures/K.dds";
 
 /**
- * Whether the filesystem under `root` keeps `k` and U+212A KELVIN SIGN as two files.
+ * Whether the filesystem under `root` keeps `k` and `K` as two files.
  *
  * @remarks
- * Case-insensitive APFS, the macOS default, applies full Unicode case folding and so stores the pair as one file. No
- * substitute pair exists there: a name only the engine folds would need a backslash, which NTFS refuses, or a case
- * difference, which APFS folds too, so the suite asks the host instead of assuming one.
+ * Linux filesystems do, while Windows and macOS fold case unless the directory or the volume was made case-sensitive,
+ * so the suite asks the host instead of assuming one from the platform.
  *
  * @param root - A directory on the filesystem the test writes to; the probe leaves nothing behind in it.
  * @returns `true` when both names exist side by side.
  */
-function keepsKelvinApart(root: string): boolean {
-  const probe: string = fs.mkdtempSync(path.join(root, "kelvin-probe-"));
+function keepsCaseApart(root: string): boolean {
+  const probe: string = fs.mkdtempSync(path.join(root, "case-probe-"));
 
   try {
     fs.writeFileSync(path.join(probe, "k"), "");
-    fs.writeFileSync(path.join(probe, "\u212A"), "");
+    fs.writeFileSync(path.join(probe, "K"), "");
 
     return fs.readdirSync(probe).length === 2;
   } finally {
@@ -42,10 +40,10 @@ function keepsKelvinApart(root: string): boolean {
 }
 
 const box = new Sandbox(__filename);
-const KEEPS_KELVIN_APART: boolean = keepsKelvinApart(box.root);
+const KEEPS_CASE_APART: boolean = keepsCaseApart(box.root);
 
 // The title stays fixed because it keys the snapshots; the skipped placeholder carries the reason into the report.
-(KEEPS_KELVIN_APART ? describe : describe.skip)("gamedata verify meets unreachable files", () => {
+(KEEPS_CASE_APART ? describe : describe.skip)("gamedata verify meets unreachable files", () => {
   let verify: CliResult;
   let emptyCheck: CliResult;
   let unrelatedIgnore: CliResult;
@@ -58,7 +56,7 @@ const KEEPS_KELVIN_APART: boolean = keepsKelvinApart(box.root);
     // the project's own inputs.
     box.write("gamedata/configs/system.ltx", "[section]\r\nvalue = 1\r\n");
     box.write("gamedata/textures/k.dds", "");
-    box.write(`gamedata/${KELVIN_TEXTURE}`, "");
+    box.write(`gamedata/${UPPER_CASE_TEXTURE}`, "");
     box.write("clean/configs/system.ltx", "[section]\r\nvalue = 1\r\n");
     box.write("clean/textures/k.dds", "");
     inputs = box.manifest();
@@ -215,6 +213,6 @@ const KEEPS_KELVIN_APART: boolean = keepsKelvinApart(box.root);
   });
 });
 
-if (!KEEPS_KELVIN_APART) {
-  it.skip("should skip: this host's filesystem folds U+212A KELVIN SIGN onto k, so the colliding pair cannot exist", () => {});
+if (!KEEPS_CASE_APART) {
+  it.skip("should skip: this host's filesystem folds K onto k, so the colliding pair cannot exist", () => {});
 }
