@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`icon render-sheet refusals should refuse a file that is neither a texture nor a picture 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: A sheet is written as .dds or .png, not '<sandbox>/sheet.tga'",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render-sheet refusals should refuse a section the configs do not declare 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: The configs declare no item 'wpn_unknown' with an icon",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render-sheet refusals should refuse to replace a sheet without being told to 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/held already holds what this run writes (ui_icon_equipment.dds); force it to replace them",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render-sheet refusals should write nothing 1`] = `
+[
+  {
+    "path": "held/ui_icon_equipment.dds",
+    "sha256": "86c8a8dc7f46c8837340ac14a7841b43f33afd655d5adbfa418ed3a71a8c85bc",
+    "size": 20,
+  },
+]
+`;

@@ -61,7 +61,7 @@ exports[`sprite pack-equipment gamedata resolution should write the expected fil
   },
   {
     "path": "with-gamedata.dds",
-    "sha256": "7404cafd0270868f7d4783b5ba2c6b469b654f86768a236a6aacc8fd66e874b2",
+    "sha256": "b8cf01ee3a597b8002d66c389d6756032aecf467cd692bc0959ac004bc89cd04",
     "size": 5328,
   },
   {
