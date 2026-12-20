@@ -847,7 +847,7 @@ exports[`docs generate should render level.md 1`] = `
   "| \`--gamedata <gamedata>\` |  |  | Game data directory to read gamemtl.xr, shaders_xrlc.xr and the textures from; by default the gamedata directory holding the level's levels directory |",
   "| \`--textures <textures>...\` |  |  | Textures root searched for the .thm of every texture build.prj names, and the image of each texture with alpha, before the game data's textures directory, which is always read last; repeatable, each file taken from the first root holding it |",
   "| \`-f, --force\` |  |  | Overwrite what the steps write where the level directory already holds it (the geometry's files and lightmap pages, level.details, level.ai), and remove the lightmap pages of an earlier compile past this one's; without it, a directory holding one is refused before any step runs. A replaced level.ai keeps its identity while its graph is unchanged, so the level's spawn still loads |",
-  "| \`--backend <backend>\` |  | \`auto\` | What traces the rays of the light, details and ai steps: auto uses the GPU where it supports ray tracing, else the CPU; gpu uses the GPU only, on D3D12 where dxc/dxcompiler.dll is beside the CLI, else on Vulkan; cpu uses the CPU, the reference result. Possible values: \`cpu\`, \`gpu\`, \`auto\`. |",
+  "| \`--backend <backend>\` |  | \`auto\` | What traces the rays of the light, details and ai steps: auto uses the GPU where it supports ray tracing, else the CPU; gpu uses the GPU only, on Metal on macOS, elsewhere on D3D12 where dxc/dxcompiler.dll is beside the CLI, else on Vulkan; cpu uses the CPU, the reference result. Possible values: \`cpu\`, \`gpu\`, \`auto\`. |",
   "| \`--ai-covers <ai-covers>\` |  | \`full\` | Covers the ai step computes: full traces them against build.cform, as xrAI -f does; none sets every cover to 0, as xrAI -draft does, and needs no build.cform, for a map to walk before the geometry is compiled. Possible values: \`none\`, \`full\`. |",
   "| \`--quality <quality>\` |  | \`scene\` | How finely the light step lights the level: scene uses build.prj's own sky, sun, lightmap density and samples; draft is a quick estimate, keeping build.prj's sky but regenerating the sun (also the one written to build.lights) at quality 1, lighting lightmaps at 3 texels a metre with one sample each, and each multi-use object, such as a tree, from one sample. Possible values: \`scene\`, \`draft\`. |",
   "| \`-j, --jobs <JOBS>\` |  | \`auto\` | How much of the machine to use: 'auto', a worker count, or a share such as '50%' |",
@@ -2048,8 +2048,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "docs/level.md",
-    "sha256": "947d85a27ce1b7ab8f1a9bf484934b983286b663366a053ee7a932548caa6c85",
-    "size": 15076,
+    "sha256": "f13263d64901f566e16abf5f679b37e20b0f1a715c3ad5997ec5f315a3f4f5ee",
+    "size": 15105,
   },
   {
     "path": "docs/ltx.md",
@@ -2148,8 +2148,8 @@ exports[`docs generate should write the expected pages 1`] = `
   },
   {
     "path": "foreign/level.md",
-    "sha256": "947d85a27ce1b7ab8f1a9bf484934b983286b663366a053ee7a932548caa6c85",
-    "size": 15076,
+    "sha256": "f13263d64901f566e16abf5f679b37e20b0f1a715c3ad5997ec5f315a3f4f5ee",
+    "size": 15105,
   },
   {
     "path": "foreign/ltx.md",
