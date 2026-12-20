@@ -22,8 +22,8 @@ exports[`level verify optional files should preserve fixture bytes and write onl
 [
   {
     "path": "no-bundle.json",
-    "sha256": "ba3cfc6929f6e52c970b5fecf264ac4e67d27dc1d8731ab4b7d0fa41980ba8e1",
-    "size": 1891,
+    "sha256": "9aa70f16aacd27b89d0fb8f22d53607c666390a1eb7500b358182028e45b8241",
+    "size": 2034,
   },
   {
     "path": "no-bundle/level.geom",
@@ -37,8 +37,8 @@ exports[`level verify optional files should preserve fixture bytes and write onl
   },
   {
     "path": "no-geom.json",
-    "sha256": "19d12b0ea242ac15e0cadf39cc1cace680b1552b0d56e905b397dd99bf92c264",
-    "size": 1900,
+    "sha256": "41d47b9ae648d6e94245700b3dafd9e653cd0378ba50ec27a750b0307b9389fa",
+    "size": 2043,
   },
   {
     "path": "no-geom/level",
@@ -52,8 +52,8 @@ exports[`level verify optional files should preserve fixture bytes and write onl
   },
   {
     "path": "no-geomx.json",
-    "sha256": "8ef556c70a6d235110b2a8bc89159d7ee1a1cf400ed2cccb7d1eac98eafc0536",
-    "size": 1900,
+    "sha256": "cd9a0a17f4d7b269a4f6ad0782990fe9b1e3f31757df5c58870e4939d8e11ec6",
+    "size": 2043,
   },
   {
     "path": "no-geomx/level",

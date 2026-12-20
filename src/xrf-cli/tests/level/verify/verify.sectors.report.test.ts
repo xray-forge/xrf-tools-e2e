@@ -9,6 +9,7 @@ const NO_AI_MAP = [
   { id: "level.ai.read", status: "skipped", findings: [] },
   { id: "level.ai.links", status: "skipped", findings: [] },
   { id: "level.ai.graph", status: "skipped", findings: [] },
+  { id: "level.spawn.separators", status: "skipped", findings: [] },
 ];
 
 describe("level verify sectors and portals", () => {

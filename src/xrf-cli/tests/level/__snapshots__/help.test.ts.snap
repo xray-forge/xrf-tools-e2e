@@ -181,7 +181,7 @@ exports[`level command help should keep each leaf command's help stable 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Verify that a compiled level's geometry can be drawn the way the renderer addresses it, and that its AI map is a graph the engine can walk",
+      "Verify that a compiled level's geometry can be drawn the way the renderer addresses it, that its AI map is a graph the engine can walk, and that no space restrictor cuts that map apart",
       "",
       "Usage: xrf-cli level verify [OPTIONS] <path|--root <root>>",
       "",

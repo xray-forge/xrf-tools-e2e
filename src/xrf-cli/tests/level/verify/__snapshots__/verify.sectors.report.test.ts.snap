@@ -57,6 +57,12 @@ exports[`level verify sectors and portals should accept linked sectors and porta
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": {
@@ -121,8 +127,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
 [
   {
     "path": "invalid-sectors.json",
-    "sha256": "3d71d5cc3d052ae647ebd46549a887c7e44a5d1eefaf871648564ebd961f5183",
-    "size": 3506,
+    "sha256": "330e83958a059b01890f936ac484139b510198702ef2967b25531f6549ebae49",
+    "size": 3649,
   },
   {
     "path": "invalid-sectors/level",
@@ -141,8 +147,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
   },
   {
     "path": "sectors.json",
-    "sha256": "b62c4caede5277acfc110b4bcb8d0b0e1549569321c36bbf12430339a2bdbc52",
-    "size": 1899,
+    "sha256": "61fe349d64b07040c90d2c2baf2c895f6e88d81c6e088ad5d626382bf23b5a3c",
+    "size": 2042,
   },
   {
     "path": "sectors/level",
@@ -161,8 +167,8 @@ exports[`level verify sectors and portals should preserve fixture bytes and writ
   },
   {
     "path": "truncated-portals.json",
-    "sha256": "a4341c5627a14b3ddbee19ffe4907a8ec24c8809b011683537d287118adf8b2e",
-    "size": 2192,
+    "sha256": "9fd48d271d1dc6f6f7b6c433c78d75be61c7a0f73b62014a3cd85d5c35b76219",
+    "size": 2335,
   },
   {
     "path": "truncated-portals/level",
@@ -273,6 +279,12 @@ exports[`level verify sectors and portals should reject a partial portal record 
         "duration": "<duration>",
         "findings": [],
         "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
         "status": "skipped",
       },
     ],
@@ -410,6 +422,12 @@ exports[`level verify sectors and portals should report invalid roots, portal re
         "duration": "<duration>",
         "findings": [],
         "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
         "status": "skipped",
       },
     ],

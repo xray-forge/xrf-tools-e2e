@@ -77,6 +77,12 @@ exports[`level verify report should pass every check for drawable geometry 1`] =
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": {
@@ -123,8 +129,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
 [
   {
     "path": "broken-geometry.json",
-    "sha256": "727f3b2223879dbe60220c432c977f1192fdf7ad74f72e7abbbcb4f959f03747",
-    "size": 1986,
+    "sha256": "503cf48083d95c147cc64d7a88d9d6419f8ed84ebcdc3ae74f985b3ddaa606e5",
+    "size": 2129,
   },
   {
     "path": "broken-geometry/level",
@@ -138,8 +144,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "invalid-fastpath.json",
-    "sha256": "23ce3075c92516adc7e5941ab5439486f0469de984f48246d6ca14790d030018",
-    "size": 2174,
+    "sha256": "c3268ea3d67cbfa069b2d9cced9183055487cd5f2b719afd5a8f521802d96ede",
+    "size": 2317,
   },
   {
     "path": "invalid-fastpath/level",
@@ -158,8 +164,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "invalid-geometry.json",
-    "sha256": "af8c694a010b5a02cbfbb7c9d8b3b0cdc0e06bd9aa0dd5ff5f5e55aa71fb02e6",
-    "size": 2452,
+    "sha256": "c9f9abcb59ad44915857424c0feae5909302e2dd1ff32773d06690e41b7fc3e1",
+    "size": 2595,
   },
   {
     "path": "invalid-geometry/level",
@@ -178,8 +184,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "invalid-range.json",
-    "sha256": "98ed9db0a1849e8b7b557bcf2a94ffddb84d1015b521eb12e3e79c7c9aaf7e33",
-    "size": 2497,
+    "sha256": "ae833987507f4efe743f344d655fb46778a0276516917d5e59ffa415b06736f6",
+    "size": 2640,
   },
   {
     "path": "invalid-range/level",
@@ -198,8 +204,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "invalid-shader.json",
-    "sha256": "101cf74ee81e45f9f775860aa237450f673fb82c168b0809b9b5da1eb5714dc4",
-    "size": 2173,
+    "sha256": "999b659cfb7e1ef40d7d48fb97c2fa7637d0c66e7a9860f642268e98927a37bd",
+    "size": 2316,
   },
   {
     "path": "invalid-shader/level",
@@ -218,8 +224,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "malformed-shader.json",
-    "sha256": "f72a0f44c42832535aeca67a98a2ff16b11390e597749d225179ce09f84d6d90",
-    "size": 2243,
+    "sha256": "0ef0c5e177c1fca5d83b690f23aeb26ba43fa105b37f880802acc50cbed7bfed",
+    "size": 2386,
   },
   {
     "path": "malformed-shader/level",
@@ -238,8 +244,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "minimal.json",
-    "sha256": "d54ff8edc37b830c2d4684dca1b7481b5fe01a44311aca262e64a0e895f45710",
-    "size": 1912,
+    "sha256": "135e0e47a8a9ad9dc63c311c70ec35fde445598cb0b32d4ba344c94c37fa74d2",
+    "size": 2055,
   },
   {
     "path": "minimal/level",
@@ -248,13 +254,13 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "missing.json",
-    "sha256": "efd3c9896a93dfdff1213b4fb3ab8194de4f47281aec06c205e658dd36067ead",
-    "size": 1887,
+    "sha256": "58751a71668cb117f9575ea67bf55319ef71b6ec69553ae8e1c26f12a6fb4b1d",
+    "size": 2030,
   },
   {
     "path": "triangle.json",
-    "sha256": "390f0b514ec70e75e62812f3b8b92d91a07b58e7bb102af9e96724597f1d3009",
-    "size": 1900,
+    "sha256": "17017d7c5e80134cef2f9d218fd340fc5cda419fb947781e80f3ee63ee2a5837",
+    "size": 2043,
   },
   {
     "path": "triangle/level",
@@ -273,8 +279,8 @@ exports[`level verify report should preserve fixture bytes and write only the re
   },
   {
     "path": "truncated.json",
-    "sha256": "f1bcf61e9705ad9bc90ab1e97dbff2de700315c6a5fb9c9efee72d408a7ac578",
-    "size": 1933,
+    "sha256": "62f4eb3fec83ccb5c9784ce91c6aa7b2583e5fc9252d7903cebb1332c7effbab",
+    "size": 2076,
   },
   {
     "path": "truncated/level",
@@ -372,6 +378,12 @@ exports[`level verify report should report broken-geometry findings with a check
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": null,
@@ -463,6 +475,12 @@ exports[`level verify report should report invalid-fastpath findings with a chec
         "duration": "<duration>",
         "findings": [],
         "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
         "status": "skipped",
       },
     ],
@@ -577,6 +595,12 @@ exports[`level verify report should report invalid-geometry findings with a chec
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": {
@@ -689,6 +713,12 @@ exports[`level verify report should report invalid-range findings with a check-f
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": {
@@ -793,6 +823,12 @@ exports[`level verify report should report invalid-shader findings with a check-
         "duration": "<duration>",
         "findings": [],
         "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
         "status": "skipped",
       },
     ],
@@ -901,6 +937,12 @@ exports[`level verify report should report malformed-shader findings with a chec
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": {
@@ -1007,6 +1049,12 @@ exports[`level verify report should report minimal findings with a check-failure
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": null,
@@ -1098,6 +1146,12 @@ exports[`level verify report should report missing findings with a check-failure
         "id": "level.ai.graph",
         "status": "skipped",
       },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
     ],
     "stats": {
       "bounds": null,
@@ -1187,6 +1241,12 @@ exports[`level verify report should report truncated findings with a check-failu
         "duration": "<duration>",
         "findings": [],
         "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
         "status": "skipped",
       },
     ],

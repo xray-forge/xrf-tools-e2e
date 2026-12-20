@@ -64,6 +64,7 @@ describe("level verify report", () => {
           { id: "level.ai.read", status: "skipped", findings: [] },
           { id: "level.ai.links", status: "skipped", findings: [] },
           { id: "level.ai.graph", status: "skipped", findings: [] },
+          { id: "level.spawn.separators", status: "skipped", findings: [] },
         ],
       },
     });
