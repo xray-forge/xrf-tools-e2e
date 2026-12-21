@@ -140,7 +140,7 @@ exports[`ogf residue should report chunk residue as a verification finding 1`] =
     "Workers: <workers> (auto)",
     "Opening gamedata project",
     "Root: <sandbox>/gamedata, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
-    "Engine: vanilla (no Anomaly or Atmosfear signs)",
+    "Engine: vanilla (no extended engine signs)",
     "Verifying gamedata project: <sandbox>/gamedata",
     "Verifying modules:",
     "  -meshes",

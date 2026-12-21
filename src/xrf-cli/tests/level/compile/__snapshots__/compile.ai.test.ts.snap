@@ -16,8 +16,8 @@ exports[`level compile ai should write level.ai beside the build files and only 
 [
   {
     "path": "draft.json",
-    "sha256": "3f63718ea4c98d7e415b3d8af8fe95a65de57a7c4171b9b34d77e3fc81d98468",
-    "size": 1947,
+    "sha256": "909e1963f7c570afcb4a96edca8206253d641eeff72dffac4521bda3dd8fe8d8",
+    "size": 2067,
   },
   {
     "path": "draft/build.aimap",
@@ -26,18 +26,18 @@ exports[`level compile ai should write level.ai beside the build files and only 
   },
   {
     "path": "draft/level.ai",
-    "sha256": "f54f9f16d80eb9a446be78547cb72deb7a80a1fa836fd58a16a8b2f94e1c0e2d",
+    "sha256": "0836961a6dd59e94318a55810074ecc21add9b9fe6ea380cb964c146e9ffb083",
     "size": 148,
   },
   {
     "path": "forced.json",
-    "sha256": "5751eb73573860fc50c34df3578190c38b8675f154f53f44b36a250d9aafb0b9",
-    "size": 2421,
+    "sha256": "872b990193b2b502b47fb0b91be37daa3fac14dc0dd6de66d3b7d79f83ce5341",
+    "size": 2637,
   },
   {
     "path": "full.json",
-    "sha256": "28c7ba5541de87450090551f81edb58e79e3e91d4b434c90a1ed835f96cf027a",
-    "size": 2424,
+    "sha256": "9fd815b5bb7ab51e2f35a024023086c9167ba42b37e07c53dd6fe15f6391a9d6",
+    "size": 2640,
   },
   {
     "path": "gamedata/levels/test_level/build.aimap",
@@ -66,7 +66,7 @@ exports[`level compile ai should write level.ai beside the build files and only 
   },
   {
     "path": "gamedata/levels/test_level/level.ai",
-    "sha256": "7663de717c75d906bc21838d0cd37ad8a76bce333263f3332653d753a115cbdb",
+    "sha256": "5369a6d46aa197dfe959fec1a94d01913a7ef51374a87eb1b2b920e8c0ed5949",
     "size": 148,
   },
   {

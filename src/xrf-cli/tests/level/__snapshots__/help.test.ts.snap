@@ -53,7 +53,7 @@ exports[`level command help should keep each leaf command's help stable 1`] = `
       "      --report <PATH>",
       "          Write the run's JSON report to a file",
       "      --sdk-impostor-atlas",
-      "          Keep the impostor atlas within SDK 0.7's 2048 by 2048, refusing a level of more than 128 impostors as that Level Editor does; by default it grows to 4096 a side, as Anomaly's largest levels ship it",
+      "          Keep the impostor atlas within SDK 0.7's 2048 by 2048, refusing a level of more than 128 impostors as that Level Editor does; by default it grows to 4096 a side, as the extended tree's largest levels ship it",
       "  -f, --force",
       "          Overwrite the files the build writes where the directory already holds them, and remove those of its own an earlier build wrote that this one does not; without it, a directory holding one is refused before the scene is read",
       "  -h, --help",

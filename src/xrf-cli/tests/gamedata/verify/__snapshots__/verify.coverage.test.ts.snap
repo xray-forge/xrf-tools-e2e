@@ -354,7 +354,7 @@ exports[`gamedata verify meets a declared source it cannot open should warn whic
     "Workers: <workers> (auto)",
     "Opening gamedata project",
     "Root: <sandbox>/install, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
-    "Engine: vanilla (no Anomaly or Atmosfear signs)",
+    "Engine: vanilla (no extended engine signs)",
     "Verifying gamedata project: <sandbox>/install",
     "Verifying modules:",
     "  -ltx",

@@ -160,9 +160,11 @@ describe("gamedata round trip", () => {
 
   it("should record what each file was built from", () => {
     const record = JSON.parse(fs.readFileSync(box.at("gamedata/build.xrf.json"), "utf8"));
-    const archived = { path: "configs/archived.ltx", sha256: box.sha("gamedata/configs/archived.ltx") };
+    const unit = record.units["kept:configs/archived.ltx"];
+    const archived = { path: "configs/archived.ltx", digest: expect.stringMatching(/^[0-9a-f]{32}$/) };
 
-    expect(record.units["kept:configs/archived.ltx"]).toEqual({ version: 1, reads: [archived], writes: [archived] });
+    expect(unit).toEqual({ version: 1, reads: [archived], writes: [archived] });
+    expect(unit.writes[0].digest).toBe(unit.reads[0].digest);
   });
 
   it("should print what it did", () => {

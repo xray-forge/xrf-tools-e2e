@@ -70,8 +70,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "gamedata/build.xrf.json",
-    "sha256": "02a6435aac64689e70dbddf043670cb11b11328598f3f4d75f9880b10044be13",
-    "size": 2678,
+    "sha256": "c650355ca71acd294618690b98654db0b657da7de926bea9c55218b554d45a14",
+    "size": 2038,
   },
   {
     "path": "gamedata/configs/archived.ltx",
@@ -180,8 +180,8 @@ exports[`gamedata round trip should write the expected files 1`] = `
   },
   {
     "path": "rawdata/rawdata.xrf.json",
-    "sha256": "4ab99ad09ec1da49f2be1f1e94c3a32483033e3ff852fd693f4daaf3325af206",
-    "size": 2439,
+    "sha256": "25d25aca7193d0d2676728dfd5ecb1ef5cdeb3ac780958eee844a8acb98b7d85",
+    "size": 1799,
   },
   {
     "path": "rawdata/spawns/all.spawn/alife_spawns.ltx",
