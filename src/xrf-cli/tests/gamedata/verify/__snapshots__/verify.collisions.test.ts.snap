@@ -12,7 +12,7 @@ exports[`gamedata verify meets unreachable files should answer non-zero and name
     "Workers: <workers> (auto)",
     "Opening gamedata project",
     "Root: <sandbox>/gamedata, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
-    "Engine: vanilla (no Anomaly or Atmosfear signs)",
+    "Engine: vanilla (no extended engine signs)",
     "Verifying gamedata project: <sandbox>/gamedata",
     "Verifying modules:",
     "  -ltx",
