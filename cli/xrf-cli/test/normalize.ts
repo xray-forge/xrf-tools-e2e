@@ -47,6 +47,16 @@ const EXECUTABLE_PATTERN = new RegExp(`\\b${CLI_EXECUTABLE_NAME.split(".").join(
 const JSON_DURATION_PATTERN = /"([a-zA-Z_]*(?:duration|elapsed|nanos|secs)[a-zA-Z_]*)":\s*[\d.]+/gi;
 
 /**
+ * When a timed stretch of a json report began, milliseconds from the start of its job.
+ *
+ * @remarks
+ * Zero on a quick run and one or more on a slower one, so it moves as a duration does. Anchored on the `duration` of the
+ * same object (already tokenized by the rule above), which the envelope's sorted keys write before it with only string
+ * members between, because `start` alone names other things too.
+ */
+const JSON_START_PATTERN = /("duration":\s*"<duration>",\s*(?:"\w+":\s*"(?:[^"\\]|\\.)*",\s*)*)"start":\s*\d+/g;
+
+/**
  * The throughput field of an archive pack report, bytes per second as a bare number.
  *
  * @remarks
@@ -190,6 +200,7 @@ export function normalizeText(text: string, sandboxRoot: string): Array<string> 
   normalized = normalized.replace(MISSING_PATH_PATTERN, "<missing path>");
   normalized = normalized.replace(WORKERS_PATTERN, "$1<workers>");
   normalized = normalized.replace(JSON_DURATION_PATTERN, '"$1": "<duration>"');
+  normalized = normalized.replace(JSON_START_PATTERN, '$1"start": "<start>"');
   normalized = normalized.replace(JSON_SPEED_PATTERN, '$1"speed": "<speed>"');
   normalized = normalized.replace(SPEED_PATTERN, "<speed>");
   normalized = normalized.replace(JSON_BUILD_BLOCK_PATTERN, (block) =>
