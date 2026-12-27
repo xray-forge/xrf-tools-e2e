@@ -21,15 +21,16 @@ exports[`ltx verify --dltx should refuse patch files without the flag 1`] = `
   "stderr": [
     "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_aaa.ltx' : Syntax error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
     "Ltx unreadable entry in '<resources>/gamedata-dltx/configs/mod_system_xxx.ltx' : Syntax error: 3:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
-    "Check 'ltx' is failed with 2 finding(s)",
-    "Check failed: 2 finding(s)",
+    "Ltx inheritance error in '<resources>/gamedata-dltx/configs/items/w_ak74.ltx' resolved from '<resources>/gamedata-dltx/configs/system.ltx' [wpn_ak74] : Inherits [wpn_base], which the engine has not loaded yet when it reads [wpn_ak74]",
+    "Check 'ltx' is failed with 3 finding(s)",
+    "Check failed: 3 finding(s)",
   ],
   "stdout": [
     "Verifying LTX configs in <resources>/gamedata-dltx/configs",
     "Verify path: <resources>/gamedata-dltx/configs",
     "Checked 6 files, 3 sections in <duration>",
     "Verified 33.33%, 3 files, 1 sections, 2 fields",
-    "Found 2 finding(s)",
+    "Found 3 finding(s)",
   ],
 }
 `;

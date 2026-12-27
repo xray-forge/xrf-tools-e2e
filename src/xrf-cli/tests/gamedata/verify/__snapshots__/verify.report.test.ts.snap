@@ -1025,7 +1025,7 @@ exports[`gamedata verify full run should write a findings report 1`] = `
 [
   {
     "path": "report.json",
-    "sha256": "dc9c45ce4b07be7fe1c43bf8ebf968a5f6d78dde9b003c873f89c0875094e6fc",
+    "sha256": "62287aaae639634daa8e46c757fc5c72b53eed45b662262b52a4d5cec5302130",
     "size": 276485,
   },
 ]
