@@ -12,14 +12,7 @@ describe("tooling reports", () => {
   const box = new Sandbox(__filename);
 
   beforeAll(() => {
-    box.run("docs generate", ["--dest", box.at("docs"), "--silent", "--report", box.at("docs.json")]);
-    box.run("docs generate", ["--dest", box.at("docs"), "--check", "--silent", "--report", box.at("docs-check.json")]);
-
-    box.write("docs/level/notes.md", "# Not a generated page\n");
-    box.run("docs generate", ["--dest", box.at("docs"), "--check", "--silent", "--report", box.at("drifted.json")], {
-      expectExit: 3,
-    });
-
+    box.run("docs describe", ["--dest", box.at("cli.json"), "--silent", "--report", box.at("docs-report.json")]);
     box.run("externs export", [
       DECLARATIONS,
       "--format",
@@ -39,19 +32,26 @@ describe("tooling reports", () => {
       "--report",
       box.at("externs-check.json"),
     ]);
+
+    // A manifest that no longer matches the declarations.
+    box.write("drifted.json", '{ "exports": {} }\n');
+    box.run(
+      "externs export",
+      [
+        DECLARATIONS,
+        "--dest",
+        box.at("drifted.json"),
+        "--check",
+        "--silent",
+        "--report",
+        box.at("externs-drifted.json"),
+      ],
+      { expectExit: 3 }
+    );
   });
 
-  it("should report the pages a generation wrote", () => {
-    expect(box.json("docs.json")).toMatchSnapshot();
-  });
-
-  it("should report a check that found no drift", () => {
-    expect(box.json("docs-check.json")).toMatchSnapshot();
-  });
-
-  // The requirement the contract exists for: a failing check still says what drifted.
-  it("should report what drifted when the check fails", () => {
-    expect(box.json("drifted.json")).toMatchSnapshot();
+  it("should report a description of the commands", () => {
+    expect(box.json("docs-report.json")).toMatchObject({ command: ["docs", "describe"], exitCode: 0 });
   });
 
   it("should report an extern export", () => {
@@ -60,5 +60,10 @@ describe("tooling reports", () => {
 
   it("should report an extern check", () => {
     expect(box.json("externs-check.json")).toMatchSnapshot();
+  });
+
+  // The requirement the contract exists for: a failing check still says what drifted.
+  it("should report what drifted when the check fails", () => {
+    expect(box.json("externs-drifted.json")).toMatchSnapshot();
   });
 });
