@@ -51,6 +51,12 @@ exports[`gamedata verify dialogs should record a readable report and only expect
             "subject": "configs/gameplay/character_desc_zaton.xml",
           },
           {
+            "message": "Dialog 'actor_break_dialog' is declared again, and the first declaration is the one the engine reads",
+            "ruleId": "dialog.duplicate",
+            "severity": "warning",
+            "subject": "configs/gameplay/dialogs_overlay.xml",
+          },
+          {
             "message": "Dialog 'about_quests' phrase '0' text 'about_quests_0' is defined in no language",
             "ruleId": "dialog.text-missing",
             "severity": "warning",
@@ -61,12 +67,6 @@ exports[`gamedata verify dialogs should record a readable report and only expect
             "ruleId": "dialog.text-missing",
             "severity": "warning",
             "subject": "configs/gameplay/dialogs.xml",
-          },
-          {
-            "message": "Dialog 'actor_break_dialog' is declared again, and the first declaration is the one the engine reads",
-            "ruleId": "dialog.duplicate",
-            "severity": "warning",
-            "subject": "configs/gameplay/dialogs_overlay.xml",
           },
           {
             "message": "Profile 'nobody' picks by class 'no_such_class', which no team_default character without no_random has, and section [nobody_spawn] names it as its character_profile",
@@ -102,7 +102,7 @@ exports[`gamedata verify dialogs should record a readable report and only expect
 [
   {
     "path": "report.json",
-    "sha256": "4760d2047c91b0f0d22779d22cc946c49abc137195b30fcabc22d4d58d32cca3",
+    "sha256": "98d0a419e5865a7b29d9f4c2887cd1442672aca66eddc835e5ba6848d6991993",
     "size": 2960,
   },
   {

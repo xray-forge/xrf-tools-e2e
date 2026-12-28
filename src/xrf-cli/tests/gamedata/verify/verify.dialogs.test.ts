@@ -55,6 +55,12 @@ describe("gamedata verify dialogs", () => {
                 message: "Character 'snag' offers actor dialog 'snag_missing_dialog', which no dialog file declares",
               },
               {
+                ruleId: "dialog.duplicate",
+                subject: "configs/gameplay/dialogs_overlay.xml",
+                message:
+                  "Dialog 'actor_break_dialog' is declared again, and the first declaration is the one the engine reads",
+              },
+              {
                 ruleId: "dialog.text-missing",
                 subject: "configs/gameplay/dialogs.xml",
                 message: "Dialog 'about_quests' phrase '0' text 'about_quests_0' is defined in no language",
@@ -63,12 +69,6 @@ describe("gamedata verify dialogs", () => {
                 ruleId: "dialog.text-missing",
                 subject: "configs/gameplay/dialogs.xml",
                 message: "Dialog 'snag_cache_dialog' phrase '12' text 'snag_cache_12' is defined in no language",
-              },
-              {
-                ruleId: "dialog.duplicate",
-                subject: "configs/gameplay/dialogs_overlay.xml",
-                message:
-                  "Dialog 'actor_break_dialog' is declared again, and the first declaration is the one the engine reads",
               },
               {
                 ruleId: "dialog.profile-unresolved",

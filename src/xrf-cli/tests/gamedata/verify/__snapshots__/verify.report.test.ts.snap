@@ -4,12 +4,12 @@ exports[`gamedata verify full run should answer non-zero and report only the fai
 {
   "exitCode": 3,
   "stderr": [
+    "<resources>/gamedata/configs/gameplay/dialogs_zaton.xml: Dialog 'zat_b30_test_owl_about_stash' phrase '0' text 'zat_b30_test_owl_about_stash_0' is defined in no language",
+    "<resources>/gamedata/configs/gameplay/dialogs_zaton.xml: Dialog 'zat_b30_test_owl_about_stash' phrase '1' text 'zat_b30_test_owl_about_stash_1' is defined in no language",
     "<resources>/gamedata/configs/gameplay/dialogs.xml: Dialog 'zat_test_guide_travel' phrase '1' text 'zat_test_guide_travel_1' is defined in no language",
     "<resources>/gamedata/configs/gameplay/dialogs.xml: Dialog 'zat_test_trader_start' phrase '0' text 'zat_test_trader_start_0' is defined in no language",
     "<resources>/gamedata/configs/gameplay/dialogs.xml: Dialog 'zat_test_trader_start' phrase '1' text 'zat_test_trader_start_1' is defined in no language",
     "<resources>/gamedata/configs/gameplay/dialogs.xml: Dialog 'zat_test_trader_start' phrase '2' text 'zat_test_trader_start_2' is defined in no language",
-    "<resources>/gamedata/configs/gameplay/dialogs_zaton.xml: Dialog 'zat_b30_test_owl_about_stash' phrase '0' text 'zat_b30_test_owl_about_stash_0' is defined in no language",
-    "<resources>/gamedata/configs/gameplay/dialogs_zaton.xml: Dialog 'zat_b30_test_owl_about_stash' phrase '1' text 'zat_b30_test_owl_about_stash_1' is defined in no language",
     "spawns/all.spawn: NPC 'esc_m_trader' of section [m_trader] is spawned with profile 'esc_2_12_stalker_trader', which no profile file declares",
     "<resources>/gamedata/configs/system.ltx: There is no [thunderbolt_common] section, where the engine reads where thunderbolts strike from",
     "configs/environment/weathers: No weather cycles under environment\\weathers, where the engine requires at least one",
@@ -1025,7 +1025,7 @@ exports[`gamedata verify full run should write a findings report 1`] = `
 [
   {
     "path": "report.json",
-    "sha256": "62287aaae639634daa8e46c757fc5c72b53eed45b662262b52a4d5cec5302130",
+    "sha256": "2b6c64add65d28132d0836692a619ef0ee016820addd5047ca493e70adab786a",
     "size": 276485,
   },
 ]
