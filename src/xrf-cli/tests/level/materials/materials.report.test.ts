@@ -8,7 +8,7 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
  * Reading what a level's surfaces are made of off its collision form.
  *
  * No fixture level carries a `level.cform`, and no command writes one, so the suite pins what a level without one
- * comes to; the tally itself is covered by `xrf-level`'s tests over a built form.
+ * comes to; the tally itself is covered by `xray-level`'s tests over a built form.
  */
 describe("level materials report", () => {
   const box = new Sandbox(__filename);
