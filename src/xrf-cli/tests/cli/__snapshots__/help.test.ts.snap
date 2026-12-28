@@ -6,7 +6,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "X-Ray archive tools",
+      "List, search, check, extract, unpack and pack game archives",
       "",
       "Usage: xrf-cli archive [OPTIONS] [COMMAND]",
       "",
@@ -33,7 +33,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Crash report tools",
+      "Print the calls that led to a crash, from its report",
       "",
       "Usage: xrf-cli crash [OPTIONS] [COMMAND]",
       "",
@@ -53,7 +53,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "DDS texture file tools",
+      "Inspect, convert and crop DDS textures, and create bump maps",
       "",
       "Usage: xrf-cli dds [OPTIONS] [COMMAND]",
       "",
@@ -76,7 +76,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Dialog inspection tools",
+      "List, search and inspect dialogs",
       "",
       "Usage: xrf-cli dialog [OPTIONS] [COMMAND]",
       "",
@@ -99,7 +99,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "CLI documentation tools",
+      "Write the reference of every command as Markdown",
       "",
       "Usage: xrf-cli docs [OPTIONS] [COMMAND]",
       "",
@@ -119,7 +119,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Script extern export tools",
+      "Export the script functions that TypeScript code declares for a game",
       "",
       "Usage: xrf-cli externs [OPTIONS] [COMMAND]",
       "",
@@ -139,7 +139,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Assembled gamedata tools",
+      "List, check, compare, decompile and compile the unpacked files of a game",
       "",
       "Usage: xrf-cli gamedata [OPTIONS] [COMMAND]",
       "",
@@ -163,7 +163,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Game material library tools",
+      "Inspect the library of game materials",
       "",
       "Usage: xrf-cli gamemtl [OPTIONS] [COMMAND]",
       "",
@@ -183,7 +183,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Inventory icon rendering tools",
+      "Render inventory icons from models",
       "",
       "Usage: xrf-cli icon [OPTIONS] [COMMAND]",
       "",
@@ -205,7 +205,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Compiled level tools",
+      "Inspect, check, decompile, build and compile levels",
       "",
       "Usage: xrf-cli level [OPTIONS] [COMMAND]",
       "",
@@ -231,7 +231,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "LTX configuration tools",
+      "List, search, inspect, format and check LTX configs",
       "",
       "Usage: xrf-cli ltx [OPTIONS] [COMMAND]",
       "",
@@ -255,7 +255,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "SDK editable object (.object) tools",
+      "Compile, decompile and check editable SDK objects",
       "",
       "Usage: xrf-cli object [OPTIONS] [COMMAND]",
       "",
@@ -277,7 +277,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "OGF model tools",
+      "Inspect, check, repair and patch OGF models",
       "",
       "Usage: xrf-cli ogf [OPTIONS] [COMMAND]",
       "",
@@ -301,7 +301,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "OMF motion tools",
+      "Inspect, copy, filter, rename and repack OMF model animations",
       "",
       "Usage: xrf-cli omf [OPTIONS] [COMMAND]",
       "",
@@ -325,7 +325,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Particle library tools",
+      "List, search, inspect, check, unpack and pack particle effects",
       "",
       "Usage: xrf-cli particle [OPTIONS] [COMMAND]",
       "",
@@ -353,7 +353,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Spawn file tools",
+      "Inspect, check, unpack, pack and build spawn files, which place objects on levels",
       "",
       "Usage: xrf-cli spawn [OPTIONS] [COMMAND]",
       "",
@@ -379,7 +379,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Sprite sheet tools",
+      "Pack, unpack and check icon sheets",
       "",
       "Usage: xrf-cli sprite [OPTIONS] [COMMAND]",
       "",
@@ -403,7 +403,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "THM texture metadata tools",
+      "Inspect, write and edit THM texture descriptors",
       "",
       "Usage: xrf-cli thm [OPTIONS] [COMMAND]",
       "",
@@ -427,7 +427,7 @@ exports[`CLI help tree should expose each domain's operations 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Translation file tools",
+      "Create, convert, build, format and check translations",
       "",
       "Usage: xrf-cli translation [OPTIONS] [COMMAND]",
       "",
@@ -460,25 +460,25 @@ exports[`CLI help tree should expose every domain from root help 1`] = `
     "Usage: xrf-cli [OPTIONS] [COMMAND]",
     "",
     "Commands:",
-    "  archive      X-Ray archive tools",
-    "  crash        Crash report tools",
-    "  dds          DDS texture file tools",
-    "  dialog       Dialog inspection tools",
-    "  docs         CLI documentation tools",
-    "  externs      Script extern export tools",
-    "  gamedata     Assembled gamedata tools",
-    "  gamemtl      Game material library tools",
-    "  icon         Inventory icon rendering tools",
-    "  level        Compiled level tools",
-    "  ltx          LTX configuration tools",
-    "  object       SDK editable object (.object) tools",
-    "  ogf          OGF model tools",
-    "  omf          OMF motion tools",
-    "  particle     Particle library tools",
-    "  spawn        Spawn file tools",
-    "  sprite       Sprite sheet tools",
-    "  thm          THM texture metadata tools",
-    "  translation  Translation file tools",
+    "  archive      List, search, check, extract, unpack and pack game archives",
+    "  crash        Print the calls that led to a crash, from its report",
+    "  dds          Inspect, convert and crop DDS textures, and create bump maps",
+    "  dialog       List, search and inspect dialogs",
+    "  docs         Write the reference of every command as Markdown",
+    "  externs      Export the script functions that TypeScript code declares for a game",
+    "  gamedata     List, check, compare, decompile and compile the unpacked files of a game",
+    "  gamemtl      Inspect the library of game materials",
+    "  icon         Render inventory icons from models",
+    "  level        Inspect, check, decompile, build and compile levels",
+    "  ltx          List, search, inspect, format and check LTX configs",
+    "  object       Compile, decompile and check editable SDK objects",
+    "  ogf          Inspect, check, repair and patch OGF models",
+    "  omf          Inspect, copy, filter, rename and repack OMF model animations",
+    "  particle     List, search, inspect, check, unpack and pack particle effects",
+    "  spawn        Inspect, check, unpack, pack and build spawn files, which place objects on levels",
+    "  sprite       Pack, unpack and check icon sheets",
+    "  thm          Inspect, write and edit THM texture descriptors",
+    "  translation  Create, convert, build, format and check translations",
     "  help         Print this message or the help of the given subcommand(s)",
     "",
     "Options:",
@@ -507,7 +507,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "archive": {
     "exitCode": 2,
     "stderr": [
-      "X-Ray archive tools",
+      "List, search, check, extract, unpack and pack game archives",
       "",
       "Usage: xrf-cli archive [OPTIONS] [COMMAND]",
       "",
@@ -534,7 +534,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "crash": {
     "exitCode": 2,
     "stderr": [
-      "Crash report tools",
+      "Print the calls that led to a crash, from its report",
       "",
       "Usage: xrf-cli crash [OPTIONS] [COMMAND]",
       "",
@@ -554,7 +554,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "dds": {
     "exitCode": 2,
     "stderr": [
-      "DDS texture file tools",
+      "Inspect, convert and crop DDS textures, and create bump maps",
       "",
       "Usage: xrf-cli dds [OPTIONS] [COMMAND]",
       "",
@@ -577,7 +577,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "dialog": {
     "exitCode": 2,
     "stderr": [
-      "Dialog inspection tools",
+      "List, search and inspect dialogs",
       "",
       "Usage: xrf-cli dialog [OPTIONS] [COMMAND]",
       "",
@@ -600,7 +600,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "docs": {
     "exitCode": 2,
     "stderr": [
-      "CLI documentation tools",
+      "Write the reference of every command as Markdown",
       "",
       "Usage: xrf-cli docs [OPTIONS] [COMMAND]",
       "",
@@ -620,7 +620,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "externs": {
     "exitCode": 2,
     "stderr": [
-      "Script extern export tools",
+      "Export the script functions that TypeScript code declares for a game",
       "",
       "Usage: xrf-cli externs [OPTIONS] [COMMAND]",
       "",
@@ -640,7 +640,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "gamedata": {
     "exitCode": 2,
     "stderr": [
-      "Assembled gamedata tools",
+      "List, check, compare, decompile and compile the unpacked files of a game",
       "",
       "Usage: xrf-cli gamedata [OPTIONS] [COMMAND]",
       "",
@@ -664,7 +664,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "gamemtl": {
     "exitCode": 2,
     "stderr": [
-      "Game material library tools",
+      "Inspect the library of game materials",
       "",
       "Usage: xrf-cli gamemtl [OPTIONS] [COMMAND]",
       "",
@@ -684,7 +684,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "icon": {
     "exitCode": 2,
     "stderr": [
-      "Inventory icon rendering tools",
+      "Render inventory icons from models",
       "",
       "Usage: xrf-cli icon [OPTIONS] [COMMAND]",
       "",
@@ -706,7 +706,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "level": {
     "exitCode": 2,
     "stderr": [
-      "Compiled level tools",
+      "Inspect, check, decompile, build and compile levels",
       "",
       "Usage: xrf-cli level [OPTIONS] [COMMAND]",
       "",
@@ -732,7 +732,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "ltx": {
     "exitCode": 2,
     "stderr": [
-      "LTX configuration tools",
+      "List, search, inspect, format and check LTX configs",
       "",
       "Usage: xrf-cli ltx [OPTIONS] [COMMAND]",
       "",
@@ -756,7 +756,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "object": {
     "exitCode": 2,
     "stderr": [
-      "SDK editable object (.object) tools",
+      "Compile, decompile and check editable SDK objects",
       "",
       "Usage: xrf-cli object [OPTIONS] [COMMAND]",
       "",
@@ -778,7 +778,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "ogf": {
     "exitCode": 2,
     "stderr": [
-      "OGF model tools",
+      "Inspect, check, repair and patch OGF models",
       "",
       "Usage: xrf-cli ogf [OPTIONS] [COMMAND]",
       "",
@@ -802,7 +802,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "omf": {
     "exitCode": 2,
     "stderr": [
-      "OMF motion tools",
+      "Inspect, copy, filter, rename and repack OMF model animations",
       "",
       "Usage: xrf-cli omf [OPTIONS] [COMMAND]",
       "",
@@ -826,7 +826,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "particle": {
     "exitCode": 2,
     "stderr": [
-      "Particle library tools",
+      "List, search, inspect, check, unpack and pack particle effects",
       "",
       "Usage: xrf-cli particle [OPTIONS] [COMMAND]",
       "",
@@ -854,7 +854,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "spawn": {
     "exitCode": 2,
     "stderr": [
-      "Spawn file tools",
+      "Inspect, check, unpack, pack and build spawn files, which place objects on levels",
       "",
       "Usage: xrf-cli spawn [OPTIONS] [COMMAND]",
       "",
@@ -880,7 +880,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "sprite": {
     "exitCode": 2,
     "stderr": [
-      "Sprite sheet tools",
+      "Pack, unpack and check icon sheets",
       "",
       "Usage: xrf-cli sprite [OPTIONS] [COMMAND]",
       "",
@@ -904,7 +904,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "thm": {
     "exitCode": 2,
     "stderr": [
-      "THM texture metadata tools",
+      "Inspect, write and edit THM texture descriptors",
       "",
       "Usage: xrf-cli thm [OPTIONS] [COMMAND]",
       "",
@@ -928,7 +928,7 @@ exports[`CLI help tree should show domain help when an operation is missing 1`] 
   "translation": {
     "exitCode": 2,
     "stderr": [
-      "Translation file tools",
+      "Create, convert, build, format and check translations",
       "",
       "Usage: xrf-cli translation [OPTIONS] [COMMAND]",
       "",
