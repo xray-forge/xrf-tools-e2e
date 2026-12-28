@@ -9,6 +9,7 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
  */
 const PAGES: ReadonlyArray<string> = [
   "archive.md",
+  "crash.md",
   "dds.md",
   "dialog.md",
   "docs.md",
