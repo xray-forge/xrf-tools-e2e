@@ -67,6 +67,10 @@ exports[`spawn command help should keep each leaf command's help stable 1`] = `
       "      --json           Write the run's JSON report to stdout and human output to stderr",
       "      --report <PATH>  Write the run's JSON report to a file",
       "  -h, --help           Print help",
+      "",
+      "Examples:",
+      "  Pack a game spawn unpacked before:",
+      "    xrf-cli spawn pack ./all_spawn --dest ./gamedata/spawns/all.spawn --force",
     ],
   },
   "re-unpack": {
@@ -130,6 +134,10 @@ exports[`spawn command help should keep each leaf command's help stable 1`] = `
       "      --json           Write the run's JSON report to stdout and human output to stderr",
       "      --report <PATH>  Write the run's JSON report to a file",
       "  -h, --help           Print help",
+      "",
+      "Examples:",
+      "  Unpack a game spawn to edit it:",
+      "    xrf-cli spawn unpack ./gamedata/spawns/all.spawn --dest ./all_spawn",
     ],
   },
   "verify": {

@@ -15,8 +15,8 @@ describe("tooling reports", () => {
     box.run("docs generate", ["--dest", box.at("docs"), "--silent", "--report", box.at("docs.json")]);
     box.run("docs generate", ["--dest", box.at("docs"), "--check", "--silent", "--report", box.at("docs-check.json")]);
 
-    box.write("drifted/README.md", "# Not the generated docs\n");
-    box.run("docs generate", ["--dest", box.at("drifted"), "--check", "--silent", "--report", box.at("drifted.json")], {
+    box.write("docs/level/notes.md", "# Not a generated page\n");
+    box.run("docs generate", ["--dest", box.at("docs"), "--check", "--silent", "--report", box.at("drifted.json")], {
       expectExit: 3,
     });
 

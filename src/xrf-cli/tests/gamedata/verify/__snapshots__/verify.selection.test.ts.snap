@@ -29,7 +29,8 @@ exports[`gamedata verify check selection should reject an unknown check 1`] = `
 {
   "exitCode": 2,
   "stderr": [
-    "error: invalid value 'unknown' for '--checks <checks>': Invalid error: Unexpected verification type 'unknown' provided",
+    "error: invalid value 'unknown' for '--checks <checks>'",
+    "  [possible values: animations, dialogs, environment, info-portions, levels, ltx, materials, meshes, particles, particles-usage, scripts, shaders, sounds, spawns, textures, weapons]",
     "",
     "For more information, try '--help'.",
   ],
@@ -41,7 +42,8 @@ exports[`gamedata verify check selection should reject the always-run coverage a
 {
   "exitCode": 2,
   "stderr": [
-    "error: invalid value 'coverage' for '--checks <checks>': Invalid error: Unexpected verification type 'coverage' provided",
+    "error: invalid value 'coverage' for '--checks <checks>'",
+    "  [possible values: animations, dialogs, environment, info-portions, levels, ltx, materials, meshes, particles, particles-usage, scripts, shaders, sounds, spawns, textures, weapons]",
     "",
     "For more information, try '--help'.",
   ],
@@ -53,7 +55,8 @@ exports[`gamedata verify check selection should reject the always-run coverage a
 {
   "exitCode": 2,
   "stderr": [
-    "error: invalid value 'collisions' for '--checks <checks>': Invalid error: Unexpected verification type 'collisions' provided",
+    "error: invalid value 'collisions' for '--checks <checks>'",
+    "  [possible values: animations, dialogs, environment, info-portions, levels, ltx, materials, meshes, particles, particles-usage, scripts, shaders, sounds, spawns, textures, weapons]",
     "",
     "For more information, try '--help'.",
   ],
