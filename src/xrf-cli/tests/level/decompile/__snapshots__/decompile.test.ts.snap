@@ -20,13 +20,7 @@ exports[`level decompile should decompile the compiled level into a scene, its o
   "exitCode": 0,
   "result": {
     "destination": "<sandbox>/scene/rawdata/levels/chain.level",
-    "findings": [
-      {
-        "file": "level.details",
-        "object": "detail object 0",
-        "reason": "No library detail object draws its 8 vertices and 4 triangles; the level keeps only its place in the atlas, not its texture, so its corners plant nothing",
-      },
-    ],
+    "findings": [],
     "gameSpawn": null,
     "geometry": {
       "breakables": 0,
@@ -77,6 +71,7 @@ exports[`level decompile should decompile the compiled level into a scene, its o
       "lightBrightness",
       "lightFuzzyPoints",
       "lightControls",
+      "detailObjects",
       "aiMapSettings",
     ],
     "objectsRoot": "<sandbox>/scene/rawdata/objects",
@@ -97,11 +92,15 @@ exports[`level decompile should decompile the compiled level into a scene, its o
       "level.ltx",
       "level.spawn",
     ],
-    "textures": 0,
+    "textures": 1,
     "texturesRoot": "<sandbox>/scene/rawdata/../gamedata/textures",
     "tools": [
       {
         "name": "ai_map",
+        "objects": null,
+      },
+      {
+        "name": "detail_object",
         "objects": null,
       },
       {
@@ -144,14 +143,13 @@ exports[`level decompile should decompile the compiled level into a scene, its o
 exports[`level decompile should decompile the compiled level into a scene, its objects and their sidecars 2`] = `
 {
   "exitCode": 0,
-  "stderr": [
-    "Refused 1 things the scene cannot hold as read, each named in the sidecar with its reason: what the scene left out, or kept another way",
-  ],
+  "stderr": [],
   "stdout": [
     "Workers: <workers> (requested)",
     "Surfaces: game materials from 24 triangles on a collision face and 0 traced to one, 0 on none; 2 compiler shaders chosen, each with its reason in the sidecar",
     "Static geometry: 1 objects under <sandbox>/scene/rawdata/objects, 24 faces from 24 triangles (0 two-sided folds, 0 repeats dropped); 0 tree placements of 0 tree models, 0 of them library trees, 0 with impostor strips under <sandbox>/scene/rawdata/../gamedata/textures; 0 collision faces no render triangle draws",
-    "Decompiled <sandbox>/gamedata/levels/chain into <sandbox>/scene/rawdata/levels/chain.level from 12 files: ai_map, fog_volume 0, glow 0, light 1, scene_object 1, sector 1, shape 1, spawn 3, way 0; provenance in <sandbox>/scene/rawdata/levels/chain.level.xrf.json",
+    "Textures: 1 that a build and compile of the scene need, under <sandbox>/scene/rawdata/../gamedata/textures; those of the game or the library already there are kept",
+    "Decompiled <sandbox>/gamedata/levels/chain into <sandbox>/scene/rawdata/levels/chain.level from 12 files: ai_map, detail_object, fog_volume 0, glow 0, light 1, scene_object 1, sector 1, shape 1, spawn 3, way 0; provenance in <sandbox>/scene/rawdata/levels/chain.level.xrf.json",
   ],
 }
 `;
@@ -160,7 +158,7 @@ exports[`level decompile should refuse a scene already there unforced, leaving e
 {
   "exitCode": 1,
   "stderr": [
-    "Error: IO error: <sandbox>/scene/rawdata/levels already holds what this run writes (chain.level, chain.level.xrf.json, chain/ai_map.part, chain/fog_volume.part, chain/glow.part, 7 more); force it to replace them",
+    "Error: IO error: <sandbox>/scene/rawdata/levels already holds what this run writes (chain.level, chain.level.xrf.json, chain/ai_map.part, chain/detail_object.part, chain/fog_volume.part, 8 more); force it to replace them",
   ],
   "stdout": [
     "Workers: <workers> (requested)",
@@ -171,21 +169,24 @@ exports[`level decompile should refuse a scene already there unforced, leaving e
 exports[`level decompile should replace the scene forced, removing its own stale part and object and keeping the user's files 1`] = `
 {
   "exitCode": 0,
-  "stderr": [
-    "Refused 1 things the scene cannot hold as read, each named in the sidecar with its reason: what the scene left out, or kept another way",
-  ],
+  "stderr": [],
   "stdout": [
     "Workers: <workers> (requested)",
     "Removed what an earlier decompile wrote and this one does not: <sandbox>/scene/rawdata/levels/chain/stale.part, <sandbox>/scene/rawdata/objects/levels/chain/chain_stale.object, <sandbox>/scene/rawdata/objects/levels/chain/chain_stale.object.xrf.json",
     "Surfaces: game materials from 24 triangles on a collision face and 0 traced to one, 0 on none; 2 compiler shaders chosen, each with its reason in the sidecar",
     "Static geometry: 1 objects under <sandbox>/scene/rawdata/objects, 24 faces from 24 triangles (0 two-sided folds, 0 repeats dropped); 0 tree placements of 0 tree models, 0 of them library trees, 0 with impostor strips under <sandbox>/scene/rawdata/../gamedata/textures; 0 collision faces no render triangle draws",
-    "Decompiled <sandbox>/gamedata/levels/chain into <sandbox>/scene/rawdata/levels/chain.level from 12 files: ai_map, fog_volume 0, glow 0, light 1, scene_object 1, sector 1, shape 1, spawn 3, way 0; provenance in <sandbox>/scene/rawdata/levels/chain.level.xrf.json",
+    "Textures: 1 that a build and compile of the scene need, under <sandbox>/scene/rawdata/../gamedata/textures; those of the game or the library already there are kept",
+    "Decompiled <sandbox>/gamedata/levels/chain into <sandbox>/scene/rawdata/levels/chain.level from 12 files: ai_map, detail_object, fog_volume 0, glow 0, light 1, scene_object 1, sector 1, shape 1, spawn 3, way 0; provenance in <sandbox>/scene/rawdata/levels/chain.level.xrf.json",
   ],
 }
 `;
 
 exports[`level decompile should write the scene's files 1`] = `
 [
+  {
+    "path": "scene/gamedata/textures/det/det_levels_chain_chain_detail_0.dds",
+    "size": 824,
+  },
   {
     "path": "scene/rawdata/levels/chain.level",
     "size": 1643,
@@ -196,6 +197,10 @@ exports[`level decompile should write the scene's files 1`] = `
   {
     "path": "scene/rawdata/levels/chain/ai_map.part",
     "size": 4803,
+  },
+  {
+    "path": "scene/rawdata/levels/chain/detail_object.part",
+    "size": 525,
   },
   {
     "path": "scene/rawdata/levels/chain/fog_volume.part",
@@ -228,6 +233,13 @@ exports[`level decompile should write the scene's files 1`] = `
   {
     "path": "scene/rawdata/levels/chain/way.part",
     "size": 345,
+  },
+  {
+    "path": "scene/rawdata/objects/levels/chain/chain_detail_0.object",
+    "size": 765,
+  },
+  {
+    "path": "scene/rawdata/objects/levels/chain/chain_detail_0.object.xrf.json",
   },
   {
     "path": "scene/rawdata/objects/levels/chain/chain_fence.object",
