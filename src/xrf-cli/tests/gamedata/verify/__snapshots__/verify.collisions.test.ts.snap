@@ -50,7 +50,7 @@ exports[`gamedata verify meets unreachable files should carry the collision as i
     "cache": {
       "bytes": 22,
       "entries": 1,
-      "hits": 2,
+      "hits": 3,
       "misses": 1,
       "refused": 0,
     },
@@ -398,7 +398,7 @@ exports[`gamedata verify meets unreachable files should preserve its inputs and 
   },
   {
     "path": "report.json",
-    "sha256": "01c4396309faebf6abc50382568e67956972409bd35c40674c84c4ce6c73424c",
+    "sha256": "35448724b23b8c9c37de10ba5609a4366fd9344b231903e5f32f36ac7d89aee0",
     "size": 1500,
   },
   {
