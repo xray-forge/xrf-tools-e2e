@@ -11,8 +11,24 @@ exports[`archive extract file from one volume should extract the selected file b
 }
 `;
 
+exports[`archive extract file from one volume should find the file by a path in another case and with forward slashes 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Extracted gameplay\\dialogs.xml (1.63 KB) in <duration>",
+  ],
+}
+`;
+
 exports[`archive extract file from one volume should write the expected files 1`] = `
 [
+  {
+    "path": "dialogs.xml",
+    "sha256": "6583bab4e036cca053ce8c820639a39b80dc7bae71d4adba54d5ee2d865cc5b4",
+    "size": 1670,
+  },
   {
     "path": "packed/fixture.db",
     "sha256": "55d63c22c49543d6e35b8e085a5ddefce6d0b0ba532ff49224d93591c7ef92a2",

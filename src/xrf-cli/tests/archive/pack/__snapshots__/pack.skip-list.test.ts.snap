@@ -8,27 +8,29 @@ exports[`archive pack skip list should keep them when the skip list is off 1`] =
     "Pack source: <sandbox>/source",
     "Pack destination: <sandbox>/kept",
     "Wrote <sandbox>/kept/a.db",
-    "Packed 15 file(s) into 1 volume(s) in <duration>",
+    "Packed 16 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
-    "Summary: 14 compressed, 1 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.45 KB written",
+    "Summary: 14 compressed, 2 stored, 0 aliased, 0 skipped",
+    "Size: 11.5 KB source, 5.49 KB written",
     "Speed: <speed>",
   ],
 }
 `;
 
-exports[`archive pack skip list should skip editor leftovers by default 1`] = `
+exports[`archive pack skip list should skip editor leftovers by default and warn about the texture 1`] = `
 {
   "exitCode": 0,
-  "stderr": [],
+  "stderr": [
+    "The skip list left out 1 texture(s), which a mod may need. --verbose names them, and --no-skip-list packs them.",
+  ],
   "stdout": [
     "Pack source: <sandbox>/source",
     "Pack destination: <sandbox>/skipped",
     "Wrote <sandbox>/skipped/a.db",
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
-    "Summary: 14 compressed, 0 stored, 0 aliased, 1 skipped",
-    "Size: 11.5 KB source, 5.42 KB written",
+    "Summary: 14 compressed, 0 stored, 0 aliased, 2 skipped",
+    "Size: 11.5 KB source, 5.43 KB written",
     "Speed: <speed>",
   ],
 }
@@ -38,13 +40,13 @@ exports[`archive pack skip list should write the expected files 1`] = `
 [
   {
     "path": "kept/a.db",
-    "sha256": "41270648028944a495a97863aee0b8b9b2acab3f47c183a91cd4ce7d71aeecf1",
-    "size": 5580,
+    "sha256": "4cb50b39f439aa049db3577d75462a4785d04df9d38d5eefcdfa1ec558bd0511",
+    "size": 5625,
   },
   {
     "path": "skipped/a.db",
-    "sha256": "55d63c22c49543d6e35b8e085a5ddefce6d0b0ba532ff49224d93591c7ef92a2",
-    "size": 5554,
+    "sha256": "44bdd7e234037eb9513ec99bc5a12e37a5fb83d9e252c6b5f71dbaafaa1d4a2a",
+    "size": 5565,
   },
   {
     "path": "source/alife.ltx",
@@ -115,6 +117,11 @@ exports[`archive pack skip list should write the expected files 1`] = `
     "path": "source/text/ukr/st_ui.xml",
     "sha256": "d35cba9d839aafedf40bb61b4cebfe0c5fda810499ad49e154ed577eed5f7f61",
     "size": 143,
+  },
+  {
+    "path": "source/textures/terrain/terrain_mod.dds",
+    "sha256": "580e48d3e52ffc0066bfd07ab87c07e3722fa611290a146f65026c50242cc2cf",
+    "size": 8,
   },
   {
     "path": "source/ui/textures_descr/ui_test_sheet.xml",

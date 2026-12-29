@@ -31,6 +31,7 @@ exports[`archive pack multiple indexed volumes should write the expected files a
     "sizeSource": 1843200,
     "sizeWritten": 1843554,
     "speed": "<speed>",
+    "texturesSkipped": 0,
     "volumes": [
       "<sandbox>/packed/fixture.db0",
       "<sandbox>/packed/fixture.db1",
@@ -145,8 +146,8 @@ exports[`archive pack multiple indexed volumes should write the expected files a
   },
   {
     "path": "pack-report.json",
-    "sha256": "81ea705b0f9fc71e9ba05b900421c231a6b115fad746ec4062ddea59b87f3aab",
-    "size": 945,
+    "sha256": "b4600af68ff0464ba3d4c226f751a8e294ecf5ca71a6414cb52152dba7cf4417",
+    "size": 971,
   },
   {
     "path": "packed/fixture.db0",

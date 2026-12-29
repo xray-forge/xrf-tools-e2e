@@ -93,6 +93,7 @@ exports[`archive pack verbose output should report the run as a readable documen
     "sizeSource": 10940,
     "sizeWritten": 4956,
     "speed": "<speed>",
+    "texturesSkipped": 0,
     "volumes": [
       "<sandbox>/reported/a.db",
     ],
@@ -113,8 +114,8 @@ exports[`archive pack verbose output should write the expected files 1`] = `
   },
   {
     "path": "reported.json",
-    "sha256": "c8759fe755a1a96cb3812cafb9e88c1a85abc156052b81c80130e932feae2006",
-    "size": 780,
+    "sha256": "51348667190e37ec76769828c21799bbab1caee68bf24981d342ef9f23485734",
+    "size": 806,
   },
   {
     "path": "reported/a.db",

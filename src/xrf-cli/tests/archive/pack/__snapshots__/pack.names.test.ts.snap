@@ -69,6 +69,7 @@ exports[`archive pack names and aliases should record the report as a readable d
     "sizeSource": 26,
     "sizeWritten": 167,
     "speed": "<speed>",
+    "texturesSkipped": 0,
     "volumes": [
       "<sandbox>/packed/fixture.db",
     ],
@@ -84,8 +85,8 @@ exports[`archive pack names and aliases should write the expected files 1`] = `
 [
   {
     "path": "pack.json",
-    "sha256": "fb848b9da4155ec7d549af6171a7eae99236a50edd8dfcd6a4ab258414273d4d",
-    "size": 782,
+    "sha256": "6ee1310a72eeb06c312a05aa2f504abf059cf4a0c6db02a9a10f8c1012294070",
+    "size": 808,
   },
   {
     "path": "packed/fixture.db",

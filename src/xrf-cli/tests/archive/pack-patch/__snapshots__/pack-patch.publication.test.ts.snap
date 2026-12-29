@@ -90,6 +90,7 @@ exports[`archive pack-patch publication should report the volume set it wrote 1`
       "sizeSource": 51,
       "sizeWritten": 224,
       "speed": "<speed>",
+      "texturesSkipped": 0,
       "volumes": [
         "<sandbox>/patch/patch_01.db",
       ],

@@ -14,12 +14,14 @@ describe("archive pack skip list", () => {
     const source = box.copyIn(gamedata("configs"), "source");
 
     box.write("source/readme.txt", "leftover\n");
+    // So is a mod's own terrain, which the command warns about.
+    box.write("source/textures/terrain/terrain_mod.dds", "terrain\n");
 
     skipped = box.run("archive pack", [source, "--dest", box.at("skipped"), "--name", "a"]);
     kept = box.run("archive pack", [source, "--dest", box.at("kept"), "--name", "a", "--no-skip-list"]);
   });
 
-  it("should skip editor leftovers by default", () => {
+  it("should skip editor leftovers by default and warn about the texture", () => {
     expect(skipped).toMatchSnapshot();
   });
 
@@ -27,7 +29,7 @@ describe("archive pack skip list", () => {
     expect(kept).toMatchSnapshot();
   });
 
-  // Keeping one more file has to change the archive, which is what proves the flag did something
+  // Keeping more files has to change the archive, which is what proves the flag did something
   // rather than being accepted and ignored.
   it("should produce a different archive with the skip list off", () => {
     expect(box.sha("kept/a.db")).not.toBe(box.sha("skipped/a.db"));
