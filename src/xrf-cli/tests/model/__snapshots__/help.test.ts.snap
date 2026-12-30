@@ -93,7 +93,7 @@ exports[`model command help should keep each leaf command's help stable 1`] = `
       "Usage: xrf-cli model verify [OPTIONS] <path>",
       "",
       "Arguments:",
-      "  <path>  Path to a glTF file (.glb or .gltf), or to a directory of them, in one game data tree",
+      "  <path>  Path to a glTF file (.glb or .gltf) or its definitions (.ltx), or to a directory of them, in one game data tree",
       "",
       "Options:",
       "      --root <root>    Root to search for definitions and textures, after the input's own tree. Repeatable",

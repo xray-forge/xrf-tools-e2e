@@ -10,7 +10,7 @@ exports[`model verify should fail a model whose material names no texture 1`] = 
   "stdout": [
     "Workers: <workers> (auto)",
     "Verifying models in <sandbox>/models/meshes/ogf/wpn_pm_lod.glb",
-    "Checked 1 model(s) with 0 clip(s) in <duration>",
+    "Checked 1 glTF file(s) with 0 clip(s), and the definitions of 1 model(s), in <duration>",
   ],
 }
 `;
@@ -52,6 +52,7 @@ exports[`model verify should fail a model whose material names no texture 2`] = 
     "status": "failed",
     "totalClips": 0,
     "totalFiles": 1,
+    "totalModels": 1,
   },
 }
 `;
@@ -65,7 +66,7 @@ exports[`model verify should pass an imported model and warn of a texture that i
   "stdout": [
     "Workers: <workers> (auto)",
     "Verifying models in <sandbox>/models",
-    "Checked 1 model(s) with 0 clip(s) in <duration>",
+    "Checked 1 glTF file(s) with 0 clip(s), and the definitions of 1 model(s), in <duration>",
     "Model verification: passed",
   ],
 }
@@ -108,6 +109,7 @@ exports[`model verify should pass an imported model and warn of a texture that i
     "status": "passed",
     "totalClips": 0,
     "totalFiles": 1,
+    "totalModels": 1,
   },
 }
 `;

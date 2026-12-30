@@ -43,6 +43,7 @@ exports[`model import-xray should name the textures it did not find 2`] = `
     "missingTextures": [
       "wpn\\wpn_pm",
     ],
+    "outdatedVariants": {},
     "removed": [],
     "repaired": {},
     "rigs": 1,
@@ -53,6 +54,7 @@ exports[`model import-xray should name the textures it did not find 2`] = `
     "textures": 0,
     "triangles": 44,
     "userData": 0,
+    "variants": 0,
     "vertices": 105,
   },
 }
@@ -107,6 +109,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
     "importedBanks": 0,
     "missingBanks": [],
     "missingTextures": [],
+    "outdatedVariants": {},
     "removed": [],
     "repaired": {},
     "rigs": 0,
@@ -117,6 +120,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
     "textures": 0,
     "triangles": 0,
     "userData": 0,
+    "variants": 0,
     "vertices": 0,
   },
 }
@@ -138,13 +142,13 @@ exports[`model import-xray should write nothing else 1`] = `
 [
   {
     "path": "imported.json",
-    "sha256": "8aee22ec159d80e47311a4df03cb1f17048801de8c51c9d5a1e65c006c233ee5",
-    "size": 756,
+    "sha256": "3353312a772e1c4e9e7493de6d4ab57265f419efb245e09b5f05e3683293fb5f",
+    "size": 803,
   },
   {
     "path": "lost.json",
-    "sha256": "83b8c3d732c9bd03f5a06bb85ae25f1983d32b2506d6b426b540027108974fcd",
-    "size": 1093,
+    "sha256": "34703bab2c2449ad1c489ac43c4b0de8a5d1a47aa3e9134272a2d74413ef3f8a",
+    "size": 1140,
   },
   {
     "path": "models/meshes/ogf/wpn_pm_lod.glb",
@@ -168,7 +172,45 @@ exports[`model import-xray should write nothing else 1`] = `
     "sha256": "cb22e2f43ab24f198fa8472d12bea619d0450d347eae92b971e7f0a84017de25",
     "size": 258,
   },
+  {
+    "path": "tree/meshes/first.ogf",
+    "sha256": "bf41871ea019632e506b5efa4d748ab2d18240c8c8840a8e0e3a1d921694ff2e",
+    "size": 7321,
+  },
+  {
+    "path": "tree/meshes/second.ogf",
+    "sha256": "bf41871ea019632e506b5efa4d748ab2d18240c8c8840a8e0e3a1d921694ff2e",
+    "size": 7321,
+  },
+  {
+    "path": "twins/meshes/first.glb",
+    "varies": true,
+  },
+  {
+    "path": "twins/meshes/first.ltx",
+    "sha256": "7048966eca37dbffb2306006cfdba2edf700972aef47ddbf5c0a8482366d4ede",
+    "size": 212,
+  },
+  {
+    "path": "twins/meshes/second.ltx",
+    "sha256": "b33e1eff28314665eb3cbfa0f9ba2893c9e05b46a3db5a62bbc6f0a23cd6ea43",
+    "size": 216,
+  },
 ]
+`;
+
+exports[`model import-xray should write one file for two models of one shape 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "Texture not found: wpn\\wpn_pm",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Imported 2 of 2 model(s) into <sandbox>/twins: 210 vertices, 88 triangles, 2 rig(s), 0 hit shape(s), 0 texture(s), 1 not found",
+    "1 of them are variants, which take the glTF file of another model",
+  ],
+}
 `;
 
 exports[`model import-xray should write the model's definitions beside it 1`] = `

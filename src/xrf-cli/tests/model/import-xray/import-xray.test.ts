@@ -11,6 +11,7 @@ describe("model import-xray", () => {
   let imported: CliResult;
   let refused: CliResult;
   let lost: CliResult;
+  let twins: CliResult;
 
   beforeAll(() => {
     const model: string = gamedata("meshes/ogf/wpn_pm_lod.ogf");
@@ -18,6 +19,9 @@ describe("model import-xray", () => {
     imported = box.run("model import-xray", [model, "--dest", box.at("models"), "--report", box.at("imported.json")]);
     refused = box.run("model import-xray", [model, "--dest", box.at("models")], { expectExit: 1 });
     box.run("model import-xray", [model, "--dest", box.at("texts"), "--format", "gltf"]);
+    box.copyIn(model, "tree/meshes/first.ogf");
+    box.copyIn(model, "tree/meshes/second.ogf");
+    twins = box.run("model import-xray", [box.at("tree"), "--dest", box.at("twins")]);
     lost = box.run(
       "model import-xray",
       [gamedata("meshes/omf/wpn_svd_hud_animation.omf"), "--dest", box.at("clips"), "--report", box.at("lost.json")],
@@ -49,6 +53,13 @@ describe("model import-xray", () => {
     expect(box.text("models/meshes/ogf/wpn_pm_lod.ltx")).toMatchSnapshot();
   });
 
+  it("should write one file for two models of one shape", () => {
+    expect(twins).toMatchSnapshot();
+    expect(fs.existsSync(box.at("twins/meshes/first.glb"))).toBe(true);
+    expect(fs.existsSync(box.at("twins/meshes/second.glb"))).toBe(false);
+    expect(box.text("twins/meshes/second.ltx")).toContain("source = meshes\\first.glb");
+  });
+
   it("should refuse to replace a model without force", () => {
     expect(refused).toMatchSnapshot();
   });
@@ -67,6 +78,7 @@ describe("model import-xray", () => {
           "models/meshes/ogf/wpn_pm_lod.glb",
           "texts/meshes/ogf/wpn_pm_lod.bin",
           "texts/meshes/ogf/wpn_pm_lod.gltf",
+          "twins/meshes/first.glb",
         ],
       })
     ).toMatchSnapshot();
