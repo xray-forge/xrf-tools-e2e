@@ -10,12 +10,18 @@ describe("model import-xray", () => {
 
   let imported: CliResult;
   let refused: CliResult;
+  let lost: CliResult;
 
   beforeAll(() => {
     const model: string = gamedata("meshes/ogf/wpn_pm_lod.ogf");
 
     imported = box.run("model import-xray", [model, "--dest", box.at("models"), "--report", box.at("imported.json")]);
     refused = box.run("model import-xray", [model, "--dest", box.at("models")], { expectExit: 1 });
+    lost = box.run(
+      "model import-xray",
+      [gamedata("meshes/omf/wpn_svd_hud_animation.omf"), "--dest", box.at("clips"), "--report", box.at("lost.json")],
+      { expectExit: 1 }
+    );
   });
 
   it("should name the textures it did not find", () => {
@@ -34,10 +40,15 @@ describe("model import-xray", () => {
     expect(refused).toMatchSnapshot();
   });
 
+  it("should refuse a motion bank when no model has the bones it moves", () => {
+    expect(lost).toMatchSnapshot();
+    expect(box.json("lost.json")).toMatchSnapshot();
+  });
+
   it("should write nothing else", () => {
     // The bind poses take the platform's own sine and cosine, whose last bit differs between machines.
     expect(
-      box.manifest({ normalized: ["imported.json"], varying: ["models/meshes/ogf/wpn_pm_lod.glb"] })
+      box.manifest({ normalized: ["imported.json", "lost.json"], varying: ["models/meshes/ogf/wpn_pm_lod.glb"] })
     ).toMatchSnapshot();
   });
 });

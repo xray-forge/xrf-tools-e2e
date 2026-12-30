@@ -33,17 +33,83 @@ exports[`model import-xray should name the textures it did not find 2`] = `
   "exitCode": 0,
   "result": {
     "checked": 1,
+    "checkedBanks": 0,
+    "clipFiles": 0,
+    "clips": 0,
     "findings": [],
     "imported": 1,
+    "importedBanks": 0,
     "missingTextures": [
       "wpn\\wpn_pm",
     ],
+    "removed": [],
     "repaired": {},
     "shapes": 0,
     "skippedShapes": {},
+    "skippedTranslations": {},
     "textures": 0,
     "triangles": 44,
     "vertices": 105,
+  },
+}
+`;
+
+exports[`model import-xray should refuse a motion bank when no model has the bones it moves 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf: Not found error: No model has all the bones the motions move, so nothing tells how they hang together. Name the root of one that has",
+    "Error: Invalid error: The import met 1 error(s), and imported 0 of 0 model(s) and 0 of 1 motion bank(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Imported 0 of 0 model(s) into <sandbox>/clips: 0 vertices, 0 triangles, 0 hit shape(s), 0 texture(s), 0 not found",
+    "Imported 0 of 1 motion bank(s) as 0 file(s); 0 clip(s) with those that models hold",
+  ],
+}
+`;
+
+exports[`model import-xray should refuse a motion bank when no model has the bones it moves 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "import-xray",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: The import met 1 error(s), and imported 0 of 0 model(s) and 0 of 1 motion bank(s)",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "checked": 0,
+    "checkedBanks": 1,
+    "clipFiles": 0,
+    "clips": 0,
+    "findings": [
+      {
+        "message": "Not found error: No model has all the bones the motions move, so nothing tells how they hang together. Name the root of one that has",
+        "source": "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf",
+      },
+    ],
+    "imported": 0,
+    "importedBanks": 0,
+    "missingTextures": [],
+    "removed": [],
+    "repaired": {},
+    "shapes": 0,
+    "skippedShapes": {},
+    "skippedTranslations": {},
+    "textures": 0,
+    "triangles": 0,
+    "vertices": 0,
   },
 }
 `;
@@ -64,8 +130,13 @@ exports[`model import-xray should write nothing else 1`] = `
 [
   {
     "path": "imported.json",
-    "sha256": "5e3aa79021212d35f5dbf38bd8ef9f70ba6d309f08d554374bc5b9d1ab0ebb8d",
-    "size": 540,
+    "sha256": "4b6cc53c870b2726408741738035820552d8d4ca1c72c8ab781f03ab12d06c2c",
+    "size": 673,
+  },
+  {
+    "path": "lost.json",
+    "sha256": "55fb08a91e8275f19d1d0a654e21f8fe00aff87ad2f86452dc0d0d0acca40145",
+    "size": 1010,
   },
   {
     "path": "models/meshes/ogf/wpn_pm_lod.glb",
