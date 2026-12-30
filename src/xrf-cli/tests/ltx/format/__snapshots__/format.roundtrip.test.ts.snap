@@ -91,8 +91,8 @@ exports[`ltx format roundtrip should write the formatted bytes 1`] = `
   },
   {
     "path": "configs/game.ltx",
-    "sha256": "5a019bb20e09a36d79616ff1d1c5815a15eadc9fc01a9778a3c4e895bcc823f6",
-    "size": 220,
+    "sha256": "14e76c0335d30af2d7476aa63b0dda3fc4efcb4ceff7a2a9f91e29a6caeb8193",
+    "size": 305,
   },
   {
     "path": "configs/gameplay/dialogs.xml",

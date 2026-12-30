@@ -41,7 +41,7 @@ exports[`sprite command help should keep each leaf command's help stable 1`] = `
       "Options:",
       "  -s, --silent                   Turn off logging",
       "      --system-ltx <system-ltx>  Path to the system LTX file, or to a root directory of LTX files",
-      "  -d, --dest <dest>              Path of the equipment sprite DDS file to write",
+      "  -d, --dest <dest>              Path of the equipment sprite DDS file to write. If it exists, the icons are drawn over it and the rest of it is kept",
       "  -v, --verbose                  Turn on verbose logging",
       "      --gamedata <gamedata>      Path to the gamedata directory to read resources from",
       "      --json                     Write the run's JSON report to stdout and human output to stderr",

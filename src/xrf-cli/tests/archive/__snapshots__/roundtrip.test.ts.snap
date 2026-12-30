@@ -11,7 +11,7 @@ exports[`archive roundtrip should pack a directory into a volume 1`] = `
     "Packed 15 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 1 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.44 KB written",
+    "Size: 11.6 KB source, 5.5 KB written",
     "Speed: <speed>",
   ],
 }
@@ -25,7 +25,7 @@ exports[`archive roundtrip should unpack the volume 1`] = `
     "Workers: <workers> (auto)",
     "Unpack source: <sandbox>/packed/testdata.db",
     "Unpack destination: <sandbox>/unpacked",
-    "Summary: 1 archive(s), 15 file(s), 8 directory record(s), 4.95 KB compressed, 11.5 KB real",
+    "Summary: 1 archive(s), 15 file(s), 8 directory record(s), 5.01 KB compressed, 11.6 KB real",
     "Unpacked archive in <duration> (preparation <duration>, unpack <duration>)",
   ],
 }
@@ -35,8 +35,8 @@ exports[`archive roundtrip should write the expected files 1`] = `
 [
   {
     "path": "packed/testdata.db",
-    "sha256": "f59a740a8c9db2b04b33b2ed3a0b32478d34eced699b0e679a51e0252d11fd61",
-    "size": 5567,
+    "sha256": "d5ebdde7552b2059babb51b55246c7a4c872367ba3958ed6528d2762a68d7153",
+    "size": 5634,
   },
   {
     "path": "source/alife.ltx",
@@ -65,8 +65,8 @@ exports[`archive roundtrip should write the expected files 1`] = `
   },
   {
     "path": "source/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/gameplay/dialogs.xml",
@@ -140,8 +140,8 @@ exports[`archive roundtrip should write the expected files 1`] = `
   },
   {
     "path": "unpacked/gamedata/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "unpacked/gamedata/gameplay/dialogs.xml",

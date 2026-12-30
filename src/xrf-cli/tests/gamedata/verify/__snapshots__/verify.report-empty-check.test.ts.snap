@@ -20,7 +20,7 @@ exports[`gamedata verify empty check report should report one check as a readabl
   "exitCode": 0,
   "result": {
     "cache": {
-      "bytes": 8535,
+      "bytes": 8614,
       "entries": 7,
       "hits": 0,
       "misses": 7,
@@ -65,7 +65,7 @@ exports[`gamedata verify empty check report should write only the report 1`] = `
 [
   {
     "path": "scripts.json",
-    "sha256": "a4ac33861818a9019038ed914699ad13f1dbc8c252acf158ae2cdd03e957e5ee",
+    "sha256": "0983af0e5ed88f46e35b74051810e4d5831202fe40394d2facfad2c17bae5667",
     "size": 1147,
   },
 ]

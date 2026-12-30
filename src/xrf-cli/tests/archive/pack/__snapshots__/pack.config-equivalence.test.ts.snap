@@ -12,7 +12,7 @@ exports[`archive pack configuration equivalence should honour an xrCompress conf
     "Packed 7 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 7 compressed, 0 stored, 0 aliased, 7 skipped",
-    "Size: 8.33 KB source, 3.88 KB written",
+    "Size: 8.41 KB source, 3.94 KB written",
     "Speed: <speed>",
   ],
 }
@@ -30,7 +30,7 @@ exports[`archive pack configuration equivalence should honour the same configura
     "Packed 7 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 7 compressed, 0 stored, 0 aliased, 7 skipped",
-    "Size: 8.33 KB source, 3.88 KB written",
+    "Size: 8.41 KB source, 3.94 KB written",
     "Speed: <speed>",
   ],
 }
@@ -85,13 +85,13 @@ exports[`archive pack configuration equivalence should write the expected files 
   },
   {
     "path": "configured-json/cfg.db",
-    "sha256": "249c80e251b2cf9c5a9e7e97077c2365c94bd1a93a4d3e6f1e4cc898f423073d",
-    "size": 3970,
+    "sha256": "118f096e06112962f49e89b49a19dedfac9a25888968a6dcea66dc89788479d5",
+    "size": 4036,
   },
   {
     "path": "configured/cfg.db",
-    "sha256": "249c80e251b2cf9c5a9e7e97077c2365c94bd1a93a4d3e6f1e4cc898f423073d",
-    "size": 3970,
+    "sha256": "118f096e06112962f49e89b49a19dedfac9a25888968a6dcea66dc89788479d5",
+    "size": 4036,
   },
   {
     "path": "direct.ltx",

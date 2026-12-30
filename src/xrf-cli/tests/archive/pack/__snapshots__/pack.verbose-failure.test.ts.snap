@@ -22,7 +22,7 @@ exports[`archive pack verbose late failure should leave a log naming the opened 
     "Compressed: defines.ltx, 3.76 KB -> 1.49 KB (39.8%)",
     "Compressed: evaluation.ltx, 276 B -> 244 B (88.4%)",
     "Compressed: fonts.ltx, 1.97 KB -> 0.44 KB (22.5%)",
-    "Compressed: game.ltx, 218 B -> 95 B (43.6%)",
+    "Compressed: game.ltx, 297 B -> 161 B (54.2%)",
     "Compressed: gameplay\\dialogs.xml, 1.63 KB -> 0.49 KB (30.2%)",
     "Compressed: gameplay\\dialogs_zaton.xml, 548 B -> 248 B (45.3%)",
     "Compressed: misc\\inventory_icons.ltx, 1.1 KB -> 0.58 KB (52.9%)",
@@ -32,7 +32,7 @@ exports[`archive pack verbose late failure should leave a log naming the opened 
     "Compressed: text\\ukr\\st_items.xml, 203 B -> 142 B (70.0%)",
     "Compressed: text\\ukr\\st_ui.xml, 143 B -> 124 B (86.7%)",
     "Compressed: ui\\textures_descr\\ui_test_sheet.xml, 352 B -> 146 B (41.5%)",
-    "Closed volume: a.db0, 5.42 KB, 14 entries",
+    "Closed volume: a.db0, 5.49 KB, 14 entries",
     "Opened volume: a.db1",
   ],
 }
@@ -62,8 +62,8 @@ exports[`archive pack verbose late failure should remove the partial volume set 
   },
   {
     "path": "source/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/gameplay/dialogs.xml",

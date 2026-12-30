@@ -11,7 +11,7 @@ exports[`archive pack storage should store instead of compressing and write an x
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 0 compressed, 14 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 12 KB written",
+    "Size: 11.6 KB source, 12.1 KB written",
     "Speed: <speed>",
   ],
 }
@@ -21,8 +21,8 @@ exports[`archive pack storage should write the expected files 1`] = `
 [
   {
     "path": "stored/cfg.xdb",
-    "sha256": "900185dcc78394b0764b652dac506cb23a31388de9e5455f5e72886937541aa9",
-    "size": 12266,
+    "sha256": "cdb215ab4ba9b1a0e1ff680ec0df26ef7d553cd330ac8a2a76e901804858911d",
+    "size": 12345,
   },
 ]
 `;

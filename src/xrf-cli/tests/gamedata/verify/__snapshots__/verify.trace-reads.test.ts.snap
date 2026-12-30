@@ -22,7 +22,7 @@ exports[`gamedata verify read tracing should record the trace and expected artif
     "cache": {
       "bytes": 77,
       "entries": 2,
-      "hits": 5,
+      "hits": 7,
       "misses": 2,
       "refused": 0,
     },
@@ -93,12 +93,12 @@ exports[`gamedata verify read tracing should record the trace and expected artif
   },
   {
     "path": "normal.json",
-    "sha256": "c2f0602987a59e4234115275d9a992edd4c421f8baf9c0ae4ce74d5364e6fa75",
+    "sha256": "ec0e22e91749f35e5a8889e4e30c4273cbb20a18c4b7e3e8b8178e818251b53e",
     "size": 1167,
   },
   {
     "path": "traced.json",
-    "sha256": "5a7cb64bd79223a59078c3a7b6bb7821f7d440a8a57c5e9919872bfddcffebd6",
+    "sha256": "57c6edf7567643942f7358439f6574e81fd65e44e3cf14b46e42e6c0774d30be",
     "size": 1513,
   },
 ]

@@ -23,7 +23,7 @@ exports[`gamedata verify meets a declared source it cannot open should carry the
     "cache": {
       "bytes": 22,
       "entries": 1,
-      "hits": 3,
+      "hits": 4,
       "misses": 1,
       "refused": 0,
     },
@@ -330,12 +330,12 @@ exports[`gamedata verify meets a declared source it cannot open should preserve 
   },
   {
     "path": "report.json",
-    "sha256": "c511739a61cca844ddec95079c95d009eaa6b094da1d5952d6b10bf38687cde9",
+    "sha256": "f075e28bf1bea20a3002c66d55375b755d1765481b5e2719922c1a3f5f9503f0",
     "size": 1884,
   },
   {
     "path": "silent.json",
-    "sha256": "c511739a61cca844ddec95079c95d009eaa6b094da1d5952d6b10bf38687cde9",
+    "sha256": "f075e28bf1bea20a3002c66d55375b755d1765481b5e2719922c1a3f5f9503f0",
     "size": 1884,
   },
 ]

@@ -23,8 +23,8 @@ exports[`archive xrfdb patch should write the expected files 1`] = `
 [
   {
     "path": "base/base.xrfdb",
-    "sha256": "c49912b8f2d72693d3f7c0690bbadcae118ebccf5ab0e854121440b68a14d2b7",
-    "size": 568576,
+    "sha256": "49f44a6e997d71b6ba2ecfb4562d8703ef50776d013862ad0aad167bde887ef5",
+    "size": 568644,
   },
   {
     "path": "listed.json",

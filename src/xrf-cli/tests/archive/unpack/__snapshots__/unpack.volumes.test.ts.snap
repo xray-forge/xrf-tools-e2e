@@ -52,8 +52,8 @@ exports[`archive unpack volumes should write the expected files 1`] = `
   },
   {
     "path": "from-first/gamedata/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "from-first/gamedata/configs/gameplay/dialogs.xml",
@@ -172,8 +172,8 @@ exports[`archive unpack volumes should write the expected files 1`] = `
   },
   {
     "path": "from-set/gamedata/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "from-set/gamedata/configs/gameplay/dialogs.xml",
@@ -297,8 +297,8 @@ exports[`archive unpack volumes should write the expected files 1`] = `
   },
   {
     "path": "split/gamedata.db0",
-    "sha256": "9a6b45874d0d07fa9ada94385206f7224bedd24e4d7ed8e0e17be0a8975c3bbd",
-    "size": 1413194,
+    "sha256": "a599fcb368a9b4f245c9c3d6838191a51f6ff56db98d15a36957afceb8209031",
+    "size": 1413261,
   },
   {
     "path": "split/gamedata.db1",

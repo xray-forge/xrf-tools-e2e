@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx format with broken configs should name every broken file 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: 2 file(s) cannot be read as LTX:",
+    "  <sandbox>/configs/second.ltx: Syntax error: 1:1 Failed to parse section statement without closing bracket ']'",
+    "  <sandbox>/configs/third.ltx: Syntax error: 3:1 Failed to parse section statement without closing bracket ']'",
+  ],
+  "stdout": [
+    "Formatting 3 ltx file(s) from 1 provided path(s)",
+    "Formatting 3 file(s)",
+  ],
+}
+`;

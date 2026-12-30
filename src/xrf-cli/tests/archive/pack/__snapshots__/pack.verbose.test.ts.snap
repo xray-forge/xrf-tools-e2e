@@ -23,7 +23,7 @@ exports[`archive pack verbose output should add one deterministic line per decis
     "Empty: empty.ltx",
     "Compressed: evaluation.ltx, 276 B -> 244 B (88.4%)",
     "Compressed: fonts.ltx, 1.97 KB -> 0.44 KB (22.5%)",
-    "Compressed: game.ltx, 218 B -> 95 B (43.6%)",
+    "Compressed: game.ltx, 297 B -> 161 B (54.2%)",
     "Compressed: gameplay\\dialogs.xml, 1.63 KB -> 0.49 KB (30.2%)",
     "Compressed: gameplay\\dialogs_zaton.xml, 548 B -> 248 B (45.3%)",
     "Compressed: system.ltx, 265 B -> 213 B (80.4%)",
@@ -34,12 +34,12 @@ exports[`archive pack verbose output should add one deterministic line per decis
     "Compressed: text\\ukr\\st_ui.xml, 143 B -> 124 B (86.7%)",
     "Reverted: tiny.ltx, 4 B (compression saved nothing)",
     "Compressed: ui\\textures_descr\\ui_test_sheet.xml, 352 B -> 146 B (41.5%)",
-    "Closed volume: a.db0, 4.84 KB, 16 entries",
+    "Closed volume: a.db0, 4.9 KB, 16 entries",
     "Wrote <sandbox>/verbose/a.db",
     "Packed 16 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 13 compressed, 2 stored, 1 aliased, 2 skipped",
-    "Size: 10.7 KB source, 4.84 KB written",
+    "Size: 10.8 KB source, 4.9 KB written",
     "Speed: <speed>",
   ],
 }
@@ -56,7 +56,7 @@ exports[`archive pack verbose output should keep the normal summary compact 1`] 
     "Packed 16 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 13 compressed, 2 stored, 1 aliased, 2 skipped",
-    "Size: 10.7 KB source, 4.84 KB written",
+    "Size: 10.8 KB source, 4.9 KB written",
     "Speed: <speed>",
   ],
 }
@@ -90,8 +90,8 @@ exports[`archive pack verbose output should report the run as a readable documen
     "filesTotal": 16,
     "finalizeDuration": "<duration>",
     "outcome": "completed",
-    "sizeSource": 10940,
-    "sizeWritten": 4956,
+    "sizeSource": 11019,
+    "sizeWritten": 5021,
     "speed": "<speed>",
     "texturesSkipped": 0,
     "volumes": [
@@ -109,18 +109,18 @@ exports[`archive pack verbose output should write the expected files 1`] = `
 [
   {
     "path": "plain/a.db",
-    "sha256": "fe485a1f858cc7885e1e3d43dc2c79fb20dfeecfdcae350289ea801e0c648b74",
-    "size": 4956,
+    "sha256": "05bad31f74ebf98701c600a2a54e2e31d0f4730fb91fb562a76a29ce5fea8520",
+    "size": 5021,
   },
   {
     "path": "reported.json",
-    "sha256": "51348667190e37ec76769828c21799bbab1caee68bf24981d342ef9f23485734",
+    "sha256": "aaa8013705bd859947af6b05f44e5e9471c4e5fa56931eba138fb5d8d55a2192",
     "size": 806,
   },
   {
     "path": "reported/a.db",
-    "sha256": "fe485a1f858cc7885e1e3d43dc2c79fb20dfeecfdcae350289ea801e0c648b74",
-    "size": 4956,
+    "sha256": "05bad31f74ebf98701c600a2a54e2e31d0f4730fb91fb562a76a29ce5fea8520",
+    "size": 5021,
   },
   {
     "path": "source/alife.ltx",
@@ -149,8 +149,8 @@ exports[`archive pack verbose output should write the expected files 1`] = `
   },
   {
     "path": "source/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/gameplay/dialogs.xml",
@@ -219,8 +219,8 @@ exports[`archive pack verbose output should write the expected files 1`] = `
   },
   {
     "path": "verbose/a.db",
-    "sha256": "fe485a1f858cc7885e1e3d43dc2c79fb20dfeecfdcae350289ea801e0c648b74",
-    "size": 4956,
+    "sha256": "05bad31f74ebf98701c600a2a54e2e31d0f4730fb91fb562a76a29ce5fea8520",
+    "size": 5021,
   },
 ]
 `;

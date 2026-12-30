@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`equipment sprite packed over a sheet should draw the icons over it 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Packing the equipment sprite",
+    "System ltx: <resources>/gamedata/configs/system.ltx",
+    "Source icons directory: <sandbox>/icons",
+    "Sprite file: <sandbox>/sheet.dds",
+    "Packed 4 icons over the sheet there was, which keeps its other pictures",
+    "Saved the packed equipment sprite <sandbox>/sheet.dds in <duration>",
+  ],
+}
+`;
+
+exports[`equipment sprite packed over a sheet should keep its size and what no icon covers 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Read dds file <sandbox>/sheet.dds",
+    "File size: 16512 (16.1 KB)",
+    "Metadata size: 128",
+    "Data size: 16384 (16 KB)",
+    "Size: 256 x 64",
+    "Mipmap: 1 - 16",
+    "Linear size: 16384",
+    "Block size: 16",
+    "D3D format: DXT5",
+  ],
+}
+`;
+
+exports[`equipment sprite packed over a sheet should keep its size and what no icon covers 2`] = `
+[
+  {
+    "path": "icons/test_icon_a.dds",
+    "sha256": "aa9b7d4a193862807b616041fe6eccaf3808baf14e87b75c555e9b433b61df20",
+    "size": 2832,
+  },
+  {
+    "path": "icons/test_icon_b.dds",
+    "sha256": "9260d2d9cf41fbedb6e5875ed398e9663c8c07cc09e7411be2e9b19824a2628d",
+    "size": 2832,
+  },
+  {
+    "path": "icons/test_icon_c.dds",
+    "sha256": "e7c5f367251456cb8358436a8b8ae6537eeff98280b9f64b468425ed314809b8",
+    "size": 2832,
+  },
+  {
+    "path": "icons/test_icon_c_variant.dds",
+    "sha256": "e7c5f367251456cb8358436a8b8ae6537eeff98280b9f64b468425ed314809b8",
+    "size": 2832,
+  },
+  {
+    "path": "sheet.dds",
+    "sha256": "0354925499a2d6b29d10034cd8a86a3595f07384b3069e071f234af6d17b900c",
+    "size": 16512,
+  },
+]
+`;

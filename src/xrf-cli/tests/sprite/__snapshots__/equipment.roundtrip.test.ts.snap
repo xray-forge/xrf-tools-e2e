@@ -83,6 +83,7 @@ exports[`equipment sprite roundtrip should report the sliced icons and repacked 
   "exitCode": 0,
   "result": {
     "duration": "<duration>",
+    "isUpdate": false,
     "outcome": "completed",
     "packedCount": 4,
     "savedAt": "<sandbox>/repacked.dds",
@@ -131,8 +132,8 @@ exports[`equipment sprite roundtrip should write the expected files 1`] = `
   },
   {
     "path": "pack.json",
-    "sha256": "5e9dfaa68979edf271de67612729d6ed57853f4a0a43c54325493829c06eb6e6",
-    "size": 502,
+    "sha256": "28ae87ea330cdb77261531d623021926109de5dee43ce3eca754bdb94e6b5f04",
+    "size": 525,
   },
   {
     "path": "repacked.dds",

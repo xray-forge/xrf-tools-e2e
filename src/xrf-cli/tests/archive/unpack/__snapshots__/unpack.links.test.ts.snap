@@ -10,7 +10,7 @@ exports[`archive unpack through a linked directory should refuse the link when a
     "Workers: <workers> (auto)",
     "Unpack source: <sandbox>/packed/cfg.db",
     "Unpack destination: <sandbox>/refused/out",
-    "Summary: 1 archive(s), 14 file(s), 7 directory record(s), 4.95 KB compressed, 11.5 KB real",
+    "Summary: 1 archive(s), 14 file(s), 7 directory record(s), 5.01 KB compressed, 11.6 KB real",
   ],
 }
 `;
@@ -23,7 +23,7 @@ exports[`archive unpack through a linked directory should unpack through the lin
     "Workers: <workers> (auto)",
     "Unpack source: <sandbox>/packed/cfg.db",
     "Unpack destination: <sandbox>/followed/out",
-    "Summary: 1 archive(s), 14 file(s), 7 directory record(s), 4.95 KB compressed, 11.5 KB real",
+    "Summary: 1 archive(s), 14 file(s), 7 directory record(s), 5.01 KB compressed, 11.6 KB real",
     "Unpacked archive in <duration> (preparation <duration>, unpack <duration>)",
   ],
 }
@@ -53,8 +53,8 @@ exports[`archive unpack through a linked directory should write the expected fil
   },
   {
     "path": "followed/linked/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "followed/linked/gameplay/dialogs.xml",
@@ -103,8 +103,8 @@ exports[`archive unpack through a linked directory should write the expected fil
   },
   {
     "path": "packed/cfg.db",
-    "sha256": "55d63c22c49543d6e35b8e085a5ddefce6d0b0ba532ff49224d93591c7ef92a2",
-    "size": 5554,
+    "sha256": "5b97981219f6054a795916140e785d84b54bc7549db2c76bf54ede21d7c00c7f",
+    "size": 5620,
   },
 ]
 `;

@@ -8,7 +8,7 @@ exports[`archive workflow should describe and verify the packed archive 1`] = `
     "Archive root: <sandbox>/packed",
     "Volumes: 1, db",
     "Entries: 14 file(s), 8 directory record(s)",
-    "Size: 4.95 KB compressed, 11.5 KB unpacked",
+    "Size: 5.01 KB compressed, 11.6 KB unpacked",
     "Read archive information in <duration>",
   ],
 }
@@ -82,7 +82,7 @@ exports[`archive workflow should pack the source tree 1`] = `
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 0 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.45 KB written",
+    "Size: 11.6 KB source, 5.51 KB written",
     "Speed: <speed>",
   ],
 }
@@ -97,8 +97,8 @@ exports[`archive workflow should write the expected files 1`] = `
   },
   {
     "path": "packed/fixture.db",
-    "sha256": "8dff8771dc78932001b7c0c421e6d801c21fb7fd43cfe7644ee9d01a966cc53a",
-    "size": 5579,
+    "sha256": "fa192b77bcb345d568a95de5dee5d08bfa96d8aea4c954a2774c548dae95b094",
+    "size": 5645,
   },
   {
     "path": "source/configs/alife.ltx",
@@ -122,8 +122,8 @@ exports[`archive workflow should write the expected files 1`] = `
   },
   {
     "path": "source/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/configs/gameplay/dialogs.xml",

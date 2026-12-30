@@ -15,8 +15,8 @@ exports[`archive verify should write the expected files 1`] = `
 [
   {
     "path": "packed/fixture.db",
-    "sha256": "55d63c22c49543d6e35b8e085a5ddefce6d0b0ba532ff49224d93591c7ef92a2",
-    "size": 5554,
+    "sha256": "5b97981219f6054a795916140e785d84b54bc7549db2c76bf54ede21d7c00c7f",
+    "size": 5620,
   },
 ]
 `;

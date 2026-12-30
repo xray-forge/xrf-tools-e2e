@@ -15,8 +15,8 @@ exports[`archive find should write the expected files 1`] = `
 [
   {
     "path": "packed/fixture.db",
-    "sha256": "8dff8771dc78932001b7c0c421e6d801c21fb7fd43cfe7644ee9d01a966cc53a",
-    "size": 5579,
+    "sha256": "fa192b77bcb345d568a95de5dee5d08bfa96d8aea4c954a2774c548dae95b094",
+    "size": 5645,
   },
   {
     "path": "source/configs/alife.ltx",
@@ -40,8 +40,8 @@ exports[`archive find should write the expected files 1`] = `
   },
   {
     "path": "source/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/configs/gameplay/dialogs.xml",

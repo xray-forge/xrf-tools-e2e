@@ -22,7 +22,7 @@ exports[`gamedata verify resolved DLTX schema should write the expected reports 
     "cache": {
       "bytes": 105,
       "entries": 2,
-      "hits": 4,
+      "hits": 6,
       "misses": 2,
       "refused": 0,
     },
@@ -83,7 +83,7 @@ exports[`gamedata verify resolved DLTX schema should write the expected reports 
     "cache": {
       "bytes": 142,
       "entries": 3,
-      "hits": 6,
+      "hits": 9,
       "misses": 3,
       "refused": 0,
     },
@@ -139,7 +139,7 @@ exports[`gamedata verify resolved DLTX schema should write the expected reports 
 [
   {
     "path": "clean.json",
-    "sha256": "263c47178ca2a196adee0ed9b80e02adf9bc2d8acb78cecdb31469e6a90c0e55",
+    "sha256": "d0b941e12f8e1130dcfc7b94ef90239d8b212ba08097c32947fae53f1526cc91",
     "size": 1168,
   },
   {
@@ -154,7 +154,7 @@ exports[`gamedata verify resolved DLTX schema should write the expected reports 
   },
   {
     "path": "patched.json",
-    "sha256": "596c570a34eaaccefa7b2cb89dbf45e9bccd0fd386f06054455ef3c3dc6d35e2",
+    "sha256": "1da8735212b1ddc21e9b0dfa3cafa4898c75e59b7251a9111ad6b69fe877785d",
     "size": 1640,
   },
   {

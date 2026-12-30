@@ -72,8 +72,8 @@ exports[`archive list shared payloads should report every entry's sharers as der
         "isDirectory": false,
         "name": "configs\\game.ltx",
         "sharedWith": [],
-        "sizeCompressed": 95,
-        "sizeReal": 218,
+        "sizeCompressed": 161,
+        "sizeReal": 297,
         "source": "<sandbox>/packed/fixture.db",
       },
       {
@@ -184,7 +184,7 @@ exports[`archive list shared payloads should say which entries read the same byt
     "configs\\defines.ltx [1.49 KB stored, 3.76 KB unpacked, lzo, <sandbox>/packed/fixture.db]",
     "configs\\evaluation.ltx [244 B stored, 276 B unpacked, lzo, <sandbox>/packed/fixture.db]",
     "configs\\fonts.ltx [0.44 KB stored, 1.97 KB unpacked, lzo, <sandbox>/packed/fixture.db]",
-    "configs\\game.ltx [95 B stored, 218 B unpacked, lzo, <sandbox>/packed/fixture.db]",
+    "configs\\game.ltx [161 B stored, 297 B unpacked, lzo, <sandbox>/packed/fixture.db]",
     "configs\\gameplay\\dialogs.xml [0.49 KB stored, 1.63 KB unpacked, lzo, <sandbox>/packed/fixture.db]",
     "configs\\gameplay\\dialogs_zaton.xml [248 B stored, 548 B unpacked, lzo, <sandbox>/packed/fixture.db]",
     "configs\\misc\\inventory_icons.ltx [0.58 KB stored, 1.1 KB unpacked, lzo, <sandbox>/packed/fixture.db]",
@@ -204,13 +204,13 @@ exports[`archive list shared payloads should write the expected files 1`] = `
 [
   {
     "path": "listing.json",
-    "sha256": "0501c4ee2163688d2f51d5a482f4b071e3bfe7cc3b7d5718da67a2278b009b17",
-    "size": 4154,
+    "sha256": "945bd87dc45c775d29d2e843f35008e9b86f9198c8421e00be972c3a763cc93c",
+    "size": 4155,
   },
   {
     "path": "packed/fixture.db",
-    "sha256": "8a45d69cccff9a04781764cda80becb91913db73ba16df2d9d307ec2055ecbae",
-    "size": 5589,
+    "sha256": "923a73ab04a834b76e0f6b71a36e60bef92298d24be34217244270b4f6f9c7a7",
+    "size": 5655,
   },
   {
     "path": "source/configs/alife.ltx",
@@ -234,8 +234,8 @@ exports[`archive list shared payloads should write the expected files 1`] = `
   },
   {
     "path": "source/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/configs/gameplay/dialogs.xml",

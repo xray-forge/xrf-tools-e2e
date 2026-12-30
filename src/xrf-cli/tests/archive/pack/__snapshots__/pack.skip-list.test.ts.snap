@@ -11,7 +11,7 @@ exports[`archive pack skip list should keep them when the skip list is off 1`] =
     "Packed 16 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 2 stored, 0 aliased, 0 skipped",
-    "Size: 11.5 KB source, 5.49 KB written",
+    "Size: 11.6 KB source, 5.56 KB written",
     "Speed: <speed>",
   ],
 }
@@ -30,7 +30,7 @@ exports[`archive pack skip list should skip editor leftovers by default and warn
     "Packed 14 file(s) into 1 volume(s) in <duration>",
     "Phases: <duration> collecting, <duration> writing, <duration> finalizing",
     "Summary: 14 compressed, 0 stored, 0 aliased, 2 skipped",
-    "Size: 11.5 KB source, 5.43 KB written",
+    "Size: 11.6 KB source, 5.5 KB written",
     "Speed: <speed>",
   ],
 }
@@ -40,13 +40,13 @@ exports[`archive pack skip list should write the expected files 1`] = `
 [
   {
     "path": "kept/a.db",
-    "sha256": "4cb50b39f439aa049db3577d75462a4785d04df9d38d5eefcdfa1ec558bd0511",
-    "size": 5625,
+    "sha256": "4030516f2a0a44bca088eb9b814bb611b2910c48248defce67a1c0114e0213e0",
+    "size": 5691,
   },
   {
     "path": "skipped/a.db",
-    "sha256": "44bdd7e234037eb9513ec99bc5a12e37a5fb83d9e252c6b5f71dbaafaa1d4a2a",
-    "size": 5565,
+    "sha256": "5e4d5439970b1e9e587fcea1a429ff80e030e5335a24f1d2ac1d2800b151142e",
+    "size": 5633,
   },
   {
     "path": "source/alife.ltx",
@@ -70,8 +70,8 @@ exports[`archive pack skip list should write the expected files 1`] = `
   },
   {
     "path": "source/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "source/gameplay/dialogs.xml",

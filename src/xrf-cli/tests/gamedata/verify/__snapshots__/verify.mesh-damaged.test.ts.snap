@@ -73,8 +73,8 @@ exports[`gamedata verify meets a damaged mesh tree should write nothing of its o
   },
   {
     "path": "gamedata/configs/game.ltx",
-    "sha256": "c502a7d26aff39902fcd3631e65c37b732a8e85470aff4267cbb04f36a30184b",
-    "size": 218,
+    "sha256": "e724b1bb578ed510e2f231b7bb2ed1fca75baac7e988cf5d58ccaae56ca91254",
+    "size": 297,
   },
   {
     "path": "gamedata/configs/gameplay/dialogs.xml",
