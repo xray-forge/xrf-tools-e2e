@@ -16,7 +16,7 @@ exports[`ltx format on patch files should leave every file untouched when only c
 [
   {
     "path": "configs/items/w_ak74.ltx",
-    "sha256": "e32c0c1d31c661975bc01cfb54fe4a433ff939418a622789cb3109ba1f6a1549",
+    "sha256": "1832af5fa366c153b39c80d37d453a9e29d83693ff849d3172315d9783c594ed",
     "size": 69,
   },
   {
@@ -40,9 +40,9 @@ exports[`ltx format on patch files should leave every file untouched when only c
     "size": 194,
   },
   {
-    "path": "configs/weapons.scheme.ltx",
-    "sha256": "821dda27690b3520a0413e83615db0ac50ac29468caf21856d8d46b8ed8beba3",
-    "size": 354,
+    "path": "configs/weapons.schema.ltx",
+    "sha256": "ff737901d3340e99a4207a928fab9b9348456b3be066210f3324fa23d33a1486",
+    "size": 311,
   },
 ]
 `;

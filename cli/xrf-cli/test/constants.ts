@@ -32,19 +32,19 @@ export const CLI_GAMEDATA_DLTX_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "
 export const CLI_LTX_UNFORMATTED_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-unformatted");
 
 /**
- * Root of the committed config tree that declares LTX schemes and fails them.
+ * Root of the committed config tree that declares LTX schemas and breaks them.
  */
-export const CLI_LTX_SCHEMES_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-schemes");
+export const CLI_LTX_SCHEMAS_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-schemas");
 
 /**
- * Root of the committed config tree where a DLTX patch breaks a section the scheme accepts on disk.
+ * Root of the committed config tree where a DLTX patch breaks a section the schema accepts on disk.
  */
-export const CLI_LTX_SCHEMES_DLTX_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-schemes-dltx");
+export const CLI_LTX_SCHEMAS_DLTX_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-schemas-dltx");
 
 /**
- * Root of the committed config tree whose scheme declarations are assembled by a scheme root.
+ * Root of the committed config tree whose schemas inherit from one another across files.
  */
-export const CLI_LTX_SCHEME_ASSEMBLY_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-scheme-assembly");
+export const CLI_LTX_SCHEMA_FILES_ROOT: string = path.resolve(CLI_RESOURCES_ROOT, "./ltx-schema-files");
 
 /**
  * Root of the committed gamedata tree whose characters, profiles and info portions offer its dialogs.
@@ -153,33 +153,33 @@ export function ltxUnformatted(relative: string = ""): string {
 }
 
 /**
- * Refers to a file in the committed scheme-declaring config tree.
+ * Refers to a file in the committed config tree with schemas.
  *
  * @param relative - Path relative to that tree's root, for example `configs`.
  * @returns Absolute path.
  */
-export function ltxSchemes(relative: string = ""): string {
-  return relative ? path.resolve(CLI_LTX_SCHEMES_ROOT, relative) : CLI_LTX_SCHEMES_ROOT;
+export function ltxSchemas(relative: string = ""): string {
+  return relative ? path.resolve(CLI_LTX_SCHEMAS_ROOT, relative) : CLI_LTX_SCHEMAS_ROOT;
 }
 
 /**
- * Refers to a file in the committed scheme tree a DLTX patch breaks.
+ * Refers to a file in the committed config tree that a DLTX patch breaks.
  *
  * @param relative - Path relative to that tree's root, for example `configs`.
  * @returns Absolute path.
  */
-export function ltxSchemesDltx(relative: string = ""): string {
-  return relative ? path.resolve(CLI_LTX_SCHEMES_DLTX_ROOT, relative) : CLI_LTX_SCHEMES_DLTX_ROOT;
+export function ltxSchemasDltx(relative: string = ""): string {
+  return relative ? path.resolve(CLI_LTX_SCHEMAS_DLTX_ROOT, relative) : CLI_LTX_SCHEMAS_DLTX_ROOT;
 }
 
 /**
- * Refers to a file in the committed tree whose declarations are assembled by a scheme root.
+ * Refers to a file in the committed tree whose schemas inherit from one another across files.
  *
  * @param relative - Path relative to that tree's root, for example `configs`.
  * @returns Absolute path.
  */
-export function ltxSchemeAssembly(relative: string = ""): string {
-  return relative ? path.resolve(CLI_LTX_SCHEME_ASSEMBLY_ROOT, relative) : CLI_LTX_SCHEME_ASSEMBLY_ROOT;
+export function ltxSchemaFiles(relative: string = ""): string {
+  return relative ? path.resolve(CLI_LTX_SCHEMA_FILES_ROOT, relative) : CLI_LTX_SCHEMA_FILES_ROOT;
 }
 
 /**

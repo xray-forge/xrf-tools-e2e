@@ -1,0 +1,20 @@
+; Every section here passes. [wpn_child] has no $schema line of its own - it inherits one, together
+; with the fields it does not restate, which is what makes an inherited section verifiable at all.
+
+[wpn_base]
+$schema = $weapon
+cost = 100
+ammo_class = ammo_9x18
+kind = pistol
+
+[wpn_child]:wpn_base
+cost = 4000
+kind = rifle
+ammo_class = ammo_545x39, ammo_545x39_ap
+upgrade_scheme = wpn_child_upgrades
+description = inherits the schema it never names
+
+[wpn_child_upgrades]
+$schema = $upgrade_grid
+level_1 = 1
+level_2 = 2

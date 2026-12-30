@@ -1,0 +1,20 @@
+; Schemas of the configs beside this file.
+;
+; Kept in one file so a finding can be read against the rule that raised it: [$weapon] refuses a field
+; it does not name and demands every one that is not optional, [$ammo] allows other fields with
+; `* = any`, and [$upgrade_grid] types arbitrary keys with `* = u32`.
+
+[$weapon]
+cost = u32
+ammo_class = string[]
+kind = { enum = [pistol, rifle, shotgun] }
+upgrade_scheme = ?section
+description = ?string
+
+[$ammo]
+cost = u32
+box_size = u8
+* = any
+
+[$upgrade_grid]
+* = u32

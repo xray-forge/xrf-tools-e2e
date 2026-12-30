@@ -29,7 +29,7 @@ exports[`ltx verify --dltx should refuse patch files without the flag 1`] = `
     "Verifying LTX configs in <resources>/gamedata-dltx/configs",
     "Verify path: <resources>/gamedata-dltx/configs",
     "Checked 6 files, 3 sections in <duration>",
-    "Verified 33.33%, 3 files, 1 sections, 2 fields",
+    "Verified 33.33%, 3 files, 1 sections, 3 fields",
     "Found 3 finding(s)",
   ],
 }

@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas should report every finding with its section, field and rule 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Ltx schema error in '<resources>/ltx-schemas/configs/standalone.ltx' [ammo_9x18] cost : 'free' is no whole number from 0 to 4294967295",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/standalone.ltx' [ammo_9x18] box_size : '300' is no whole number from 0 to 255",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_broken] cost : 'expensive' is no whole number from 0 to 4294967295",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_broken] kind : 'launcher' is none of pistol, rifle, shotgun",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_broken] unexpected_field : is not in the schema",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_broken] ammo_class : is missing",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_incomplete] ammo_class : is missing",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_incomplete] kind : is missing",
+    "Ltx schema error in '<resources>/ltx-schemas/configs/items/w_broken.ltx' resolved from '<resources>/ltx-schemas/configs/system.ltx' [wpn_undeclared_schema] : names the schema '$no_such_schema', which no file declares",
+    "Check 'ltx' is failed with 9 finding(s)",
+    "Check failed: 9 finding(s)",
+  ],
+  "stdout": [
+    "Verifying LTX configs in <resources>/ltx-schemas/configs",
+    "Verify path: <resources>/ltx-schemas/configs",
+    "Checked 5 files, 8 sections in <duration>",
+    "Verified 87.50%, 2 files, 7 sections, 16 fields",
+    "Found 9 finding(s)",
+  ],
+}
+`;
+
+exports[`ltx verify schemas should write nothing 1`] = `[]`;

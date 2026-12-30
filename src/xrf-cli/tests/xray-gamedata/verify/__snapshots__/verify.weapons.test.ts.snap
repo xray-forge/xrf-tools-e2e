@@ -138,7 +138,7 @@ exports[`xray-gamedata verify weapons should record readable reports and only ex
   },
   {
     "path": "missing/configs/system.ltx",
-    "sha256": "aa86fb915fce47bc71b0b84984254c1a96dcf7b9b95f551a5261a057991358f1",
+    "sha256": "2d887fff5459fe1932e924e4311ce73701efa995aad4389b1dfbb756505534fd",
     "size": 336,
   },
   {
@@ -163,7 +163,7 @@ exports[`xray-gamedata verify weapons should record readable reports and only ex
   },
   {
     "path": "valid/configs/system.ltx",
-    "sha256": "c644e885e66ffab0bedc205a62242d2505d25a3744a7e29aa08468cf4e800ec1",
+    "sha256": "d40c21fd2fa7bdf2a34fdc5d80a3ceecc43209eaa35d15d8612854651f99b0d5",
     "size": 341,
   },
   {

@@ -10,8 +10,8 @@ describe("xray-gamedata verify read tracing", () => {
   let inputs: Array<ManifestFile>;
 
   beforeAll(() => {
-    box.write("gamedata/configs/system.ltx", "[section]\r\n$scheme = $test\r\nvalue = 1\r\n");
-    box.write("gamedata/configs/test.scheme.ltx", "[$test]\r\n$strict = true\r\nvalue = u32\r\n");
+    box.write("gamedata/configs/system.ltx", "[section]\r\n$schema = $test\r\nvalue = 1\r\n");
+    box.write("gamedata/configs/test.schema.ltx", "[$test]\r\nvalue = u32\r\n");
     inputs = box.manifest();
 
     normal = box.run("xray-gamedata verify", [
@@ -47,13 +47,13 @@ describe("xray-gamedata verify read tracing", () => {
           },
         ],
         reads: {
-          bytes: 154,
+          bytes: 144,
           paths: 2,
-          reads: 4,
-          uniqueBytes: 77,
+          reads: 5,
+          uniqueBytes: 61,
           hottest: [
+            { path: "configs\\test.schema.ltx", reads: 3, bytes: 66 },
             { path: "configs\\system.ltx", reads: 2, bytes: 78 },
-            { path: "configs\\test.scheme.ltx", reads: 2, bytes: 76 },
           ],
         },
       },

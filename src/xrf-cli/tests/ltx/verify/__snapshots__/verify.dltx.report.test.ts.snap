@@ -59,7 +59,7 @@ exports[`ltx verify --dltx report should report the errors standard rules find i
   },
   "exitCode": 3,
   "result": {
-    "checkedFields": 2,
+    "checkedFields": 3,
     "checkedSections": 1,
     "checks": [
       {

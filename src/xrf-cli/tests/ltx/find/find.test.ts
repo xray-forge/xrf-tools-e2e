@@ -51,7 +51,7 @@ describe("ltx find", () => {
     box.copyIn(gamedataDltx("configs/items"), "stage/configs/items");
     box.run("archive pack", [box.at("stage"), "--dest", box.at("install/database"), "--name", "gamedata"]);
 
-    for (const name of ["system.ltx", "weapons.scheme.ltx", "mod_system_aaa.ltx", "mod_system_xxx.ltx"]) {
+    for (const name of ["system.ltx", "weapons.schema.ltx", "mod_system_aaa.ltx", "mod_system_xxx.ltx"]) {
       box.copyIn(gamedataDltx(`configs/${name}`), `install/gamedata/configs/${name}`);
     }
 

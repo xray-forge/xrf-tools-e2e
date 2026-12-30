@@ -20,9 +20,9 @@ exports[`xray-gamedata verify read tracing should record the trace and expected 
   "exitCode": 0,
   "result": {
     "cache": {
-      "bytes": 77,
+      "bytes": 61,
       "entries": 2,
-      "hits": 8,
+      "hits": 4,
       "misses": 2,
       "refused": 0,
     },
@@ -56,22 +56,22 @@ exports[`xray-gamedata verify read tracing should record the trace and expected 
       "subject": null,
     },
     "reads": {
-      "bytes": 154,
+      "bytes": 144,
       "hottest": [
+        {
+          "bytes": 66,
+          "path": "configs\\test.schema.ltx",
+          "reads": 3,
+        },
         {
           "bytes": 78,
           "path": "configs\\system.ltx",
           "reads": 2,
         },
-        {
-          "bytes": 76,
-          "path": "configs\\test.scheme.ltx",
-          "reads": 2,
-        },
       ],
       "paths": 2,
-      "reads": 4,
-      "uniqueBytes": 77,
+      "reads": 5,
+      "uniqueBytes": 61,
     },
     "skippedMounts": [],
     "status": "passed",
@@ -83,22 +83,22 @@ exports[`xray-gamedata verify read tracing should record the trace and expected 
 [
   {
     "path": "gamedata/configs/system.ltx",
-    "sha256": "022b9e484116b5ae3ceb29917b40201f70ee6fab7478fd71f60b651b9185a026",
+    "sha256": "41b556a6c3646322e596156d5eb478c33d9666ef8f3943822c86d89ac649737c",
     "size": 39,
   },
   {
-    "path": "gamedata/configs/test.scheme.ltx",
-    "sha256": "06b903dfe40786a8726fcc22cc323ba2da5a90e9698df7de414b4dccfa7e065f",
-    "size": 38,
+    "path": "gamedata/configs/test.schema.ltx",
+    "sha256": "32caa6b87a42602436cdad59606da9c3ad8cec3cdf302d8d9a2f017d5a59c843",
+    "size": 22,
   },
   {
     "path": "normal.json",
-    "sha256": "a90522319909572e77d8350b5af476500d42a1c5a944622740c72ecfffb32258",
+    "sha256": "3923b2f17900f7624063605f292a71cf56fe2ac4fc1126b5d4fd9a15b8b387f7",
     "size": 1172,
   },
   {
     "path": "traced.json",
-    "sha256": "efebb1484fb68968877ecaa0408846b07095d50a6012cbb52aa80b953b845c33",
+    "sha256": "e49589fd48f9215a7ab3c4aec55e7c0b9a26f39a0b6500c20e4da9bbebfeaac0",
     "size": 1518,
   },
 ]

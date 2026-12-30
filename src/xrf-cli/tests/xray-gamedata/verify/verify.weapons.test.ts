@@ -10,7 +10,7 @@ const VALID_SYSTEM = [
   "[wpn_test]",
   "class = WP_AK74",
   "weapon_class = assault_rifle",
-  "$scheme = $item_weapon",
+  "$schema = $item_weapon",
   "visual = dynamics\\devices\\dev_bolt\\dev_bolt_hud",
   "hud = wpn_test_hud",
   "snd_draw = $no_sound",

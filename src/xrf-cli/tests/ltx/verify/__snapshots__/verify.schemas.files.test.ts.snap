@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas of several files should find nothing wrong in the tree 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Verifying LTX configs in <resources>/ltx-schema-files/configs",
+    "Verify path: <resources>/ltx-schema-files/configs",
+    "Checking <resources>/ltx-schema-files/configs/system.ltx [wpn_ak74] class",
+    "Checking <resources>/ltx-schema-files/configs/system.ltx [wpn_ak74] cost",
+    "Checking <resources>/ltx-schema-files/configs/system.ltx [wounded@guard] hp",
+    "Checked 4 files, 3 sections in <duration>",
+    "Verified 66.67%, 1 files, 2 sections, 3 fields",
+    "Found 0 finding(s)",
+    "LTX verification: passed",
+  ],
+}
+`;

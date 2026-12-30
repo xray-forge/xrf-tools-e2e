@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from "@jest/globals";
 
 import { gamedataDltx } from "#/xrf-cli/test/constants";
-import { Sandbox } from "#/xrf-cli/test/sandbox";
+import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
 /**
  * What each dialect reports to a machine for the same config tree.
@@ -31,11 +31,11 @@ describe("ltx verify --dltx report", () => {
   });
 
   it("should verify the field only the patch supplies", () => {
-    // The observable proof that the patch was applied rather than merely tolerated. `patched_by` is
-    // declared by the scheme and written only in `mod_system_xxx.ltx`, so three verified fields means
-    // the patch reached the resolved section; two would mean it did not.
-    const report = box.json("dltx.json") as { result: { checkedFields: number } };
+    // The observable proof that the patch was applied rather than merely tolerated: `patched_by` is written only in
+    // `mod_system_xxx.ltx`, and is optional, so its absence would be no finding. The count of fields proves nothing,
+    // since the patch also deletes one.
+    const verbose: CliResult = box.run("ltx verify", [gamedataDltx("configs"), "--dltx", "--verbose"]);
 
-    expect(report.result.checkedFields).toBe(3);
+    expect(verbose.stdout.join("\n")).toContain("[wpn_ak74] patched_by");
   });
 });

@@ -1,0 +1,16 @@
+; Nothing in this file is valid, and it is reached through an #include, so the findings it raises
+; name this path and the entry point that it was resolved from.
+
+[wpn_broken]
+$schema = $weapon
+cost = expensive
+kind = launcher
+unexpected_field = 1
+
+[wpn_incomplete]
+$schema = $weapon
+cost = 500
+
+[wpn_undeclared_schema]
+$schema = $no_such_schema
+cost = 1

@@ -1,0 +1,101 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas --dltx report should report a valid section and an unreadable patch under standard rules 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "ltx",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "checkedFields": 2,
+    "checkedSections": 1,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Syntax error: 4:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
+            "ruleId": "ltx.unreadable",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas-dltx/configs/mod_system_xxx.ltx",
+          },
+        ],
+        "id": "ltx",
+        "status": "failed",
+      },
+    ],
+    "invalidSections": 0,
+    "skippedSections": 1,
+    "startupDuration": "<duration>",
+    "status": "failed",
+    "totalFiles": 2,
+    "totalSections": 2,
+    "validSections": 1,
+  },
+}
+`;
+
+exports[`ltx verify schemas --dltx report should report the schema findings the dialect uncovered 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "ltx",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "checkedFields": 1,
+    "checkedSections": 1,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "[wpn_ak74] cost: 'expensive' is no whole number from 0 to 4294967295",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas-dltx/configs/items/w_ak74.ltx",
+          },
+          {
+            "message": "[wpn_ak74] rpm: is missing",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas-dltx/configs/items/w_ak74.ltx",
+          },
+        ],
+        "id": "ltx",
+        "status": "failed",
+      },
+    ],
+    "invalidSections": 1,
+    "skippedSections": 1,
+    "startupDuration": "<duration>",
+    "status": "failed",
+    "totalFiles": 1,
+    "totalSections": 2,
+    "validSections": 0,
+  },
+}
+`;

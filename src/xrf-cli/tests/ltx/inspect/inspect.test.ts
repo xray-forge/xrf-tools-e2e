@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it } from "@jest/globals";
 
-import { ltxSchemes } from "#/xrf-cli/test/constants";
+import { ltxSchemas } from "#/xrf-cli/test/constants";
 import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
 
 /**
@@ -9,7 +9,7 @@ import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
  * @remarks
  * The question this command exists to answer is not what a value is - `ltx verify` reads the same
  * tree - but where it is written, which is the one thing a resolved config cannot say for itself.
- * `ltx-schemes` is the fixture for it because `[wpn_child]` and `[wpn_base]` sit in the same file,
+ * `ltx-schemas` is the fixture for it because `[wpn_child]` and `[wpn_base]` sit in the same file,
  * so an inherited field and a written one differ by their section and not by their path.
  */
 describe("ltx inspect", () => {
@@ -19,7 +19,7 @@ describe("ltx inspect", () => {
   let said: string;
 
   beforeAll(() => {
-    child = box.run("ltx inspect", [ltxSchemes("configs"), "--section", "wpn_child"]);
+    child = box.run("ltx inspect", [ltxSchemas("configs"), "--section", "wpn_child"]);
     said = [...child.stdout, ...child.stderr].join("\n");
   });
 
@@ -28,7 +28,7 @@ describe("ltx inspect", () => {
   });
 
   it("should name the section a field was inherited from, not the file", () => {
-    // `$scheme` is the one field `[wpn_child]` does not restate. Both sections are written in
+    // `$schema` is the one field `[wpn_child]` does not restate. Both sections are written in
     // `items\w_base.ltx`, so naming only a file would leave this indistinguishable from a field the
     // child writes itself - which is why the record carries the section.
     expect(said).toContain("inherited from [wpn_base]");
@@ -48,7 +48,7 @@ describe("ltx inspect", () => {
   });
 
   it("should refuse a section no entry point declares", () => {
-    const missing: CliResult = box.run("ltx inspect", [ltxSchemes("configs"), "--section", "wpn_nothing"], {
+    const missing: CliResult = box.run("ltx inspect", [ltxSchemas("configs"), "--section", "wpn_nothing"], {
       expectExit: 1,
     });
 
@@ -59,7 +59,7 @@ describe("ltx inspect", () => {
 
   it("should deposit the same explanation through a report", () => {
     box.run("ltx inspect", [
-      ltxSchemes("configs"),
+      ltxSchemas("configs"),
       "--section",
       "wpn_child",
       "--silent",

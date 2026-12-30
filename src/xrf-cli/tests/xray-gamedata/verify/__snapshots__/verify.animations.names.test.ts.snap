@@ -191,7 +191,7 @@ exports[`xray-gamedata verify named HUD animations should write only its fixture
   },
   {
     "path": "missing/configs/system.ltx",
-    "sha256": "553552453d078e806f7fe594b5aeeb54155786cb71da17b795edb166d0f7f9eb",
+    "sha256": "ca438a30445c70e1367b55bfbf9f6072fb7fccf3eed9e3b28883c4bab1155fa1",
     "size": 270,
   },
   {
@@ -211,7 +211,7 @@ exports[`xray-gamedata verify named HUD animations should write only its fixture
   },
   {
     "path": "valid/configs/system.ltx",
-    "sha256": "b04e7af168dcd37ef0846c38de28cc4ab6b84d5aaa20ce947c37be07be8c282a",
+    "sha256": "3f8ecd8a97650ef6bcd68c39766ea4e539f4d9c2636a6bd6777dd54b9ad36240",
     "size": 267,
   },
   {

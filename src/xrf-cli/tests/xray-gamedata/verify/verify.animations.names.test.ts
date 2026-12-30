@@ -18,7 +18,7 @@ function system(requestedMotion: string): string {
     "[wpn_test]",
     "class = WP_TEST",
     "weapon_class = rifle",
-    "$scheme = $item_weapon",
+    "$schema = $item_weapon",
     "hud = wpn_test_hud",
     "",
     "[wpn_test_hud]",

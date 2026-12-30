@@ -20,9 +20,9 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
   "exitCode": 0,
   "result": {
     "cache": {
-      "bytes": 105,
+      "bytes": 89,
       "entries": 2,
-      "hits": 7,
+      "hits": 3,
       "misses": 2,
       "refused": 0,
     },
@@ -81,9 +81,9 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
   "exitCode": 3,
   "result": {
     "cache": {
-      "bytes": 142,
+      "bytes": 126,
       "entries": 3,
-      "hits": 10,
+      "hits": 6,
       "misses": 3,
       "refused": 0,
     },
@@ -106,13 +106,13 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
         "duration": "<duration>",
         "findings": [
           {
-            "message": "[wpn_test] cost: Invalid value, unsigned 32 bit number is expected, got 'expensive'",
+            "message": "[wpn_test] cost: 'expensive' is no whole number from 0 to 4294967295",
             "ruleId": "ltx.schema",
             "severity": "failure",
             "subject": "configs/system.ltx",
           },
           {
-            "message": "[wpn_test] rpm: Required field was not provided",
+            "message": "[wpn_test] rpm: is missing",
             "ruleId": "ltx.schema",
             "severity": "failure",
             "subject": "configs/system.ltx",
@@ -139,23 +139,23 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
 [
   {
     "path": "clean.json",
-    "sha256": "f5bc5557fb837c814f943ff85f7b6b81d84d88233170816147d2fb82727cf8b0",
-    "size": 1173,
+    "sha256": "21641fc2bb0387017d98a52fd3b7443697a7d33d2f094b78fb3366f53a94fc4b",
+    "size": 1172,
   },
   {
     "path": "clean/configs/system.ltx",
-    "sha256": "92f05114f93ab718620caca0cfa2bb38914943871fa36634e587413c62416cf0",
+    "sha256": "4d82b2de8e4ec95c7cf59b912f9238b79192d8a587c2ec29fc264966df4b3001",
     "size": 55,
   },
   {
-    "path": "clean/configs/weapons.scheme.ltx",
-    "sha256": "b3cb7d5f23673f9f28b405a6d6854e10542a230523c6e6db78ca46be253c59ab",
-    "size": 50,
+    "path": "clean/configs/weapons.schema.ltx",
+    "sha256": "c7f39817c7bbdb521dd26132b821376ce8b1a6fe40c78d9bdd9825736362f7bf",
+    "size": 34,
   },
   {
     "path": "patched.json",
-    "sha256": "ebbd183bd98a03adf03b292d82db29fcfe01e191cd19b823d1ea42044c440b34",
-    "size": 1646,
+    "sha256": "8303c9413172a9482f694a1f0a8857b63365645813a8259851f184e01b9fb950",
+    "size": 1609,
   },
   {
     "path": "patched/configs/mod_system_test.ltx",
@@ -164,13 +164,13 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
   },
   {
     "path": "patched/configs/system.ltx",
-    "sha256": "92f05114f93ab718620caca0cfa2bb38914943871fa36634e587413c62416cf0",
+    "sha256": "4d82b2de8e4ec95c7cf59b912f9238b79192d8a587c2ec29fc264966df4b3001",
     "size": 55,
   },
   {
-    "path": "patched/configs/weapons.scheme.ltx",
-    "sha256": "b3cb7d5f23673f9f28b405a6d6854e10542a230523c6e6db78ca46be253c59ab",
-    "size": 50,
+    "path": "patched/configs/weapons.schema.ltx",
+    "sha256": "c7f39817c7bbdb521dd26132b821376ce8b1a6fe40c78d9bdd9825736362f7bf",
+    "size": 34,
   },
 ]
 `;

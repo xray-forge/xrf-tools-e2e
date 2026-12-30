@@ -8,8 +8,8 @@ describe("xray-gamedata verify resolved DLTX schema", () => {
   let inputs: Array<ManifestFile>;
 
   beforeAll(() => {
-    box.write("clean/configs/system.ltx", "[wpn_test]\r\n$scheme = $weapon\r\ncost = 4000\r\nrpm = 600\r\n");
-    box.write("clean/configs/weapons.scheme.ltx", "[$weapon]\r\n$strict = true\r\ncost = u32\r\nrpm = u16\r\n");
+    box.write("clean/configs/system.ltx", "[wpn_test]\r\n$schema = $weapon\r\ncost = 4000\r\nrpm = 600\r\n");
+    box.write("clean/configs/weapons.schema.ltx", "[$weapon]\r\ncost = u32\r\nrpm = u16\r\n");
     box.copyIn(box.at("clean"), "patched");
     box.write("patched/configs/mod_system_test.ltx", "![wpn_test]\r\ncost = expensive\r\n!rpm\r\n");
     inputs = box.manifest();
@@ -58,13 +58,13 @@ describe("xray-gamedata verify resolved DLTX schema", () => {
                 subject: "configs/system.ltx",
                 ruleId: "ltx.schema",
                 severity: "failure",
-                message: "[wpn_test] cost: Invalid value, unsigned 32 bit number is expected, got 'expensive'",
+                message: "[wpn_test] cost: 'expensive' is no whole number from 0 to 4294967295",
               },
               {
                 subject: "configs/system.ltx",
                 ruleId: "ltx.schema",
                 severity: "failure",
-                message: "[wpn_test] rpm: Required field was not provided",
+                message: "[wpn_test] rpm: is missing",
               },
             ],
           },
@@ -73,7 +73,7 @@ describe("xray-gamedata verify resolved DLTX schema", () => {
     });
   });
 
-  it("should preserve the base, scheme and patch bytes", () => {
+  it("should preserve the base, schema and patch bytes", () => {
     expect(box.manifest().filter((file) => file.path.startsWith("clean/") || file.path.startsWith("patched/"))).toEqual(
       inputs
     );

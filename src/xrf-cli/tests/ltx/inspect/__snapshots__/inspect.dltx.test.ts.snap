@@ -25,7 +25,7 @@ exports[`ltx inspect dltx should deposit the same explanation through a report 1
       "entry": "system.ltx",
       "fields": [
         {
-          "key": "$scheme",
+          "key": "$schema",
           "origin": {
             "depth": 1,
             "file": "w_ak74.ltx",
@@ -84,7 +84,7 @@ exports[`ltx inspect dltx should explain every field the dialect resolved 1`] = 
     "[wpn_ak74] resolved from system.ltx (dltx)",
     "  declared in items\\w_ak74.ltx",
     "  inherits wpn_base",
-    "  $scheme    = $wpn_patched          set by w_ak74.ltx (depth 1)",
+    "  $schema    = $wpn_patched          set by w_ak74.ltx (depth 1)",
     "  ammo_class = ammo_a,ammo_b,ammo_c  set by mod_system_aaa.ltx ('>', depth -200)",
     "  cost       = 9000                  set by mod_system_xxx.ltx (depth -400)",
     "  patched_by = mod_system_xxx.ltx    set by mod_system_xxx.ltx (depth -400)",

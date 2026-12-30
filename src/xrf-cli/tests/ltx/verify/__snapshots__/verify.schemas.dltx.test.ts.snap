@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas --dltx should fail the resolved section with the flag 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Ltx schema error in '<resources>/ltx-schemas-dltx/configs/items/w_ak74.ltx' resolved from '<resources>/ltx-schemas-dltx/configs/system.ltx' [wpn_ak74] cost : 'expensive' is no whole number from 0 to 4294967295",
+    "Ltx schema error in '<resources>/ltx-schemas-dltx/configs/items/w_ak74.ltx' resolved from '<resources>/ltx-schemas-dltx/configs/system.ltx' [wpn_ak74] rpm : is missing",
+    "Check 'ltx' is failed with 2 finding(s)",
+    "Check failed: 2 finding(s)",
+  ],
+  "stdout": [
+    "Verifying LTX configs in <resources>/ltx-schemas-dltx/configs",
+    "Verify path: <resources>/ltx-schemas-dltx/configs",
+    "Checked 4 files, 2 sections in <duration>",
+    "Verified 50.00%, 1 files, 1 sections, 1 fields",
+    "Found 2 finding(s)",
+  ],
+}
+`;
+
+exports[`ltx verify schemas --dltx should refuse the patch file and judge the section unpatched without the flag 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Ltx unreadable entry in '<resources>/ltx-schemas-dltx/configs/mod_system_xxx.ltx' : Syntax error: 4:1 Found DLTX section '![wpn_ak74]', which needs the dltx dialect; rerun with --dltx to evaluate patch files",
+    "Check 'ltx' is failed with 1 finding(s)",
+    "Check failed: 1 finding(s)",
+  ],
+  "stdout": [
+    "Verifying LTX configs in <resources>/ltx-schemas-dltx/configs",
+    "Verify path: <resources>/ltx-schemas-dltx/configs",
+    "Checked 4 files, 2 sections in <duration>",
+    "Verified 50.00%, 2 files, 1 sections, 2 fields",
+    "Found 1 finding(s)",
+  ],
+}
+`;
+
+exports[`ltx verify schemas --dltx should write nothing in either mode 1`] = `[]`;

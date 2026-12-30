@@ -1,0 +1,96 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas report should report every finding and the coverage it reached 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "ltx",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "checkedFields": 16,
+    "checkedSections": 7,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "[wpn_broken] ammo_class: is missing",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_broken] cost: 'expensive' is no whole number from 0 to 4294967295",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_broken] kind: 'launcher' is none of pistol, rifle, shotgun",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_broken] unexpected_field: is not in the schema",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_incomplete] ammo_class: is missing",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_incomplete] kind: is missing",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[wpn_undeclared_schema]: names the schema '$no_such_schema', which no file declares",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/items/w_broken.ltx",
+          },
+          {
+            "message": "[ammo_9x18] box_size: '300' is no whole number from 0 to 255",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/standalone.ltx",
+          },
+          {
+            "message": "[ammo_9x18] cost: 'free' is no whole number from 0 to 4294967295",
+            "ruleId": "ltx.schema",
+            "severity": "failure",
+            "subject": "<resources>/ltx-schemas/configs/standalone.ltx",
+          },
+        ],
+        "id": "ltx",
+        "status": "failed",
+      },
+    ],
+    "invalidSections": 4,
+    "skippedSections": 1,
+    "startupDuration": "<duration>",
+    "status": "failed",
+    "totalFiles": 2,
+    "totalSections": 8,
+    "validSections": 3,
+  },
+}
+`;

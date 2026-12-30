@@ -6,7 +6,7 @@ import { before, describe, it } from "mocha";
 import { EDITOR_RESOURCES_ROOT } from "#/xrf-editor/test/wdio.conf";
 import { closeTool } from "#/xrf-editor/test/window-menu";
 
-/** The committed fixture: one entry point, the file it includes, a scheme declaration, and a broken parent. */
+/** The committed fixture: one entry point, the file it includes, a schema file, and a broken parent. */
 const CONFIGS: string = path.resolve(EDITOR_RESOURCES_ROOT, "gamedata/configs");
 
 /** Where the open form reads a remembered path from, which is the only way a spec can fill a read-only field. */
@@ -33,19 +33,19 @@ describe("configs explorer", () => {
     const menu = $('[data-testid="configs-menu"]');
 
     await expect(menu).toHaveText(expect.stringContaining("system.ltx"));
-    await expect(menu).toHaveText(expect.stringContaining("weapons.scheme.ltx"));
+    await expect(menu).toHaveText(expect.stringContaining("weapons.schema.ltx"));
 
     // The role is the answer this tree gives that a filesystem listing cannot: which config resolves on its own, and
     // which one declares the rules the others are judged by. It is the icon's tint, so the title is where it is
     // readable - the row's own text is the file name and nothing else.
     await expect(menu.$('[title^="Entry point"]')).toBeExisting();
-    await expect(menu.$('[title^="Scheme declaration"]')).toBeExisting();
+    await expect(menu.$('[title^="Schema file"]')).toBeExisting();
   });
 
   it("reads a config and colours what only the parser knows", async () => {
     // Double click, because selecting is inert: arrow keys move the selection and reading every row they cross would
     // resolve a config per keystroke. Exact text on the label span, since a partial match on the row would also match
-    // `weapons.scheme.ltx`.
+    // `weapons.schema.ltx`.
     await $('[data-testid="configs-menu"]').$("span=system.ltx").doubleClick();
 
     const view = $('[data-testid="configs-document-view"]');
@@ -93,27 +93,27 @@ describe("configs explorer", () => {
     await expect(resolved).toHaveText(expect.stringContaining("[wpn_base]"));
     await expect(resolved).toHaveText(expect.stringContaining("written here"));
 
-    // `wpn_child` inherits `$scheme` and restates the rest, so the resolved child names the section it came from.
+    // `wpn_child` inherits `$schema` and restates the rest, so the resolved child names the section it came from.
     await $('[data-testid="configs-sections-panel"]').$("span=wpn_child").click();
 
     await expect(resolved).toHaveText(expect.stringContaining("inherited from [wpn_base]"));
   });
 
   it("says what judges the selected section, binding and all", async () => {
-    // `wpn_child` declares no `$scheme` of its own. Nothing in the text of its header says it is a weapon, and the
+    // `wpn_child` has no `$schema` line of its own. Nothing in the text of its header says it is a weapon, and the
     // resolution is what knows - which is the answer this panel exists to give.
     await $('[data-testid="configs-sections-panel"]').$("span=wpn_child").click();
-    await $('[aria-label="Scheme"]').click();
+    await $('[aria-label="Schema"]').click();
 
-    const scheme = $('[data-testid="configs-scheme-panel"]');
+    const schema = $('[data-testid="configs-schema-panel"]');
 
-    await scheme.waitForExist({ timeout: 10_000 });
+    await schema.waitForExist({ timeout: 10_000 });
 
-    await expect(scheme).toHaveText(expect.stringContaining("$weapon"));
-    await expect(scheme).toHaveText(expect.stringContaining("inherited from wpn_base"));
+    await expect(schema).toHaveText(expect.stringContaining("$weapon"));
+    await expect(schema).toHaveText(expect.stringContaining("inherited from [wpn_base]"));
     // The declared type beside the value the section supplies, which is the whole point of a typed inspector.
-    await expect(scheme).toHaveText(expect.stringContaining("u32"));
-    await expect(scheme).toHaveText(expect.stringContaining("4000"));
+    await expect(schema).toHaveText(expect.stringContaining("u32"));
+    await expect(schema).toHaveText(expect.stringContaining("4000"));
   });
 
   it("lists what is wrong with the whole root and opens the config a finding names", async () => {
@@ -123,7 +123,7 @@ describe("configs explorer", () => {
 
     await problems.waitForExist({ timeout: 20_000 });
 
-    // `w_bad.ltx` is reached through the wildcard include, so its scheme failure is found by verifying the root and
+    // `w_bad.ltx` is reached through the wildcard include, so its schema failure is found by verifying the root and
     // reported against the file that writes it.
     await expect(problems).toHaveText(expect.stringContaining("w_bad.ltx"));
     await expect(problems).toHaveText(expect.stringContaining("wpn_bad"));

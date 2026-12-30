@@ -16,7 +16,7 @@ interface IVerifyReport {
 }
 
 /**
- * How a scheme finding names the file it was raised in.
+ * How a schema finding names the file it was raised in.
  */
 describe("ltx verify report paths", () => {
   const box = new Sandbox(__filename);
@@ -25,9 +25,9 @@ describe("ltx verify report paths", () => {
 
   beforeAll(() => {
     fs.mkdirSync(box.at("project/nested"), { recursive: true });
-    fs.writeFileSync(box.at("project/nested/broken.ltx"), "[demo]\n$scheme = undeclared_scheme\n");
+    fs.writeFileSync(box.at("project/nested/broken.ltx"), "[demo]\n$schema = $undeclared\n");
 
-    // A missing scheme declaration is the cheapest finding that carries a location.
+    // A missing schema declaration is the cheapest finding that carries a location.
     box.run("ltx verify", [box.at("project"), "--silent", "--report", box.at("report.json")], {
       expectExit: 3,
     });
@@ -36,8 +36,8 @@ describe("ltx verify report paths", () => {
 
     const finding: Optional<IVerifyFinding> = report.result.checks[0]?.findings[0];
 
-    if (finding?.ruleId !== "ltx.scheme") {
-      throw new Error("Expected verification to report one scheme finding");
+    if (finding?.ruleId !== "ltx.schema") {
+      throw new Error("Expected verification to report one schema finding");
     }
 
     subject = finding.subject;
