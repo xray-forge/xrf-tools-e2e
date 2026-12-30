@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`model import-xray should name the textures it did not find 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "Texture not found: wpn\\wpn_pm",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Imported 1 of 1 model(s) into <sandbox>/models: 105 vertices, 44 triangles, 0 texture(s), 1 not found",
+  ],
+}
+`;
+
+exports[`model import-xray should name the textures it did not find 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "import-xray",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checked": 1,
+    "findings": [],
+    "imported": 1,
+    "missingTextures": [
+      "wpn\\wpn_pm",
+    ],
+    "repaired": {},
+    "textures": 0,
+    "triangles": 44,
+    "vertices": 105,
+  },
+}
+`;
+
+exports[`model import-xray should refuse to replace a model without force 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/models already holds what this run writes (meshes/ogf/wpn_pm_lod.glb); force it to replace them",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`model import-xray should write nothing else 1`] = `
+[
+  {
+    "path": "imported.json",
+    "sha256": "554314be3f58a859b721d98666ac52a9d30171c10c3bb7f3cffbee8d43b7a807",
+    "size": 498,
+  },
+  {
+    "path": "models/meshes/ogf/wpn_pm_lod.glb",
+    "varies": true,
+  },
+]
+`;

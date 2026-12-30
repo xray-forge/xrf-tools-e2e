@@ -1,0 +1,43 @@
+import * as fs from "node:fs";
+
+import { beforeAll, describe, expect, it } from "@jest/globals";
+
+import { gamedata } from "#/xrf-cli/test/constants";
+import { Sandbox, type CliResult } from "#/xrf-cli/test/sandbox";
+
+describe("model import-xray", () => {
+  const box = new Sandbox(__filename);
+
+  let imported: CliResult;
+  let refused: CliResult;
+
+  beforeAll(() => {
+    const model: string = gamedata("meshes/ogf/wpn_pm_lod.ogf");
+
+    imported = box.run("model import-xray", [model, "--dest", box.at("models"), "--report", box.at("imported.json")]);
+    refused = box.run("model import-xray", [model, "--dest", box.at("models")], { expectExit: 1 });
+  });
+
+  it("should name the textures it did not find", () => {
+    expect(imported).toMatchSnapshot();
+    expect(box.json("imported.json")).toMatchSnapshot();
+  });
+
+  it("should write a binary glTF at the model's own place", () => {
+    const model: Buffer = fs.readFileSync(box.at("models/meshes/ogf/wpn_pm_lod.glb"));
+
+    expect(model.toString("latin1", 0, 4)).toBe("glTF");
+    expect(model.readUInt32LE(8)).toBe(model.length);
+  });
+
+  it("should refuse to replace a model without force", () => {
+    expect(refused).toMatchSnapshot();
+  });
+
+  it("should write nothing else", () => {
+    // The bind poses take the platform's own sine and cosine, whose last bit differs between machines.
+    expect(
+      box.manifest({ normalized: ["imported.json"], varying: ["models/meshes/ogf/wpn_pm_lod.glb"] })
+    ).toMatchSnapshot();
+  });
+});
