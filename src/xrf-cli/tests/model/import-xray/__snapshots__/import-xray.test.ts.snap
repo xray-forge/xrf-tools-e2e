@@ -8,7 +8,7 @@ exports[`model import-xray should name the textures it did not find 1`] = `
   ],
   "stdout": [
     "Workers: <workers> (auto)",
-    "Imported 1 of 1 model(s) into <sandbox>/models: 105 vertices, 44 triangles, 0 texture(s), 1 not found",
+    "Imported 1 of 1 model(s) into <sandbox>/models: 105 vertices, 44 triangles, 0 hit shape(s), 0 texture(s), 1 not found",
   ],
 }
 `;
@@ -39,6 +39,8 @@ exports[`model import-xray should name the textures it did not find 2`] = `
       "wpn\\wpn_pm",
     ],
     "repaired": {},
+    "shapes": 0,
+    "skippedShapes": {},
     "textures": 0,
     "triangles": 44,
     "vertices": 105,
@@ -62,8 +64,8 @@ exports[`model import-xray should write nothing else 1`] = `
 [
   {
     "path": "imported.json",
-    "sha256": "554314be3f58a859b721d98666ac52a9d30171c10c3bb7f3cffbee8d43b7a807",
-    "size": 498,
+    "sha256": "5e3aa79021212d35f5dbf38bd8ef9f70ba6d309f08d554374bc5b9d1ab0ebb8d",
+    "size": 540,
   },
   {
     "path": "models/meshes/ogf/wpn_pm_lod.glb",
