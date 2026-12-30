@@ -118,8 +118,8 @@ exports[`ltx find should write only the archive it packed and the report 1`] = `
   },
   {
     "path": "install/gamedata/configs/weapons.scheme.ltx",
-    "sha256": "c3fbc5709e50966a9371dd5bf7e63ce31f8de98472faa39daf995acf81ef69f7",
-    "size": 358,
+    "sha256": "821dda27690b3520a0413e83615db0ac50ac29468caf21856d8d46b8ed8beba3",
+    "size": 354,
   },
   {
     "path": "report.json",
