@@ -22,7 +22,7 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
     "cache": {
       "bytes": 105,
       "entries": 2,
-      "hits": 6,
+      "hits": 7,
       "misses": 2,
       "refused": 0,
     },
@@ -83,7 +83,7 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
     "cache": {
       "bytes": 142,
       "entries": 3,
-      "hits": 9,
+      "hits": 10,
       "misses": 3,
       "refused": 0,
     },
@@ -139,7 +139,7 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
 [
   {
     "path": "clean.json",
-    "sha256": "bae8c0ec593c6739fcab9ee209e64bd6dca8de435cd39651bcc7d7fe54f39333",
+    "sha256": "f5bc5557fb837c814f943ff85f7b6b81d84d88233170816147d2fb82727cf8b0",
     "size": 1173,
   },
   {
@@ -154,8 +154,8 @@ exports[`xray-gamedata verify resolved DLTX schema should write the expected rep
   },
   {
     "path": "patched.json",
-    "sha256": "5e85cd927e939843f1b1613d62878f0145b7aa4c2f2e216d556974af267b38b2",
-    "size": 1645,
+    "sha256": "ebbd183bd98a03adf03b292d82db29fcfe01e191cd19b823d1ea42044c440b34",
+    "size": 1646,
   },
   {
     "path": "patched/configs/mod_system_test.ltx",

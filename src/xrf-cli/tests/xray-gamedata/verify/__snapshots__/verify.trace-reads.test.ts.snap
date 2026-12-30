@@ -22,7 +22,7 @@ exports[`xray-gamedata verify read tracing should record the trace and expected 
     "cache": {
       "bytes": 77,
       "entries": 2,
-      "hits": 7,
+      "hits": 8,
       "misses": 2,
       "refused": 0,
     },
@@ -93,12 +93,12 @@ exports[`xray-gamedata verify read tracing should record the trace and expected 
   },
   {
     "path": "normal.json",
-    "sha256": "98ca4c9bd7a780e891273adaae0dda73d6b1e11306df5fb35207841df03f4ceb",
+    "sha256": "a90522319909572e77d8350b5af476500d42a1c5a944622740c72ecfffb32258",
     "size": 1172,
   },
   {
     "path": "traced.json",
-    "sha256": "b2aa4f118d89fbbb1a473a5fb72204ea185acbd1a4b1f5e4300de9b11720c4cd",
+    "sha256": "efebb1484fb68968877ecaa0408846b07095d50a6012cbb52aa80b953b845c33",
     "size": 1518,
   },
 ]
