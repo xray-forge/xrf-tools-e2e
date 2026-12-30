@@ -1,0 +1,126 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`model verify should fail a model whose material names no texture 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "meshes/ogf/wpn_pm_lod.glb: it has materials that are not named <texture>\\<shader>: Material___________.model",
+    "Check failed: 1 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying models in <sandbox>/models/meshes/ogf/wpn_pm_lod.glb",
+    "Checked 1 model(s) with 0 clip(s) in <duration>",
+  ],
+}
+`;
+
+exports[`model verify should fail a model whose material names no texture 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "it has materials that are not named <texture>\\<shader>: Material___________.model",
+            "ruleId": "model.unknown-material",
+            "severity": "failure",
+            "subject": "meshes/ogf/wpn_pm_lod.glb",
+          },
+        ],
+        "id": "models",
+        "status": "failed",
+      },
+    ],
+    "status": "failed",
+    "totalClips": 0,
+    "totalFiles": 1,
+  },
+}
+`;
+
+exports[`model verify should pass an imported model and warn of a texture that is not there 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "meshes/ogf/wpn_pm_lod.glb: textures of its materials are not found: wpn\\wpn_pm",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying models in <sandbox>/models",
+    "Checked 1 model(s) with 0 clip(s) in <duration>",
+    "Model verification: passed",
+  ],
+}
+`;
+
+exports[`model verify should pass an imported model and warn of a texture that is not there 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "textures of its materials are not found: wpn\\wpn_pm",
+            "ruleId": "model.missing-texture",
+            "severity": "warning",
+            "subject": "meshes/ogf/wpn_pm_lod.glb",
+          },
+        ],
+        "id": "models",
+        "status": "passed",
+      },
+    ],
+    "status": "passed",
+    "totalClips": 0,
+    "totalFiles": 1,
+  },
+}
+`;
+
+exports[`model verify should refuse a directory without models 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: No glTF models (.glb) at <resources>/gamedata/meshes/ogf",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying models in <resources>/gamedata/meshes/ogf",
+  ],
+}
+`;

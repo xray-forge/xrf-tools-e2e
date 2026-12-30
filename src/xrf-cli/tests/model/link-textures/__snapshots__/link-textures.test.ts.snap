@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`model link-textures should leave a model without pictures as it is 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Changed 0 of 1 model(s) in <sandbox>/models: 0 picture(s) replaced, 0 B smaller",
+  ],
+}
+`;
+
+exports[`model link-textures should leave a model without pictures as it is 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "link-textures",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "changed": {},
+    "checked": 1,
+    "elsewhere": 0,
+    "failed": {},
+    "isDryRun": false,
+    "kept": {},
+    "linked": 0,
+  },
+}
+`;
