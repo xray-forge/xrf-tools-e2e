@@ -114,6 +114,10 @@ describe("configs explorer", () => {
     // The declared type beside the value the section supplies, which is the whole point of a typed inspector.
     await expect(schema).toHaveText(expect.stringContaining("u32"));
     await expect(schema).toHaveText(expect.stringContaining("4000"));
+    // What the schema says for a person, and the value of a field that the section leaves out.
+    await expect(schema).toHaveText(expect.stringContaining("A weapon that a trader sells."));
+    await expect(schema).toHaveText(expect.stringContaining("rifle: Held in both hands."));
+    await expect(schema).toHaveText(expect.stringContaining("not supplied, 1 by default"));
   });
 
   it("lists what is wrong with the whole root and opens the config a finding names", async () => {

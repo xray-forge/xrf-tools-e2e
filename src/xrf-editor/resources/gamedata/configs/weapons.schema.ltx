@@ -1,5 +1,8 @@
 ; A schema file rather than a config, which the tree marks apart from the files it governs.
 
 [$weapon]
+@description = "A weapon that a trader sells."
 cost = u32
 kind = { enum = [pistol, rifle, shotgun], optional = true }
+kind.enum_descriptions.rifle = "Held in both hands."
+condition = { type = f32, minimum = 0, maximum = 1, default = 1 }

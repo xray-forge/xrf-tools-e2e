@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas types should accept values at their limits and a field left to its default 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Verifying LTX configs in <sandbox>/valid",
+    "Verify path: <sandbox>/valid",
+    "Checked 2 files, 3 sections in <duration>",
+    "Verified 66.67%, 1 files, 2 sections, 12 fields",
+    "Found 0 finding(s)",
+    "LTX verification: passed",
+  ],
+}
+`;
+
+exports[`ltx verify schemas types should report every value that breaks its type 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] misfire_probability : is 5, and takes a number from 0 to 1",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] mass : is 0, and takes a number above 0",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] recoil : holds 1 values, and takes 2 to 3",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] fire_modes : holds 3, and takes at most 2",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] bone_12 : 'heavy' is no number",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] bone_left : is not in the schema",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_broken] scope_name : is missing",
+    "Ltx schema error in '<sandbox>/broken/system.ltx' [wpn_unscoped] scope_name : is not in the schema",
+    "Check 'ltx' is failed with 8 finding(s)",
+    "Check failed: 8 finding(s)",
+  ],
+  "stdout": [
+    "Verifying LTX configs in <sandbox>/broken",
+    "Verify path: <sandbox>/broken",
+    "Checked 2 files, 2 sections in <duration>",
+    "Verified 100.00%, 1 files, 2 sections, 11 fields",
+    "Found 8 finding(s)",
+  ],
+}
+`;

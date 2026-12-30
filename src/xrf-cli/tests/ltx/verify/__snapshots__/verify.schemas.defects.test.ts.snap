@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify schemas defects should report every mistake at once 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Ltx schema error in '<sandbox>/configs/weapons.schema.ltx' [$weapon] : 'missing_parent' is no schema of these files",
+    "Ltx schema error in '<sandbox>/configs/weapons.schema.ltx' [$weapon] cost : 'u33' is no type; did you mean 'u32'?",
+    "Ltx schema error in '<sandbox>/configs/weapons.schema.ltx' [$weapon] mass : 'minimun' is no keyword; did you mean 'minimum'?",
+    "Ltx schema error in '<sandbox>/configs/weapons.schema.ltx' [$weapon] hud : 'weapon_hud' is no schema of these files",
+    "Ltx include error in '<sandbox>/configs/scopes.ltx' : Include 'scopes.schema.ltx' reaches the schema file 'scopes.schema.ltx', which no config includes",
+    "Ltx schema error in '<sandbox>/configs/system.ltx' [wpn_ak74] kind : is missing",
+    "Check 'ltx' is failed with 6 finding(s)",
+    "Check failed: 6 finding(s)",
+  ],
+  "stdout": [
+    "Verifying LTX configs in <sandbox>/configs",
+    "Verify path: <sandbox>/configs",
+    "Checked 4 files, 3 sections in <duration>",
+    "Verified 66.67%, 2 files, 2 sections, 2 fields",
+    "Found 6 finding(s)",
+  ],
+}
+`;

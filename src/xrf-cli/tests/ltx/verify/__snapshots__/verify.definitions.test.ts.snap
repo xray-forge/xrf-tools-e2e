@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ltx verify --schemas should accept definitions that fit, wherever their parts and references are written 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Verifying definitions in <sandbox>/valid",
+    "Checked 2 files, 3 definitions in <duration>",
+    "Definition verification: passed",
+  ],
+}
+`;
+
+exports[`ltx verify --schemas should refuse a directory with no schema of a kind 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: <sandbox>/configs holds no '*.schema.ltx' file with a schema of a kind of definition",
+  ],
+  "stdout": [
+    "Verifying definitions in <sandbox>/valid",
+  ],
+}
+`;
+
+exports[`ltx verify --schemas should report every mistake at its file and line 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "<sandbox>/broken/weapons.ltx:2: failure: [weapon.wpn_ak74] magazine_size: is 0, and takes a number from 1",
+    "<sandbox>/broken/weapons.ltx:3: failure: [weapon.wpn_ak74] scope: nothing declares [scope.pso_2]",
+    "<sandbox>/broken/weapons.ltx:4: warning: [weapon.wpn_ak74] colour: nothing reads it",
+    "<sandbox>/broken/weapons.ltx:5: failure: [weapon.wpn_ak74] fire.rate: is missing",
+    "<sandbox>/broken/weapons.ltx:5: failure: [weapon.wpn_ak74] fire.modes: 'burst' is none of single, automatic",
+    "<sandbox>/broken/weapons.ltx:7: failure: [grenade.f1]: no schema governs the kind 'grenade'",
+    "Check 'definitions' is failed with 6 finding(s)",
+    "Check failed: 6 finding(s)",
+  ],
+  "stdout": [
+    "Verifying definitions in <sandbox>/broken",
+    "Checked 1 files, 2 definitions in <duration>",
+  ],
+}
+`;
