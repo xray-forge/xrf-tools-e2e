@@ -6,7 +6,7 @@ exports[`model command help should keep each leaf command's help stable 1`] = `
     "exitCode": 0,
     "stderr": [],
     "stdout": [
-      "Turn X-Ray models (.ogf) and motion banks (.omf) into glTF files (.glb) for Blender, with their textures",
+      "Turn X-Ray models (.ogf) and motion banks (.omf) into glTF files (.glb) for Blender, with their textures and an .ltx file each for physics and clips",
       "",
       "Usage: xrf-cli model import-xray [OPTIONS] --dest <dest> <path>",
       "",
@@ -16,7 +16,7 @@ exports[`model command help should keep each leaf command's help stable 1`] = `
       "Options:",
       "  -d, --dest <dest>    Directory to write to. A model goes under meshes/ and its textures under textures/, as in its own tree",
       "  -s, --silent         Turn off logging",
-      "      --root <root>    Root to search for textures and the skeletons of motions, after the input's own tree. Repeatable",
+      "      --root <root>    Root to search for textures, motion banks and skeletons, after the input's own tree. Repeatable",
       "  -v, --verbose        Turn on verbose logging",
       "  -f, --force          Replace files that are already at the destination",
       "      --json           Write the run's JSON report to stdout and human output to stderr",

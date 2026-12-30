@@ -8,7 +8,7 @@ exports[`model import-xray should name the textures it did not find 1`] = `
   ],
   "stdout": [
     "Workers: <workers> (auto)",
-    "Imported 1 of 1 model(s) into <sandbox>/models: 105 vertices, 44 triangles, 0 hit shape(s), 0 texture(s), 1 not found",
+    "Imported 1 of 1 model(s) into <sandbox>/models: 105 vertices, 44 triangles, 1 rig(s), 0 hit shape(s), 0 texture(s), 1 not found",
   ],
 }
 `;
@@ -39,16 +39,20 @@ exports[`model import-xray should name the textures it did not find 2`] = `
     "findings": [],
     "imported": 1,
     "importedBanks": 0,
+    "missingBanks": [],
     "missingTextures": [
       "wpn\\wpn_pm",
     ],
     "removed": [],
     "repaired": {},
+    "rigs": 1,
     "shapes": 0,
+    "skippedJoints": {},
     "skippedShapes": {},
     "skippedTranslations": {},
     "textures": 0,
     "triangles": 44,
+    "userData": 0,
     "vertices": 105,
   },
 }
@@ -63,7 +67,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
   ],
   "stdout": [
     "Workers: <workers> (auto)",
-    "Imported 0 of 0 model(s) into <sandbox>/clips: 0 vertices, 0 triangles, 0 hit shape(s), 0 texture(s), 0 not found",
+    "Imported 0 of 0 model(s) into <sandbox>/clips: 0 vertices, 0 triangles, 0 rig(s), 0 hit shape(s), 0 texture(s), 0 not found",
     "Imported 0 of 1 motion bank(s) as 0 file(s); 0 clip(s) with those that models hold",
   ],
 }
@@ -101,14 +105,18 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
     ],
     "imported": 0,
     "importedBanks": 0,
+    "missingBanks": [],
     "missingTextures": [],
     "removed": [],
     "repaired": {},
+    "rigs": 0,
     "shapes": 0,
+    "skippedJoints": {},
     "skippedShapes": {},
     "skippedTranslations": {},
     "textures": 0,
     "triangles": 0,
+    "userData": 0,
     "vertices": 0,
   },
 }
@@ -118,7 +126,7 @@ exports[`model import-xray should refuse to replace a model without force 1`] = 
 {
   "exitCode": 1,
   "stderr": [
-    "Error: IO error: <sandbox>/models already holds what this run writes (meshes/ogf/wpn_pm_lod.glb); force it to replace them",
+    "Error: IO error: <sandbox>/models already holds what this run writes (meshes/ogf/wpn_pm_lod.glb, meshes/ogf/wpn_pm_lod.ltx); force it to replace them",
   ],
   "stdout": [
     "Workers: <workers> (auto)",
@@ -130,17 +138,38 @@ exports[`model import-xray should write nothing else 1`] = `
 [
   {
     "path": "imported.json",
-    "sha256": "4b6cc53c870b2726408741738035820552d8d4ca1c72c8ab781f03ab12d06c2c",
-    "size": 673,
+    "sha256": "8aee22ec159d80e47311a4df03cb1f17048801de8c51c9d5a1e65c006c233ee5",
+    "size": 756,
   },
   {
     "path": "lost.json",
-    "sha256": "55fb08a91e8275f19d1d0a654e21f8fe00aff87ad2f86452dc0d0d0acca40145",
-    "size": 1010,
+    "sha256": "83b8c3d732c9bd03f5a06bb85ae25f1983d32b2506d6b426b540027108974fcd",
+    "size": 1093,
   },
   {
     "path": "models/meshes/ogf/wpn_pm_lod.glb",
     "varies": true,
   },
+  {
+    "path": "models/meshes/ogf/wpn_pm_lod.ltx",
+    "sha256": "1584fc356aa357c23c27511f009dbaf76bac6425d59f69f2df5fb5742c7ad7d9",
+    "size": 257,
+  },
+]
+`;
+
+exports[`model import-xray should write the model's definitions beside it 1`] = `
+[
+  "[model.ogf.wpn_pm_lod]",
+  "source = meshes\\ogf\\wpn_pm_lod.glb",
+  "rig = ogf.wpn_pm_lod",
+  "",
+  "[model.ogf.wpn_pm_lod.provenance]",
+  "created_by = \\\\YURIY\\YuriyN",
+  "created = 2007-11-27",
+  "edited = 2018-11-29",
+  "",
+  "[rig.ogf.wpn_pm_lod.bones]",
+  "lod = { surface = default_object, mass = 10 }",
 ]
 `;

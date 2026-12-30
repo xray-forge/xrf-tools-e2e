@@ -36,6 +36,10 @@ describe("model import-xray", () => {
     expect(model.readUInt32LE(8)).toBe(model.length);
   });
 
+  it("should write the model's definitions beside it", () => {
+    expect(box.text("models/meshes/ogf/wpn_pm_lod.ltx")).toMatchSnapshot();
+  });
+
   it("should refuse to replace a model without force", () => {
     expect(refused).toMatchSnapshot();
   });
