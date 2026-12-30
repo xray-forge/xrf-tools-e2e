@@ -155,6 +155,19 @@ exports[`model import-xray should write nothing else 1`] = `
     "sha256": "1584fc356aa357c23c27511f009dbaf76bac6425d59f69f2df5fb5742c7ad7d9",
     "size": 257,
   },
+  {
+    "path": "texts/meshes/ogf/wpn_pm_lod.bin",
+    "varies": true,
+  },
+  {
+    "path": "texts/meshes/ogf/wpn_pm_lod.gltf",
+    "varies": true,
+  },
+  {
+    "path": "texts/meshes/ogf/wpn_pm_lod.ltx",
+    "sha256": "cb22e2f43ab24f198fa8472d12bea619d0450d347eae92b971e7f0a84017de25",
+    "size": 258,
+  },
 ]
 `;
 

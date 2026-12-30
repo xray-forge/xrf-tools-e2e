@@ -37,6 +37,7 @@ exports[`model link-textures should leave a model without pictures as it is 2`] 
     "isDryRun": false,
     "kept": {},
     "linked": 0,
+    "unused": {},
   },
 }
 `;

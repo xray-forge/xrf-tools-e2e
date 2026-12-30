@@ -116,7 +116,7 @@ exports[`model verify should refuse a directory without models 1`] = `
 {
   "exitCode": 1,
   "stderr": [
-    "Error: Not found error: No glTF models (.glb) at <resources>/gamedata/meshes/ogf",
+    "Error: Not found error: No glTF models (.glb or .gltf) at <resources>/gamedata/meshes/ogf",
   ],
   "stdout": [
     "Workers: <workers> (auto)",

@@ -17,6 +17,7 @@ describe("model import-xray", () => {
 
     imported = box.run("model import-xray", [model, "--dest", box.at("models"), "--report", box.at("imported.json")]);
     refused = box.run("model import-xray", [model, "--dest", box.at("models")], { expectExit: 1 });
+    box.run("model import-xray", [model, "--dest", box.at("texts"), "--format", "gltf"]);
     lost = box.run(
       "model import-xray",
       [gamedata("meshes/omf/wpn_svd_hud_animation.omf"), "--dest", box.at("clips"), "--report", box.at("lost.json")],
@@ -36,6 +37,14 @@ describe("model import-xray", () => {
     expect(model.readUInt32LE(8)).toBe(model.length);
   });
 
+  it("should write a text with its arrays beside it when asked for gltf", () => {
+    const { size } = fs.statSync(box.at("texts/meshes/ogf/wpn_pm_lod.bin"));
+
+    expect(box.json("texts/meshes/ogf/wpn_pm_lod.gltf")).toMatchObject({
+      buffers: [{ byteLength: size, uri: "wpn_pm_lod.bin" }],
+    });
+  });
+
   it("should write the model's definitions beside it", () => {
     expect(box.text("models/meshes/ogf/wpn_pm_lod.ltx")).toMatchSnapshot();
   });
@@ -52,7 +61,14 @@ describe("model import-xray", () => {
   it("should write nothing else", () => {
     // The bind poses take the platform's own sine and cosine, whose last bit differs between machines.
     expect(
-      box.manifest({ normalized: ["imported.json", "lost.json"], varying: ["models/meshes/ogf/wpn_pm_lod.glb"] })
+      box.manifest({
+        normalized: ["imported.json", "lost.json"],
+        varying: [
+          "models/meshes/ogf/wpn_pm_lod.glb",
+          "texts/meshes/ogf/wpn_pm_lod.bin",
+          "texts/meshes/ogf/wpn_pm_lod.gltf",
+        ],
+      })
     ).toMatchSnapshot();
   });
 });
