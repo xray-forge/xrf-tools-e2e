@@ -4,7 +4,7 @@ import * as path from "node:path";
 import { type Nullable, type Optional } from "#/types";
 
 /** Where the application under test keeps its logs, beside itself. */
-const EDITOR_LOGS: string = path.resolve(__dirname, "../../../target/xrf-editor/appdata/logs");
+const EDITOR_LOGS: string = path.resolve(__dirname, "../../../target/xrf-editor/install/appdata/logs");
 
 /**
  * A run's log, `xrf-editor.<UTC start>.<process>.log`: its name sorts as the runs started.

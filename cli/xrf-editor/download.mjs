@@ -13,8 +13,8 @@ if (process.platform !== "win32") {
 // The application ships as an install's top level, unpacked into its own folder: the executable beside `bin/`,
 // `gamedata/` and `licenses/`.
 const ASSET_NAME = "xrf-editor-dev-windows-x64.zip";
-const TARGET = path.resolve(PROJECT_ROOT, "target");
-const DESTINATION = path.resolve(TARGET, "xrf-editor");
+const TARGET = path.resolve(PROJECT_ROOT, "target/xrf-editor");
+const DESTINATION = path.resolve(TARGET, "install");
 const DOWNLOAD = path.resolve(TARGET, `${ASSET_NAME}.download`);
 const URL = `https://github.com/xray-forge/xrf-tools/releases/download/nightly/${ASSET_NAME}`;
 

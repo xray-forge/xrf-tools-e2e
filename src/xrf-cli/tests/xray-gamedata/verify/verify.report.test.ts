@@ -26,7 +26,7 @@ describe("xray-gamedata verify full run", () => {
   });
 
   // The full run's report is thousands of lines, too large to read in a diff, so its completeness is
-  // held by one hash over normalized content: when it moves, the sandbox under target/e2e-cli/ is what to read.
+  // held by one hash over normalized content: when it moves, the sandbox under target/xrf-cli/output/ is what to read.
   // The document's shape is pinned separately in verify.report-empty-check.
   it("should write a findings report", () => {
     expect(box.manifest({ normalized: ["report.json"] })).toMatchSnapshot();

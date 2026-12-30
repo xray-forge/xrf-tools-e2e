@@ -14,10 +14,10 @@ const WINDOWS = process.platform === "win32";
 // The CLI ships as an install's top level: the executable beside a `licenses/` folder of notices.
 const ASSET_NAME = WINDOWS ? "xrf-cli-dev-windows-x64.zip" : "xrf-cli-dev-linux-x64.tar.gz";
 const EXECUTABLE_NAME = WINDOWS ? "xrf-cli.exe" : "xrf-cli";
-const TARGET = path.resolve(PROJECT_ROOT, "target");
-const DESTINATION = path.resolve(TARGET, EXECUTABLE_NAME);
+const TARGET = path.resolve(PROJECT_ROOT, "target/xrf-cli");
+const DESTINATION = path.resolve(TARGET, "install", EXECUTABLE_NAME);
 const DOWNLOAD = path.resolve(TARGET, `${ASSET_NAME}.download`);
-const UNPACKED = path.resolve(TARGET, "xrf-cli-download");
+const UNPACKED = path.resolve(TARGET, "download");
 // Windows' own tar reads the zip; Git Bash's would not.
 const TAR = WINDOWS ? path.join(process.env.SystemRoot ?? "C:\\Windows", "System32", "tar.exe") : "tar";
 const URL = `https://github.com/xray-forge/xrf-tools/releases/download/nightly/${ASSET_NAME}`;
@@ -35,7 +35,7 @@ try {
     throw new Error("Downloaded asset is empty");
   }
 
-  await fs.mkdir(TARGET, { recursive: true });
+  await fs.mkdir(path.dirname(DESTINATION), { recursive: true });
   await fs.writeFile(DOWNLOAD, contents);
   await fs.rm(UNPACKED, { recursive: true, force: true });
   await fs.mkdir(UNPACKED, { recursive: true });

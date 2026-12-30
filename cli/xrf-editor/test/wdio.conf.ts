@@ -16,7 +16,7 @@ const PROJECT_ROOT: string = path.resolve(__dirname, "../../..");
  * CI unpacks the current nightly application archive here through `editor:download`; `npm run editor:refresh`
  * copies a local build with its resources to the same folder, so the configuration knows one location.
  */
-export const EDITOR_EXECUTABLE: string = path.resolve(PROJECT_ROOT, "target/xrf-editor/xrf-editor.exe");
+export const EDITOR_EXECUTABLE: string = path.resolve(PROJECT_ROOT, "target/xrf-editor/install/xrf-editor.exe");
 
 /**
  * Committed inputs the application specs open.
@@ -24,7 +24,7 @@ export const EDITOR_EXECUTABLE: string = path.resolve(PROJECT_ROOT, "target/xrf-
 export const EDITOR_RESOURCES_ROOT: string = path.resolve(PROJECT_ROOT, "src/xrf-editor/resources");
 
 /** Generated state from one application E2E run: driver logs and the trace of what was on screen. */
-export const EDITOR_OUTPUT_ROOT: string = path.resolve(PROJECT_ROOT, "target/e2e-editor");
+export const EDITOR_OUTPUT_ROOT: string = path.resolve(PROJECT_ROOT, "target/xrf-editor/output");
 
 /**
  * How long a cold run may take to put the application's own document on screen.

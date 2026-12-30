@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const EXECUTABLE_NAME = process.platform === "win32" ? "xrf-cli.exe" : "xrf-cli";
-const DESTINATION = path.resolve(PROJECT_ROOT, "target", EXECUTABLE_NAME);
+const DESTINATION = path.resolve(PROJECT_ROOT, "target/xrf-cli/install", EXECUTABLE_NAME);
 const source = path.resolve(
   process.argv[2] ?? path.resolve(PROJECT_ROOT, "../xrf-tools/target/release", EXECUTABLE_NAME)
 );

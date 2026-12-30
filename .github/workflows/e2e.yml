@@ -114,6 +114,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: e2e-editor-windows
-          path: target/e2e-editor
+          path: target/xrf-editor/output
           if-no-files-found: ignore
           retention-days: 7

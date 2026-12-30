@@ -17,7 +17,11 @@ import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(HERE, "../..");
-const EXECUTABLE = path.resolve(PROJECT_ROOT, "target", process.platform === "win32" ? "xrf-cli.exe" : "xrf-cli");
+const EXECUTABLE = path.resolve(
+  PROJECT_ROOT,
+  "target/xrf-cli/install",
+  process.platform === "win32" ? "xrf-cli.exe" : "xrf-cli"
+);
 const FIXTURE = path.resolve(PROJECT_ROOT, "src/xrf-cli/resources/gamedata/spawns/all.spawn");
 const ADDITIONS = path.resolve(HERE, "spawn-fixture");
 

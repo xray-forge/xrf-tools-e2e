@@ -1,0 +1,21 @@
+[entity.tonic]
+item = tonic
+
+; Lets its drinker carry 20 kg more for one second.
+[item.tonic]
+type = consumable
+category = food
+weight = 0.5
+cost = 100
+
+[item.tonic.usage]
+effects = strength
+
+[effect.strength]
+duration = 1
+modifiers.1 = { attribute = carry_weight, magnitude = 20 }
+
+; Lasts until removed.
+[effect.burden]
+duration = infinite
+modifiers.1 = { attribute = carry_weight, magnitude = -10 }

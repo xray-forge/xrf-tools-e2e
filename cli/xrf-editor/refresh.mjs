@@ -7,7 +7,7 @@ const EXECUTABLE_NAME = "xrf-editor.exe";
 // The native libraries the build copied beside the executable, flat, as the published archive holds them.
 const BINARIES_DIRECTORY = "bin";
 // Laid out as the published archive unpacks: the executable with its libraries beside it.
-const DESTINATION = path.resolve(PROJECT_ROOT, "target", "xrf-editor");
+const DESTINATION = path.resolve(PROJECT_ROOT, "target/xrf-editor/install");
 const built = path.resolve(process.argv[2] ?? path.resolve(PROJECT_ROOT, "../xrf-tools/target/release"));
 const executable = path.join(built, EXECUTABLE_NAME);
 const binaries = path.join(built, BINARIES_DIRECTORY);

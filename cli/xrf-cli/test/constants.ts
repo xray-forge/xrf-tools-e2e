@@ -1,6 +1,7 @@
 import * as path from "node:path";
 
 export const PROJECT_ROOT: string = path.resolve(__dirname, "../../..");
+/** Ignored root, with a directory for each program: its `install/`, and the `output/` of its last run. */
 export const TARGET_ROOT: string = path.resolve(PROJECT_ROOT, "./target");
 
 /**
@@ -66,7 +67,7 @@ export const CLI_DIALOG_REFERENCES_ROOT: string = path.resolve(CLI_RESOURCES_ROO
 export const CLI_TESTS_ROOT: string = path.resolve(PROJECT_ROOT, "./src/xrf-cli/tests");
 
 /** Generated state from one E2E run, deleted before any test suite starts. */
-export const CLI_E2E_OUTPUT_ROOT: string = path.resolve(TARGET_ROOT, "./e2e-cli");
+export const CLI_E2E_OUTPUT_ROOT: string = path.resolve(TARGET_ROOT, "./xrf-cli/output");
 
 /** Isolated working directories for test suites. */
 export const CLI_SANDBOXES_ROOT: string = path.resolve(CLI_E2E_OUTPUT_ROOT, "./sandboxes");
@@ -105,7 +106,7 @@ export const CLI_EXECUTABLE_NAME: string =
  * CI downloads the current nightly asset here. `npm run cli:refresh` copies a local build to the same
  * path, so every test and fixture script uses one location.
  */
-export const CLI_EXECUTABLE: string = path.resolve(TARGET_ROOT, CLI_EXECUTABLE_NAME);
+export const CLI_EXECUTABLE: string = path.resolve(TARGET_ROOT, "./xrf-cli/install", CLI_EXECUTABLE_NAME);
 
 /**
  * Refers to a file in the committed gamedata tree.
