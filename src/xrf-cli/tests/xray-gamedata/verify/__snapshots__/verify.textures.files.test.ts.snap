@@ -1,0 +1,170 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify texture files should write the expected reports and files 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "textures",
+        "status": "passed",
+        "summary": "1/1 textures valid; 0/0 declared bumps resolved",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify texture files should write the expected reports and files 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Invalid error: Failed to read DDS from memory: failed to fill whole buffer.",
+            "ruleId": "textures.read",
+            "severity": "failure",
+            "subject": "textures/truncated.dds",
+          },
+        ],
+        "id": "textures",
+        "status": "failed",
+        "summary": "1/2 textures valid; 0/0 declared bumps resolved",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify texture files should write the expected reports and files 3`] = `
+[
+  {
+    "path": "damaged.json",
+    "sha256": "e910f9fb7f5bc1af55e2781c048902662c775aa727352165249d248cd4f23a31",
+    "size": 1437,
+  },
+  {
+    "path": "damaged/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "damaged/textures/readable.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "damaged/textures/truncated.dds",
+    "sha256": "f07eebc8e2fbb3611e7315f71cc29aa2d351db962106e7defa1622151fdbd596",
+    "size": 64,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "ce47ba0b7ccc830fdfe98745a59cdcf72b4090abcc2fa5d22daeb0223fdf9fdf",
+    "size": 1180,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "valid/textures/readable.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+]
+`;

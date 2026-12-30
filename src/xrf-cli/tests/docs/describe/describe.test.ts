@@ -26,8 +26,8 @@ describe("docs describe", () => {
   it("should describe every command of a public group", () => {
     expect(described.exitCode).toBe(0);
     expect(described.stdout.join("\n")).toMatch(/Described \d+ commands in .*cli\.json/);
-    expect(description.groups.find(({ slug }) => slug === "level")?.commands).toContainEqual(
-      expect.objectContaining({ name: "compile", usage: expect.stringContaining("xrf-cli level compile") })
+    expect(description.groups.find(({ slug }) => slug === "xray-level")?.commands).toContainEqual(
+      expect.objectContaining({ name: "compile", usage: expect.stringContaining("xrf-cli xray-level compile") })
     );
     expect(description.sharedOptions.map(({ id }) => id)).toContain("report");
   });

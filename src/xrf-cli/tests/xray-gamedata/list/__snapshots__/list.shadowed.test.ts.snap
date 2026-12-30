@@ -1,0 +1,247 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata list across mounts should list only loose files when asked 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Listing <sandbox>/install",
+    "  directory <sandbox>/install/gamedata (gamedata)",
+    "  configs\\system.ltx [<sandbox>/install/gamedata]",
+    "1 asset(s) across 1 mount(s) in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata list across mounts should record each source mode 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/database/gamedata.db",
+        "isArchived": true,
+        "logicalPath": "configs\\fonts.ltx",
+      },
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+      {
+        "kind": "archive",
+        "label": "database",
+        "root": "<sandbox>/install/database",
+      },
+    ],
+    "origin": "<sandbox>/install",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list across mounts should record each source mode 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/database/gamedata.db",
+        "isArchived": true,
+        "logicalPath": "configs\\fonts.ltx",
+      },
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "isShadowedIncluded": true,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+      {
+        "kind": "archive",
+        "label": "database",
+        "root": "<sandbox>/install/database",
+      },
+    ],
+    "origin": "<sandbox>/install",
+    "shadowed": [
+      {
+        "container": "<sandbox>/install/database/gamedata.db",
+        "isArchived": true,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list across mounts should record each source mode 3`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+    ],
+    "origin": "<sandbox>/install",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list across mounts should resolve an installation across both mounts 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Listing <sandbox>/install",
+    "  directory <sandbox>/install/gamedata (gamedata)",
+    "  archive <sandbox>/install/database (database)",
+    "  configs\\fonts.ltx [<sandbox>/install/database/gamedata.db (archive)]",
+    "  configs\\system.ltx [<sandbox>/install/gamedata]",
+    "2 asset(s) across 2 mount(s) in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata list across mounts should reveal the copy hidden by a higher-priority mount 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "1 entry(ies) are shadowed:",
+    "  configs\\system.ltx hidden in [<sandbox>/install/database/gamedata.db (archive)]",
+  ],
+  "stdout": [
+    "Listing <sandbox>/install",
+    "  directory <sandbox>/install/gamedata (gamedata)",
+    "  archive <sandbox>/install/database (database)",
+    "  configs\\fonts.ltx [<sandbox>/install/database/gamedata.db (archive)]",
+    "  configs\\system.ltx [<sandbox>/install/gamedata]",
+    "2 asset(s) across 2 mount(s) in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata list across mounts should write only its reports 1`] = `
+[
+  {
+    "path": "install/database/gamedata.db",
+    "sha256": "4b844424f9607b06a55e436d7745d585b49dadbd4f4eb6ed54622ef666001763",
+    "size": 829,
+  },
+  {
+    "path": "install/fsgame.ltx",
+    "sha256": "4b7138c7180f66c160bf06a5f0b73927f1484d316b0558be67405307bda0875e",
+    "size": 122,
+  },
+  {
+    "path": "install/gamedata/configs/system.ltx",
+    "sha256": "b4a4a566d26d645fbb86678c4c16dc9fd8b540b786b191c596801de49ff60da1",
+    "size": 265,
+  },
+  {
+    "path": "listing.json",
+    "sha256": "134d0edad51ffdb7b0c58711965f92d4291a3dca482055bb7dd4aa81c2c73f37",
+    "size": 1045,
+  },
+  {
+    "path": "loose.json",
+    "sha256": "fdfbd80142346179e0175ecbbccf30514f41419017e22a568a9bd5b20b517800",
+    "size": 775,
+  },
+  {
+    "path": "shadowed.json",
+    "sha256": "0ced56e880b193edf7e2ddeaf844493ed37a404d7f12c460f06a4655dfb2014b",
+    "size": 1201,
+  },
+  {
+    "path": "stage/configs/fonts.ltx",
+    "sha256": "c68091a9f10ac4545cd0818f9e1a98194898f8fe3483e620328122353e50b93d",
+    "size": 2021,
+  },
+  {
+    "path": "stage/configs/system.ltx",
+    "sha256": "b4a4a566d26d645fbb86678c4c16dc9fd8b540b786b191c596801de49ff60da1",
+    "size": 265,
+  },
+]
+`;

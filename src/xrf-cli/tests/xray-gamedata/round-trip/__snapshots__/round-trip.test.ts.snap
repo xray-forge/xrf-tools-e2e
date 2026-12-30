@@ -1,0 +1,357 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`gamedata round trip should print what it did 1`] = `
+[
+  [
+    "Workers: <workers> (auto)",
+    "Not held as its sources, levels\\l01\\level: Unsupported error: the gamedata holds no gamemtl.xr, which its scene needs",
+    "Decompiled <sandbox>/install into <sandbox>/rawdata: 20 file(s) written, 0 unchanged, 1 excluded",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "kept: 3 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "model: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "particles: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "spawn: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 6 file(s) written, 0 unchanged, 0 up to date",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "1 file(s) have other bytes, of which the engine reads the same",
+    "<sandbox>/gamedata is the same as <sandbox>/install: 6 file(s)",
+  ],
+  [
+    "Workers: <workers> (auto)",
+    "kept: 3 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "model: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "particles: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "spawn: 1 unit(s) in <duration> of work, the slowest <unit> in <duration>",
+    "Compiled <sandbox>/rawdata into <sandbox>/gamedata: 0 file(s) written, 6 unchanged, 0 up to date",
+  ],
+]
+`;
+
+exports[`gamedata round trip should write the expected files 1`] = `
+[
+  {
+    "path": "again.json",
+    "sha256": "8e7e59409d893bca3394273f283da81eb33ab3ca09ee221619e7acd2674b54ef",
+    "size": 1549,
+  },
+  {
+    "path": "compare.json",
+    "sha256": "d2a45e8856bb134e571572bd7d48a8d189a51a354a4b6def47d8d379f01ef2c4",
+    "size": 468,
+  },
+  {
+    "path": "compile.json",
+    "sha256": "b61e92c35f755c57abe88ebf3f731f5003213664524c5f90dda04ee51c94428f",
+    "size": 1549,
+  },
+  {
+    "path": "decompile.json",
+    "sha256": "853a38e9d1a7495c76b84c8cc943553767bb78cdc71bb00b58bdd144436d126a",
+    "size": 985,
+  },
+  {
+    "path": "different.json",
+    "sha256": "1d4e227f991d0a6fb2f5e76865e25190c6d20d29d884642c608b12ce645dc4fc",
+    "size": 611,
+  },
+  {
+    "path": "findings.json",
+    "sha256": "46db4228107338df6fcc99a8d897adba855e27d1065c7d0d01d251b3440144d0",
+    "size": 1873,
+  },
+  {
+    "path": "forced.json",
+    "sha256": "dd7ced35d94c36439d96797808b49cd5a2cc9c1223369b86c0d2cc380204ccc2",
+    "size": 1051,
+  },
+  {
+    "path": "gamedata/build.xrf.json",
+    "sha256": "c650355ca71acd294618690b98654db0b657da7de926bea9c55218b554d45a14",
+    "size": 2038,
+  },
+  {
+    "path": "gamedata/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "gamedata/configs/system.ltx",
+    "sha256": "45f6864dd33d16dce2649fa92bd9c847f866938a20d1a396c6942df0e883951e",
+    "size": 9,
+  },
+  {
+    "path": "gamedata/levels/l01/level",
+    "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
+    "size": 8,
+  },
+  {
+    "path": "gamedata/meshes/hud/bolt.ogf",
+    "sha256": "1646f0bdd6a31929ac46a0dfb5dfefd7975714fad6a65d36fdcfcb5af68f3391",
+    "size": 13803,
+  },
+  {
+    "path": "gamedata/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "gamedata/spawns/all.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
+  },
+  {
+    "path": "install/database/gamedata.db",
+    "sha256": "b8b7fb22bf2f792af440392882615a3505abd862b6580eabe82ecefb6bac8658",
+    "size": 190,
+  },
+  {
+    "path": "install/fsgame.ltx",
+    "sha256": "1b05e91b88e5aa27004d03d782b9ded55eff3f4b04917bf57444cfc986aff16a",
+    "size": 95,
+  },
+  {
+    "path": "install/gamedata/Configs/System.ltx",
+    "sha256": "94ff1c92cd80e9e935e063fe773352ef46fb9fbc75539ae137f8cc43e2db3327",
+    "size": 10,
+  },
+  {
+    "path": "install/gamedata/levels/l01/level",
+    "sha256": "8148b7fefaf89ebf8e7951994d2601d731220c5460faecc64c69d12bb7ff3213",
+    "size": 8,
+  },
+  {
+    "path": "install/gamedata/levels/mp_pool/level",
+    "sha256": "c106bb36596dbca57b47fe0a6187c31c6962d6c64852958676724b635327a0be",
+    "size": 19,
+  },
+  {
+    "path": "install/gamedata/meshes/hud/bolt.ogf",
+    "sha256": "2c41c8c88a51e20277009d457b479083e7b3719b959d1576d1e2e3208c2cd224",
+    "size": 13867,
+  },
+  {
+    "path": "install/gamedata/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "install/gamedata/spawns/all.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
+  },
+  {
+    "path": "rawdata/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "rawdata/configs/system.ltx",
+    "sha256": "94ff1c92cd80e9e935e063fe773352ef46fb9fbc75539ae137f8cc43e2db3327",
+    "size": 10,
+  },
+  {
+    "path": "rawdata/maps/l01.level",
+    "sha256": "7b6b66782cca00c7499eebd60d0582ea3cdbc4f659710ef375136a83163800aa",
+    "size": 13,
+  },
+  {
+    "path": "rawdata/objects/hud/bolt.object",
+    "sha256": "7b512ccf06638d4dc5086790bd1aad58772a567a5d2b3c141eb4b80913ec86ec",
+    "size": 24437,
+  },
+  {
+    "path": "rawdata/objects/hud/bolt.object.xrf.json",
+    "sha256": "930f3addc7e949f8234eba9879ace476c03dcfa880b99d685cf11058e0b10220",
+    "size": 227,
+  },
+  {
+    "path": "rawdata/particles.xr/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "rawdata/particles.xr/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
+    "path": "rawdata/rawdata.xrf.json",
+    "sha256": "25d25aca7193d0d2676728dfd5ecb1ef5cdeb3ac780958eee844a8acb98b7d85",
+    "size": 1799,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/alife_spawns.ltx",
+    "sha256": "99333fc8122c1b0aec6e4acc01d268dc39fb1e536d0597f35dcffc236f896380",
+    "size": 277731,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/artefact_spawns.ltx",
+    "sha256": "74f05635921e79abbde4d4d185b12c2175367e111e140d50956376a2eb88dd5f",
+    "size": 23684,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_cross_tables.gct",
+    "sha256": "7a8f76d6ebe399962ca8a70412f7d88690cd4824f791fd7562f18a04ec86032c",
+    "size": 7920,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_edges.ltx",
+    "sha256": "20ee8c896e7091189caf225f62fbcf8c66006beb66ae952cd88ef6dc6e6cf2fd",
+    "size": 136177,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_header.ltx",
+    "sha256": "83976976408c452364be077f229b9170ba9f5cfcfc039591142b201dabc55913",
+    "size": 145,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_levels.ltx",
+    "sha256": "b211789e66b81b85ad51f9ed3bca383888262fbb12ea7b0adb7ef12d62425ff9",
+    "size": 631,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_points.ltx",
+    "sha256": "05ac5885f19c7e927b037b5ece781fdacd3e1b607d4d5ac8080fd3ee1d57cda5",
+    "size": 47239,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/graphs_vertices.ltx",
+    "sha256": "7d087b92ee372eef1c259af8f7b3c32b9bffd8c65ed130f83d656d749c98b716",
+    "size": 233422,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/header.ltx",
+    "sha256": "d3f2f2aad94d24ab79954b2dad922479e4e2c5caae16bcf957d8d278004a4284",
+    "size": 152,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/notes.txt",
+    "sha256": "217655f48dde4e0a45408a559183ec410abf98188b35ad563cb8c512f13d2269",
+    "size": 5,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrol_links.ltx",
+    "sha256": "b13ce0589d447cd40926a987fce51f47bcb052306d18b38e28492b51f39b07f1",
+    "size": 346036,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrol_points.ltx",
+    "sha256": "fdb950549ceeee6436e9bde018f0dc7880ebe2ed0c92759cdf1834bab0157b20",
+    "size": 1187401,
+  },
+  {
+    "path": "rawdata/spawns/all.spawn/patrols.ltx",
+    "sha256": "58f44fc39af53c5d9c364acb1b06aca4e29ce41e7168cbdd0d255029ccb51561",
+    "size": 497101,
+  },
+  {
+    "path": "refused.json",
+    "sha256": "b9fdc0feee039badceaa819578872ad54c61bd7c64832ad05f3bbc8678f43daa",
+    "size": 1199,
+  },
+  {
+    "path": "stage/configs/archived.ltx",
+    "sha256": "fef56795d69407f09164d795b9dbb770ad373bc2a291cfcfef78cea7bce1a18c",
+    "size": 11,
+  },
+  {
+    "path": "stage/configs/system.ltx",
+    "sha256": "2d26d7689b0b3d13af6cae91ebd2f1728860a124da9b3c8457469a1199161af9",
+    "size": 18,
+  },
+  {
+    "path": "unpacked/bolt.object",
+    "sha256": "7b512ccf06638d4dc5086790bd1aad58772a567a5d2b3c141eb4b80913ec86ec",
+    "size": 24437,
+  },
+  {
+    "path": "unpacked/bolt.object.xrf.json",
+    "sha256": "930f3addc7e949f8234eba9879ace476c03dcfa880b99d685cf11058e0b10220",
+    "size": 227,
+  },
+  {
+    "path": "unpacked/bolt.ogf",
+    "sha256": "1646f0bdd6a31929ac46a0dfb5dfefd7975714fad6a65d36fdcfcb5af68f3391",
+    "size": 13803,
+  },
+  {
+    "path": "unpacked/particles.xr/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "unpacked/particles.xr/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
+    "path": "unpacked/particles.xr/header.ltx",
+    "sha256": "40a40cc067c5ae41dec907d61c4abf415bfe05aff3908ca9920aeb4b9768a08c",
+    "size": 49,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/alife_spawns.ltx",
+    "sha256": "99333fc8122c1b0aec6e4acc01d268dc39fb1e536d0597f35dcffc236f896380",
+    "size": 277731,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/artefact_spawns.ltx",
+    "sha256": "74f05635921e79abbde4d4d185b12c2175367e111e140d50956376a2eb88dd5f",
+    "size": 23684,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_cross_tables.gct",
+    "sha256": "7a8f76d6ebe399962ca8a70412f7d88690cd4824f791fd7562f18a04ec86032c",
+    "size": 7920,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_edges.ltx",
+    "sha256": "20ee8c896e7091189caf225f62fbcf8c66006beb66ae952cd88ef6dc6e6cf2fd",
+    "size": 136177,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_header.ltx",
+    "sha256": "83976976408c452364be077f229b9170ba9f5cfcfc039591142b201dabc55913",
+    "size": 145,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_levels.ltx",
+    "sha256": "b211789e66b81b85ad51f9ed3bca383888262fbb12ea7b0adb7ef12d62425ff9",
+    "size": 631,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_points.ltx",
+    "sha256": "05ac5885f19c7e927b037b5ece781fdacd3e1b607d4d5ac8080fd3ee1d57cda5",
+    "size": 47239,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/graphs_vertices.ltx",
+    "sha256": "7d087b92ee372eef1c259af8f7b3c32b9bffd8c65ed130f83d656d749c98b716",
+    "size": 233422,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/header.ltx",
+    "sha256": "d3f2f2aad94d24ab79954b2dad922479e4e2c5caae16bcf957d8d278004a4284",
+    "size": 152,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrol_links.ltx",
+    "sha256": "b13ce0589d447cd40926a987fce51f47bcb052306d18b38e28492b51f39b07f1",
+    "size": 346036,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrol_points.ltx",
+    "sha256": "fdb950549ceeee6436e9bde018f0dc7880ebe2ed0c92759cdf1834bab0157b20",
+    "size": 1187401,
+  },
+  {
+    "path": "unpacked/spawns/all.spawn/patrols.ltx",
+    "sha256": "58f44fc39af53c5d9c364acb1b06aca4e29ce41e7168cbdd0d255029ccb51561",
+    "size": 497101,
+  },
+]
+`;

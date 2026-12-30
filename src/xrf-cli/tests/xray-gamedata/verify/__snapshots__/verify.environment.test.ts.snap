@@ -1,0 +1,354 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify environment should record the reports as readable documents 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 1988,
+      "entries": 8,
+      "hits": 7,
+      "misses": 8,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "environment",
+        "status": "passed",
+        "summary": "7/7 environment configs valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify environment should record the reports as readable documents 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 1992,
+      "entries": 8,
+      "hits": 7,
+      "misses": 8,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Weather [00:00:00] references missing ambient [absent_ambient]",
+            "ruleId": "environment.reference",
+            "severity": "failure",
+            "subject": "configs/environment/weathers/test.ltx",
+          },
+        ],
+        "id": "environment",
+        "status": "failed",
+        "summary": "6/7 environment configs valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify environment should record the reports as readable documents 3`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 1988,
+      "entries": 8,
+      "hits": 7,
+      "misses": 8,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Ambient [ambient_ok] is missing required field [effects]",
+            "ruleId": "environment.engine",
+            "severity": "failure",
+            "subject": "configs/environment/ambients.ltx",
+          },
+          {
+            "message": "There is no environment\\sun_positions.ltx, which the engine stands the sun by",
+            "ruleId": "environment.engine",
+            "severity": "failure",
+            "subject": "configs/environment/sun_positions.ltx",
+          },
+        ],
+        "id": "environment",
+        "status": "failed",
+        "summary": "6/8 environment configs valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "extended",
+      "evidence": "named",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify environment should write the expected reports and files 1`] = `
+[
+  {
+    "path": "broken.json",
+    "sha256": "2bd5fb76f7461f4e31d47552630ef1dffdbcbf92636b58ad89ea75ca820950db",
+    "size": 1435,
+  },
+  {
+    "path": "broken/configs/environment/ambients.ltx",
+    "sha256": "ed55eee5009d835ff1e4838fbb1f08d047b630f4f2a02c39c187ec0931befee8",
+    "size": 87,
+  },
+  {
+    "path": "broken/configs/environment/environment.ltx",
+    "sha256": "64e87e33e7c35eaaa00c1c2335e6d8a1e1e454af1e46165ba0081c5b81fc6037",
+    "size": 155,
+  },
+  {
+    "path": "broken/configs/environment/sound_channels.ltx",
+    "sha256": "3fdc215fc0b72322668f00f726692d58979c77d147e3cb0572321dd65e1bb84a",
+    "size": 136,
+  },
+  {
+    "path": "broken/configs/environment/suns.ltx",
+    "sha256": "640d55f8afe6d01733d9e705107b819a9e6a303e066933a30aaf4685c77b5e45",
+    "size": 89,
+  },
+  {
+    "path": "broken/configs/environment/thunderbolt_collections.ltx",
+    "sha256": "5ccb749d9c808517df1104c701ca5ea328ebe2046cd069436428c0feed0797c8",
+    "size": 17,
+  },
+  {
+    "path": "broken/configs/environment/thunderbolts.ltx",
+    "sha256": "0fe93c20461051bb6114564aca47eae1353ad96012bcb90b9fbcc82bd0f961ad",
+    "size": 404,
+  },
+  {
+    "path": "broken/configs/environment/weathers/test.ltx",
+    "sha256": "6d34a2c38b03622b491421045982f849df12b26ecad413066ad76a9a29595328",
+    "size": 1104,
+  },
+  {
+    "path": "broken/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "broken/textures/sky/clouds.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "broken/textures/sky/first#small.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "broken/textures/sky/first.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "broken/textures/sky/second#small.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "broken/textures/sky/second.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "extended.json",
+    "sha256": "aa7ad14743afb5b1cddcb454cce7e8e73aee7adb8508769f28da03d47af1af55",
+    "size": 1692,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "114b2a455e9ea616e7b9051dd6062636ae6392b68ee2767be1666dff8a7a1add",
+    "size": 1168,
+  },
+  {
+    "path": "valid/configs/environment/ambients.ltx",
+    "sha256": "ed55eee5009d835ff1e4838fbb1f08d047b630f4f2a02c39c187ec0931befee8",
+    "size": 87,
+  },
+  {
+    "path": "valid/configs/environment/environment.ltx",
+    "sha256": "64e87e33e7c35eaaa00c1c2335e6d8a1e1e454af1e46165ba0081c5b81fc6037",
+    "size": 155,
+  },
+  {
+    "path": "valid/configs/environment/sound_channels.ltx",
+    "sha256": "3fdc215fc0b72322668f00f726692d58979c77d147e3cb0572321dd65e1bb84a",
+    "size": 136,
+  },
+  {
+    "path": "valid/configs/environment/suns.ltx",
+    "sha256": "640d55f8afe6d01733d9e705107b819a9e6a303e066933a30aaf4685c77b5e45",
+    "size": 89,
+  },
+  {
+    "path": "valid/configs/environment/thunderbolt_collections.ltx",
+    "sha256": "5ccb749d9c808517df1104c701ca5ea328ebe2046cd069436428c0feed0797c8",
+    "size": 17,
+  },
+  {
+    "path": "valid/configs/environment/thunderbolts.ltx",
+    "sha256": "0fe93c20461051bb6114564aca47eae1353ad96012bcb90b9fbcc82bd0f961ad",
+    "size": 404,
+  },
+  {
+    "path": "valid/configs/environment/weathers/test.ltx",
+    "sha256": "67f23b0f109d33e88730410154798da540745d35344193ecb297f063b1341d44",
+    "size": 1100,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "valid/textures/sky/clouds.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "valid/textures/sky/first#small.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "valid/textures/sky/first.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "valid/textures/sky/second#small.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+  {
+    "path": "valid/textures/sky/second.dds",
+    "sha256": "3c353eaac54b08b29f50c8f2fb7bf68ef3d2b103c1a7ad9334fd4cb862e02e13",
+    "size": 144,
+  },
+]
+`;

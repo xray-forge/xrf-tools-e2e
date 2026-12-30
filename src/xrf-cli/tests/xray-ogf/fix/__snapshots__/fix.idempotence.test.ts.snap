@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-ogf fix idempotence should leave a visual it already fixed alone 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Fixing ogf visual <sandbox>/meshes/residue.ogf",
+    "Normalized 0 of 1 visual(s), 0 bytes discarded, 1 unchanged, 0 failed",
+  ],
+}
+`;
+
+exports[`xray-ogf fix idempotence should report nothing left to discard 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-ogf",
+    "fix",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checked": 1,
+    "files": [],
+    "findings": [],
+    "isDryRun": false,
+    "unchanged": 1,
+  },
+}
+`;
+
+exports[`xray-ogf fix idempotence should write only the fixed visual and report 1`] = `
+[
+  {
+    "path": "again.json",
+    "sha256": "86058f2c634a812de447ceca0926f62af856dc4c72adeb1882488b46889a692f",
+    "size": 401,
+  },
+  {
+    "path": "meshes/residue.ogf",
+    "sha256": "433033159f338d374cd6f3db373f26327432ef6b4db8accac92fb6bbab0b5fb0",
+    "size": 210,
+  },
+]
+`;

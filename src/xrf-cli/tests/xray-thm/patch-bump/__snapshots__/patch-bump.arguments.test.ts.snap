@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-thm patch-bump arguments should reject both options during argument parsing before a report exists 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: the argument '--to <to>' cannot be used with '--off'",
+    "",
+    "Usage: xrf-cli xray-thm patch-bump --report <PATH> <--to <to>|--off> <path>",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`xray-thm patch-bump arguments should reject neither assignment nor disable during argument parsing before a report exists 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: the following required arguments were not provided:",
+    "  <--to <to>|--off>",
+    "",
+    "Usage: xrf-cli xray-thm patch-bump --report <PATH> <--to <to>|--off> <path>",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`xray-thm patch-bump arguments should write only the input 1`] = `
+[
+  {
+    "path": "input.thm",
+    "sha256": "b343b3f1db388b598a3acf9374e81a50693dc37f8e9d652ffb2ba9b7991b6fc1",
+    "size": 138,
+  },
+]
+`;

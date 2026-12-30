@@ -1,0 +1,410 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify meets unreachable files should answer non-zero and name both files 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "textures/k.dds: File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
+    "Check 'collisions' is failed with 1 finding(s)",
+    "Check failed: 1 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Opening gamedata project",
+    "Root: <sandbox>/gamedata, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
+    "Engine: vanilla (no extended engine signs)",
+    "Verifying gamedata project: <sandbox>/gamedata",
+    "Verifying modules:",
+    "  -ltx",
+    "",
+    "Verify declared source coverage:",
+    "Verified declared source coverage in <duration>, Every declared source opened",
+    "Verify path collisions:",
+    "Verified path collisions in <duration>, 1 file(s) cannot be reached, another file claims their path",
+    "Verify LTX files:",
+    "Verified LTX files in <duration>, 1/1 LTX files formatted; 0/1 sections valid",
+    "Gamedata project checked in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should carry the collision as its own check 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 3,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
+            "ruleId": "collisions.unreachable",
+            "severity": "failure",
+            "subject": "textures/k.dds",
+          },
+        ],
+        "id": "collisions",
+        "status": "failed",
+        "summary": "1 file(s) cannot be reached, another file claims their path",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "ltx",
+        "status": "passed",
+        "summary": "1/1 LTX files formatted; 0/1 sections valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should preserve its inputs and write readable reports 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
+            "ruleId": "collisions.unreachable",
+            "severity": "failure",
+            "subject": "textures/k.dds",
+          },
+        ],
+        "id": "collisions",
+        "status": "failed",
+        "summary": "1 file(s) cannot be reached, another file claims their path",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should preserve its inputs and write readable reports 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "File '<sandbox>/gamedata/textures/k.dds' cannot be reached, '<sandbox>/gamedata/textures/K.dds' claims this path",
+            "ruleId": "collisions.unreachable",
+            "severity": "failure",
+            "subject": "textures/k.dds",
+          },
+        ],
+        "id": "collisions",
+        "status": "failed",
+        "summary": "1 file(s) cannot be reached, another file claims their path",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should preserve its inputs and write readable reports 3`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should preserve its inputs and write readable reports 4`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets unreachable files should preserve its inputs and write readable reports 5`] = `
+[
+  {
+    "path": "clean.json",
+    "sha256": "624cfad4884afe6ec65062dfb422d053065b38ae2b9fbb57eb141e0359d215c7",
+    "size": 1145,
+  },
+  {
+    "path": "clean/configs/system.ltx",
+    "sha256": "5cac9f20c4fbb6af5a0d925326f9f25b1f740554698bed99cab1fe6166d19b61",
+    "size": 22,
+  },
+  {
+    "path": "clean/textures/k.dds",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "empty-check.json",
+    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
+    "size": 1478,
+  },
+  {
+    "path": "gamedata/configs/system.ltx",
+    "sha256": "5cac9f20c4fbb6af5a0d925326f9f25b1f740554698bed99cab1fe6166d19b61",
+    "size": 22,
+  },
+  {
+    "path": "gamedata/textures/K.dds",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/textures/k.dds",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "ignored-collision.json",
+    "sha256": "624cfad4884afe6ec65062dfb422d053065b38ae2b9fbb57eb141e0359d215c7",
+    "size": 1145,
+  },
+  {
+    "path": "report.json",
+    "sha256": "35448724b23b8c9c37de10ba5609a4366fd9344b231903e5f32f36ac7d89aee0",
+    "size": 1500,
+  },
+  {
+    "path": "unrelated-ignore.json",
+    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
+    "size": 1478,
+  },
+]
+`;

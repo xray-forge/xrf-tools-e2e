@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify mesh output should verify meshes 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "meshes/ogf/dev_bolt_hud.ogf: Mesh references missing motion 'dynamics\\devices\\dev_bolt\\dev_bolt_hud_animation'",
+    "meshes/ogf/dev_bolt_hud.ogf: Mesh references missing texture 'wpn\\wpn_bolt'",
+    "meshes/ogf/notes_paper_1.ogf: Mesh references missing texture 'item\\item_notes'",
+    "meshes/ogf/part_none.ogf: Mesh references missing texture 'glow\\glow_ghost'",
+    "meshes/ogf/residue_split_motion_ref.ogf: Mesh carries 34 bytes the engine never reads, an uncounted motion reference 'actors\\stalker_scenario_animation' split across the declared bounds of the motion refs chunk",
+    "meshes/ogf/residue_split_motion_ref.ogf: Mesh references missing motion 'actors\\stalker_animation'",
+    "meshes/ogf/residue_split_motion_ref.ogf: Mesh references missing motion 'actors\\stalker_scripts_animation'",
+    "meshes/ogf/residue_split_motion_ref.ogf: Mesh references missing motion 'actors\\stalker_smart_cover_animation'",
+    "meshes/ogf/residue_split_motion_ref.ogf: Mesh references missing motion 'actors\\zombied_animation'",
+    "meshes/ogf/wpn_pm_lod.ogf: Mesh references missing texture 'wpn\\wpn_pm'",
+    "meshes/omf/wpn_mp5_hud_animation.omf: Motion bone count does not match mesh: 2 mesh bones, 7 motion bones",
+    "Check 'meshes' is failed with 11 finding(s)",
+    "Check failed: 11 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Opening gamedata project",
+    "Root: <resources>/gamedata, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
+    "Engine: vanilla (no extended engine signs)",
+    "Verifying gamedata project: <resources>/gamedata",
+    "Verifying modules:",
+    "  -meshes",
+    "",
+    "Verify declared source coverage:",
+    "Verified declared source coverage in <duration>, Every declared source opened",
+    "Verify path collisions:",
+    "Verified path collisions in <duration>, No unreachable files",
+    "Verify meshes:",
+    "Verified meshes in <duration>, 1/1 shader libraries valid, 205 blender definitions; 0/5 meshes valid",
+    "Gamedata project checked in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata verify mesh output should write nothing 1`] = `[]`;

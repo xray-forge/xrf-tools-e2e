@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-ogf fix dry run should report a dry run without writing 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "Discarding uncounted motion reference 'actors\\stalker_scenario_animation' from <resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Checking ogf visual <resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf",
+    "Normalize <resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf: 34 bytes the engine never reads",
+    "Dry run, nothing written, <resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf would receive 210 bytes instead of 244",
+    "Dry run, nothing written: 1 of 1 visual(s) would be normalized, 34 bytes discarded, 0 unchanged, 0 failed",
+  ],
+}
+`;
+
+exports[`xray-ogf fix dry run should report what a dry run would discard 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-ogf",
+    "fix",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checked": 1,
+    "files": [
+      {
+        "cause": "split-motion-ref",
+        "destination": "<resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf",
+        "discardedReference": "actors\\stalker_scenario_animation",
+        "normalizedSize": 210,
+        "originalSize": 244,
+        "source": "<resources>/gamedata/meshes/ogf/residue_split_motion_ref.ogf",
+      },
+    ],
+    "findings": [],
+    "isDryRun": true,
+    "unchanged": 0,
+  },
+}
+`;
+
+exports[`xray-ogf fix dry run should write only its report 1`] = `
+[
+  {
+    "path": "dry-run.json",
+    "sha256": "b11fde6dff2edca9978a933b16abdb4adee10b130d16f060a96d6ee7ec85e8c5",
+    "size": 754,
+  },
+]
+`;

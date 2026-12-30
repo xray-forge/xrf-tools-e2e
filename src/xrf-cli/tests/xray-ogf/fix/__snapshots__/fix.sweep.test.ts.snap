@@ -1,0 +1,87 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-ogf fix sweep should report the sweep beside its findings 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-ogf",
+    "fix",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: Failed to fix 1 of 3 ogf visual(s)",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "checked": 3,
+    "files": [
+      {
+        "cause": "split-motion-ref",
+        "destination": "<sandbox>/meshes/residue.ogf",
+        "discardedReference": "actors\\stalker_scenario_animation",
+        "normalizedSize": 210,
+        "originalSize": 244,
+        "source": "<sandbox>/meshes/residue.ogf",
+      },
+    ],
+    "findings": [
+      {
+        "message": "Invalid error: Chunk 0x00000011 at position 13875 declares 4343 bytes, 9 remain before source end 13884",
+        "source": "<sandbox>/meshes/unaccountable.ogf",
+      },
+    ],
+    "isDryRun": false,
+    "unchanged": 1,
+  },
+}
+`;
+
+exports[`xray-ogf fix sweep should sweep a directory and fail for what it refused 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Discarding uncounted motion reference 'actors\\stalker_scenario_animation' from <sandbox>/meshes/residue.ogf",
+    "Failed to fix <sandbox>/meshes/unaccountable.ogf: Invalid error: Chunk 0x00000011 at position 13875 declares 4343 bytes, 9 remain before source end 13884",
+    "Error: Invalid error: Failed to fix 1 of 3 ogf visual(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (requested)",
+    "Fixing 3 ogf visuals in <sandbox>/meshes",
+    "Normalize <sandbox>/meshes/residue.ogf: 34 bytes the engine never reads",
+    "Ogf visual written into <sandbox>/meshes/residue.ogf",
+    "Normalized 1 of 3 visual(s), 34 bytes discarded, 1 unchanged, 1 failed",
+  ],
+}
+`;
+
+exports[`xray-ogf fix sweep should write only the sweep inputs and report 1`] = `
+[
+  {
+    "path": "meshes/nested/clean.ogf",
+    "sha256": "2c41c8c88a51e20277009d457b479083e7b3719b959d1576d1e2e3208c2cd224",
+    "size": 13867,
+  },
+  {
+    "path": "meshes/residue.ogf",
+    "sha256": "433033159f338d374cd6f3db373f26327432ef6b4db8accac92fb6bbab0b5fb0",
+    "size": 210,
+  },
+  {
+    "path": "meshes/unaccountable.ogf",
+    "sha256": "541bd62001d22d79dbba4211a78e359a517650a77caf7da10097552e7aba0b3b",
+    "size": 13884,
+  },
+  {
+    "path": "tree.json",
+    "sha256": "4664a95dc18b8890ee2e3c54d4fbfe03ec068af902d509f9d48e14b3623b9bf1",
+    "size": 957,
+  },
+]
+`;

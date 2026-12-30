@@ -1,0 +1,167 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-omf filter-motions should keep a named motion 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Filtered omf motions <resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf, 1/3 kept",
+    "Filtered omf file written into <sandbox>/kept-idle.omf",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should keep motions by prefix 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Filtered omf motions <resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf, 2/3 kept",
+    "Filtered omf file written into <sandbox>/kept-svd.omf",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should keep several named motions at once 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Filtered omf motions <resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf, 2/3 kept",
+    "Filtered omf file written into <sandbox>/kept-two.omf",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should read back every kept motion 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Read omf file <sandbox>/kept-two.omf",
+    "Omf file information",
+    "Version: 4",
+    "Motions: 2 idle,svd_shoot",
+    "Bones total: 7",
+    "Parts: default",
+    "Part 'default' bones: wpn_body,body,trigger,wpn_scope,zatvor,lock,magazin",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should read back only the kept motions 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Read omf file <sandbox>/kept-svd.omf",
+    "Omf file information",
+    "Version: 4",
+    "Motions: 2 svd_shoot,svd_reload",
+    "Bones total: 7",
+    "Parts: default",
+    "Part 'default' bones: wpn_body,body,trigger,wpn_scope,zatvor,lock,magazin",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should report a dry run without writing 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Filtered omf motions <resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf, 1/3 kept",
+    "Dry run, nothing written, <sandbox>/never-written.omf would receive 1 motions",
+  ],
+}
+`;
+
+exports[`xray-omf filter-motions should report a filter dry run as one that wrote nothing 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-omf",
+    "filter-motions",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "destination": "<sandbox>/never-written.omf",
+    "isDryRun": true,
+    "kept": [
+      "idle",
+    ],
+    "source": "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf",
+    "total": 3,
+  },
+}
+`;
+
+exports[`xray-omf filter-motions should report which motions a filter kept 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-omf",
+    "filter-motions",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "destination": "<sandbox>/kept-idle.omf",
+    "isDryRun": false,
+    "kept": [
+      "idle",
+    ],
+    "source": "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf",
+    "total": 3,
+  },
+}
+`;
+
+exports[`xray-omf filter-motions should write the expected files 1`] = `
+[
+  {
+    "path": "filter-dry.json",
+    "sha256": "6a26c016e9504cf1fc13d5633a68d344089993dc76adfee9f7c810d7f5e14007",
+    "size": 511,
+  },
+  {
+    "path": "filter.json",
+    "sha256": "1561cb88e1189faa5f47eb16ba0eb0eb8204173f563f3cb8e660f6586e20a7c0",
+    "size": 508,
+  },
+  {
+    "path": "kept-idle.omf",
+    "sha256": "0d6070cb2dc20aa5a4b1231db0ec8e4e855e98dea2ce2d317670177209525e66",
+    "size": 321,
+  },
+  {
+    "path": "kept-svd.omf",
+    "sha256": "e4d8b2326e0d3455d5e4efa81447008b453d3355b8fc0e8c05636e6838ec65dd",
+    "size": 3158,
+  },
+  {
+    "path": "kept-two.omf",
+    "sha256": "9486d595a166652219c0e9feabcef44ac971e236a8066cd21b6c2f2ab280ad1e",
+    "size": 724,
+  },
+]
+`;

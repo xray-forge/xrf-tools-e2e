@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-spawn info report should report the kind, identity and census of a game spawn 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-spawn",
+    "info",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "artefactSpawnPoints": 256,
+    "graph": {
+      "edges": 2568,
+      "points": 512,
+      "version": 10,
+      "vertices": 934,
+    },
+    "guid": "a117405b-0a2e-a781-4ab5-f7aa88ae759c",
+    "kind": "game",
+    "levels": 5,
+    "objects": 262,
+    "patrols": 4636,
+    "version": 10,
+  },
+}
+`;

@@ -1,0 +1,1292 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-level verify report should expose decoded bounds and geometry layouts in verbose output 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Verifying compiled level <sandbox>/triangle",
+    "Read 1 visuals in <duration>, 1 drawable and 1 with a fast path",
+    "Addressed 3 vertices and 3 indices against a 4 entry shader table",
+    "0 sectors joined by 0 portals, named 0 times between them",
+    "Sectors reach 0 visuals, 0 drawables reached by more than one, 1 reached by none",
+    "0 static lights, none of them a sun",
+    "Decoded geometry spans (0.0, 0.0, 0.0) to (1.0, 1.0, 0.0), widest texture coordinate 0.0 tiles",
+    "Layout positions only: 2 visuals",
+    "MT_NORMAL: 1 visuals",
+    "No AI map was checked",
+    "Verification of the level: passed",
+  ],
+}
+`;
+
+exports[`xray-level verify report should pass every check for drawable geometry 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-level verify report should preserve fixture bytes and write only the requested reports 1`] = `
+[
+  {
+    "path": "broken-geometry.json",
+    "sha256": "906d66b99f71633ca9349d5092b43f05802b44a3db76b032aef63281b7c5eb6f",
+    "size": 2134,
+  },
+  {
+    "path": "broken-geometry/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "broken-geometry/level.geom",
+    "sha256": "31313632296176cb4d06715f3a4203f40173ee77f45b1a0fec285352f1ade1fa",
+    "size": 89,
+  },
+  {
+    "path": "invalid-fastpath.json",
+    "sha256": "1a65f07199f7aa130936dd64f59d2b3d6f9c7f5d862cae1a363ad784665b77d6",
+    "size": 2322,
+  },
+  {
+    "path": "invalid-fastpath/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "invalid-fastpath/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "invalid-fastpath/level.geomx",
+    "sha256": "db4e7f1c6d071c4495812f3bf49c017582cf96f73b6661c31cd81e58ea42641e",
+    "size": 90,
+  },
+  {
+    "path": "invalid-geometry.json",
+    "sha256": "74ef4f33915cbbe2f5cfd1da4b23b5b0d36983226083bf47e9ab59efa5fbad75",
+    "size": 2600,
+  },
+  {
+    "path": "invalid-geometry/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "invalid-geometry/level.geom",
+    "sha256": "7663231b82ce5be50f601825875f3123fd8b2443625ea1b68db74275853d1945",
+    "size": 90,
+  },
+  {
+    "path": "invalid-geometry/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "invalid-range.json",
+    "sha256": "1ec6465c096bdf093aeb115426f97c6694733e8403a67eb0899ed321407e163d",
+    "size": 2645,
+  },
+  {
+    "path": "invalid-range/level",
+    "sha256": "d29e0f65d8e604df92cca46fa2303123ea652a1ebc1a1b291d396f8c95fa8ffe",
+    "size": 205,
+  },
+  {
+    "path": "invalid-range/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "invalid-range/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "invalid-shader.json",
+    "sha256": "05343757993a7bb7e1cc45649dbc18fba9f1335f192916d1decbb11fad11abaa",
+    "size": 2321,
+  },
+  {
+    "path": "invalid-shader/level",
+    "sha256": "bde1947c2b6393ce273380c94df3b5c59a192c9ebaf0ede8e7c76b3f0469ae33",
+    "size": 205,
+  },
+  {
+    "path": "invalid-shader/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "invalid-shader/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "malformed-shader.json",
+    "sha256": "13b0ea1a17a15a0d976ce863d8220a249a246167808c00a4a37b7afd34c07adf",
+    "size": 2391,
+  },
+  {
+    "path": "malformed-shader/level",
+    "sha256": "b90c41d56d4ec49b68bea0b0ac6bdea5af82d985be88208995e07e71173a8ce5",
+    "size": 205,
+  },
+  {
+    "path": "malformed-shader/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "malformed-shader/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "minimal.json",
+    "sha256": "6d099d9c1669112c71b15f2053d789579a48134f638554993d26f88c2849c235",
+    "size": 2060,
+  },
+  {
+    "path": "minimal/level",
+    "sha256": "be85bc59ad17ae04f2c43de0747e8eee496b24d6b0e94a6430dfd481c5bd569f",
+    "size": 12,
+  },
+  {
+    "path": "missing.json",
+    "sha256": "3700e1aa81e3c0cb0fb1f92da2020e27ea398af3a4e6d7552c33fcff67adecb6",
+    "size": 2035,
+  },
+  {
+    "path": "triangle.json",
+    "sha256": "6649b7d9e0a4d628bf8b15080f941103e8a0bad34e02c9385edf7d6072cb395c",
+    "size": 2048,
+  },
+  {
+    "path": "triangle/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "triangle/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "triangle/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "truncated.json",
+    "sha256": "262ffffb53135982174743b29b552bf62e7691b14bb0de5f5ca717b3afed7615",
+    "size": 2081,
+  },
+  {
+    "path": "truncated/level",
+    "sha256": "d5f5a9cb5945f773689ab13daa5991651a9a37f70fdee13f8a7c134609997ba9",
+    "size": 11,
+  },
+]
+`;
+
+exports[`xray-level verify report should print all geometry findings and their failure count 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Check 'level.geometry' is failed with 2 finding(s)",
+    "Check failed: 2 finding(s)",
+  ],
+  "stdout": [
+    "Verifying compiled level <sandbox>/invalid-geometry",
+    "Read 1 visuals in <duration>, 1 drawable and 1 with a fast path",
+    "Addressed 3 vertices and 3 indices against a 4 entry shader table",
+    "0 sectors joined by 0 portals, named 0 times between them",
+    "Sectors reach 0 visuals, 0 drawables reached by more than one, 1 reached by none",
+    "0 static lights, none of them a sun",
+    "Decoded geometry spans (NaN, 0.0, 0.0) to (NaN, 1.0, 0.0), widest texture coordinate 0.0 tiles",
+    "Layout positions only: 2 visuals",
+    "MT_NORMAL: 1 visuals",
+    "No AI map was checked",
+    "  failure [level.visuals.indices.out_of_range] <sandbox>/invalid-geometry/level.geom: Visual 0 draws index 3, past the 3 vertices it declares",
+    "  failure [level.visuals.vertices.not_finite] <sandbox>/invalid-geometry/level.geom: Visual 0 carries a vertex at 0 whose position is not a finite number",
+  ],
+}
+`;
+
+exports[`xray-level verify report should report broken-geometry findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Invalid error: Chunk 0x0000000a at position 76 declares 14 bytes, 13 remain before source end 89",
+            "ruleId": "level.geometry.read",
+            "severity": "failure",
+            "subject": "<sandbox>/broken-geometry/level.geom",
+          },
+        ],
+        "id": "level.read",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": null,
+      "drawableVisuals": 0,
+      "fastpathVisuals": 0,
+      "hasSun": false,
+      "indices": 0,
+      "layouts": {},
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 0,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report invalid-fastpath findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Visual 0 draws index 3, past the 3 vertices it declares",
+            "ruleId": "level.visuals.indices.out_of_range",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-fastpath/level.geomx",
+          },
+        ],
+        "id": "level.geometry",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report invalid-geometry findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Visual 0 draws index 3, past the 3 vertices it declares",
+            "ruleId": "level.visuals.indices.out_of_range",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-geometry/level.geom",
+          },
+          {
+            "message": "Visual 0 carries a vertex at 0 whose position is not a finite number",
+            "ruleId": "level.visuals.vertices.not_finite",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-geometry/level.geom",
+          },
+        ],
+        "id": "level.geometry",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": null,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": null,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report invalid-range findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Visual 0 draws 2 indices, which is not a whole number of triangles",
+            "ruleId": "level.visuals.indices.not_triangles",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-range/level.geom",
+          },
+          {
+            "message": "Visual 0: Invalid error: Unexpected level render geometry range [0..0+4) in vertex buffer 0, which declares 3",
+            "ruleId": "level.visuals.vertices.unreadable",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-range/level.geom",
+          },
+        ],
+        "id": "level.ranges",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 2,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 4,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report invalid-shader findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Visual 0 names shader table entry 4, past the 4 the table holds",
+            "ruleId": "level.visuals.shader.out_of_range",
+            "severity": "failure",
+            "subject": "<sandbox>/invalid-shader/level",
+          },
+        ],
+        "id": "level.ranges",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report malformed-shader findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.read",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Visual 0 names shader table entry 1 (broken), which carries no delimiter and the renderer dereferences the result without a null check",
+            "ruleId": "level.visuals.shader.malformed",
+            "severity": "failure",
+            "subject": "<sandbox>/malformed-shader/level",
+          },
+        ],
+        "id": "level.ranges",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": {
+        "max": {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+        },
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+        },
+      },
+      "drawableVisuals": 1,
+      "fastpathVisuals": 1,
+      "hasSun": false,
+      "indices": 3,
+      "layouts": {
+        "positionsOnly": 2,
+      },
+      "lights": 0,
+      "modelTypes": {
+        "MT_NORMAL": 1,
+      },
+      "orphanedDrawables": 1,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 4,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 3,
+      "visuals": 1,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report minimal findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "The level carries no shader table, which the renderer asserts on",
+            "ruleId": "level.shaders.absent",
+            "severity": "failure",
+            "subject": "<sandbox>/minimal/level",
+          },
+        ],
+        "id": "level.read",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": null,
+      "drawableVisuals": 0,
+      "fastpathVisuals": 0,
+      "hasSun": false,
+      "indices": 0,
+      "layouts": {},
+      "lights": 0,
+      "modelTypes": {},
+      "orphanedDrawables": 0,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 0,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 0,
+      "visuals": 0,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report missing findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Level file was not found: <sandbox>/missing/level",
+            "ruleId": "level.read",
+            "severity": "failure",
+            "subject": "<sandbox>/missing/level",
+          },
+        ],
+        "id": "level.read",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": null,
+      "drawableVisuals": 0,
+      "fastpathVisuals": 0,
+      "hasSun": false,
+      "indices": 0,
+      "layouts": {},
+      "lights": 0,
+      "modelTypes": {},
+      "orphanedDrawables": 0,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 0,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 0,
+      "visuals": 0,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should report truncated findings with a check-failure exit 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-level",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "aiStats": null,
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Invalid error: Chunk 0x00000001 at position 8 declares 4 bytes, 3 remain before source end 11",
+            "ruleId": "level.read",
+            "severity": "failure",
+            "subject": "<sandbox>/truncated/level",
+          },
+        ],
+        "id": "level.read",
+        "status": "failed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ranges",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.geometry",
+        "status": "passed",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.read",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.links",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.ai.graph",
+        "status": "skipped",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "level.spawn.separators",
+        "status": "skipped",
+      },
+    ],
+    "stats": {
+      "bounds": null,
+      "drawableVisuals": 0,
+      "fastpathVisuals": 0,
+      "hasSun": false,
+      "indices": 0,
+      "layouts": {},
+      "lights": 0,
+      "modelTypes": {},
+      "orphanedDrawables": 0,
+      "portals": 0,
+      "sectorPortalReferences": 0,
+      "sectorVisuals": 0,
+      "sectors": 0,
+      "shaderEntries": 0,
+      "sharedDrawables": 0,
+      "strayNormals": 0,
+      "vertices": 0,
+      "visuals": 0,
+      "widestCoordinate": 0,
+    },
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-level verify report should require a level directory 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: the following required arguments were not provided:",
+    "  <path|--root <root>>",
+    "",
+    "Usage: xrf-cli xray-level verify <path|--root <root>>",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;

@@ -1,0 +1,175 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify particle usage should record both reports as readable documents 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 52,
+      "entries": 2,
+      "hits": 2,
+      "misses": 2,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "particles-usage",
+        "status": "passed",
+        "summary": "1/1 particle references valid; 0/0 spawn files readable; 0 custom data sections unparsed",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify particle usage should record both reports as readable documents 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 38,
+      "entries": 2,
+      "hits": 2,
+      "misses": 2,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Unknown particle reference: [sr_particle] name = missing_particle",
+            "ruleId": "particles-usage.reference",
+            "severity": "failure",
+            "subject": "configs/particles.ltx",
+          },
+        ],
+        "id": "particles-usage",
+        "status": "failed",
+        "summary": "0/1 particle references valid; 0/0 spawn files readable; 0 custom data sections unparsed",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify particle usage should write the expected reports and files 1`] = `
+[
+  {
+    "path": "missing.json",
+    "sha256": "c3f8532e3e1754e186b1058bed4d21a1bf75d60173994a1336a2dba207e41f9a",
+    "size": 1487,
+  },
+  {
+    "path": "missing/configs/particles.ltx",
+    "sha256": "19a0124a28179de5f90e61b8a3c5749a0c336b2936a61355861079514ecaabc0",
+    "size": 38,
+  },
+  {
+    "path": "missing/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "missing/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "fe2273d54a5ef8f32b6fbb6c95f0f00554b54fa754a781261e5682f1352878ba",
+    "size": 1229,
+  },
+  {
+    "path": "valid/configs/particles.ltx",
+    "sha256": "6c0778584957c0b8358146f220bf3523645103757c984b3dd6f5ec71df2bcc2b",
+    "size": 52,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "valid/particles.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+]
+`;

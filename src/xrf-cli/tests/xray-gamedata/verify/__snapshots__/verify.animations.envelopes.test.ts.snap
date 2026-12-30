@@ -1,0 +1,283 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify animations envelopes should read, write back and evaluate a shipped object motion and post-process effect 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Opening gamedata project",
+    "Root: <sandbox>/valid, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
+    "Engine: vanilla (no extended engine signs)",
+    "Verifying gamedata project: <sandbox>/valid",
+    "Verifying modules:",
+    "  -animations",
+    "",
+    "Verify declared source coverage:",
+    "Verified declared source coverage in <duration>, Every declared source opened",
+    "Verify path collisions:",
+    "Verified path collisions in <duration>, No unreachable files",
+    "Verify animations:",
+    "Verified animations in <duration>, 0/0 player HUD sections valid, 0/0 HUD item animations valid, 0 motion collisions across 0 HUD namespaces, 1/1 object motions valid, 1/1 post-process effects valid",
+    "Gamedata project checked in <duration>",
+    "Gamedata project: passed",
+  ],
+}
+`;
+
+exports[`xray-gamedata verify animations envelopes should record the reports as readable documents 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 1,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "animations",
+        "status": "passed",
+        "summary": "0/0 player HUD sections valid, 0/0 HUD item animations valid, 0 motion collisions across 0 HUD namespaces, 1/1 object motions valid, 1/1 post-process effects valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify animations envelopes should record the reports as readable documents 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 1,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Does not write back to the bytes it was read from: 335 bytes read, 323 written, first difference at byte 323",
+            "ruleId": "animations.object-motion-round-trip",
+            "severity": "failure",
+            "subject": "anims/extra_chunk.anm",
+          },
+          {
+            "message": "Noise granularity reaches 0.000 at time 1.000, which the engine refuses at full strength",
+            "ruleId": "animations.post-process-noise-granularity",
+            "severity": "failure",
+            "subject": "anims/noise_granularity.ppe",
+          },
+          {
+            "message": "Channel 'position x' evaluates to NaN at time 0.200",
+            "ruleId": "animations.object-motion-value",
+            "severity": "failure",
+            "subject": "anims/non_finite.anm",
+          },
+          {
+            "message": "Channel 'color map influence' evaluates to inf at time -5.000",
+            "ruleId": "animations.post-process-value",
+            "severity": "failure",
+            "subject": "anims/non_finite.ppe",
+          },
+          {
+            "message": "Failed to read object motion: Invalid error: Chunk 0x00001100 at position 8 declares 315 bytes, 92 remain before source end 100",
+            "ruleId": "animations.object-motion-read",
+            "severity": "failure",
+            "subject": "anims/truncated.anm",
+          },
+          {
+            "message": "Failed to read post-process effect: IO error: failed to fill whole buffer",
+            "ruleId": "animations.post-process-read",
+            "severity": "failure",
+            "subject": "anims/truncated.ppe",
+          },
+        ],
+        "id": "animations",
+        "status": "failed",
+        "summary": "0/0 player HUD sections valid, 0/0 HUD item animations valid, 0 motion collisions across 0 HUD namespaces, 0/3 object motions valid, 0/3 post-process effects valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify animations envelopes should report each damaged motion and effect under the rule it breaks 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "anims/extra_chunk.anm: Does not write back to the bytes it was read from: 335 bytes read, 323 written, first difference at byte 323",
+    "anims/noise_granularity.ppe: Noise granularity reaches 0.000 at time 1.000, which the engine refuses at full strength",
+    "anims/non_finite.anm: Channel 'position x' evaluates to NaN at time 0.200",
+    "anims/non_finite.ppe: Channel 'color map influence' evaluates to inf at time -5.000",
+    "anims/truncated.anm: Failed to read object motion: Invalid error: Chunk 0x00001100 at position 8 declares 315 bytes, 92 remain before source end 100",
+    "anims/truncated.ppe: Failed to read post-process effect: IO error: failed to fill whole buffer",
+    "Check 'animations' is failed with 6 finding(s)",
+    "Check failed: 6 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Opening gamedata project",
+    "Root: <sandbox>/damaged, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
+    "Engine: vanilla (no extended engine signs)",
+    "Verifying gamedata project: <sandbox>/damaged",
+    "Verifying modules:",
+    "  -animations",
+    "",
+    "Verify declared source coverage:",
+    "Verified declared source coverage in <duration>, Every declared source opened",
+    "Verify path collisions:",
+    "Verified path collisions in <duration>, No unreachable files",
+    "Verify animations:",
+    "Verified animations in <duration>, 0/0 player HUD sections valid, 0/0 HUD item animations valid, 0 motion collisions across 0 HUD namespaces, 0/3 object motions valid, 0/3 post-process effects valid",
+    "Gamedata project checked in <duration>",
+  ],
+}
+`;
+
+exports[`xray-gamedata verify animations envelopes should write only its fixture and reports 1`] = `
+[
+  {
+    "path": "damaged.json",
+    "sha256": "e01e58cdd5a1f0a34be76b7ecf1e0dd6f14573fbd4801d56d43caaf4ecd9a272",
+    "size": 2966,
+  },
+  {
+    "path": "damaged/anims/extra_chunk.anm",
+    "sha256": "e295707b43a24642ca043b1988666d88f0de8c056814bb5eaa944af4b2571f9a",
+    "size": 335,
+  },
+  {
+    "path": "damaged/anims/noise_granularity.ppe",
+    "sha256": "cb4972b9829ed4dabcca27c032d06f57f2dac4bd93937288a1175b1f9b6c716d",
+    "size": 190,
+  },
+  {
+    "path": "damaged/anims/non_finite.anm",
+    "sha256": "d086daa5e0b5a95d8096154161e1ce5f257e9133dfa798fefb1b06675728a542",
+    "size": 323,
+  },
+  {
+    "path": "damaged/anims/non_finite.ppe",
+    "sha256": "4fa674f87978dc25f6d242904fec2c0a7a2bcfb1b35983dbaaf762eb8b135d98",
+    "size": 144,
+  },
+  {
+    "path": "damaged/anims/truncated.anm",
+    "sha256": "e3605feb746b65dc73a919087e7f6e162e8ad85ce2c9fa8c6b27c72f2ceac7b5",
+    "size": 100,
+  },
+  {
+    "path": "damaged/anims/truncated.ppe",
+    "sha256": "780088d5a0d3a38375c71573017b264404b82f8509e544eb54c68f13302aed3f",
+    "size": 60,
+  },
+  {
+    "path": "damaged/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "18c78af50ed0decefdf985035383f8d34f9db216514a496bb4edccddade084fe",
+    "size": 1298,
+  },
+  {
+    "path": "valid/anims/camera_effects/weapon/ak74_shoot.anm",
+    "sha256": "079479b912671deba4db888deac5243d1b59368ac5bac17af914941b1bcd6626",
+    "size": 323,
+  },
+  {
+    "path": "valid/anims/psi.ppe",
+    "sha256": "829ad3bf9ded31992e3891e9a48cf0ff608dfc79a189c697146ad9f1525ddaa0",
+    "size": 144,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+]
+`;

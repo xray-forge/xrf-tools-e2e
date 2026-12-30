@@ -53,7 +53,7 @@ exports[`volume set overrides should report the same buried copy from the listin
     "version": "<build>",
   },
   "command": [
-    "gamedata",
+    "xray-gamedata",
     "list",
   ],
   "duration": "<duration>",
@@ -124,8 +124,8 @@ exports[`volume set overrides should write the expected files 1`] = `
   },
   {
     "path": "listing.json",
-    "sha256": "4db6d42cb7132799e80a3f5162cdc2b2d1937d75e239bc289859f353068dc6d1",
-    "size": 891,
+    "sha256": "6d94d865a25a8130d4ee6ef9a7f9d3f28429325e72ee199751d5616ab1f11f0e",
+    "size": 896,
   },
   {
     "path": "patch/Textures/Wpn/WPN_AK74.DDS",

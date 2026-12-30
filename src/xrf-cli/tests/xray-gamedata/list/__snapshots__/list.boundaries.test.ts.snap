@@ -1,0 +1,154 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata list prefix boundaries should record the boundary and empty selections 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/boundary",
+        "isArchived": false,
+        "logicalPath": "configs\\kept.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "boundary",
+        "root": "<sandbox>/boundary",
+      },
+    ],
+    "origin": "<sandbox>/boundary",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list prefix boundaries should record the boundary and empty selections 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/boundary",
+        "isArchived": false,
+        "logicalPath": "configs_backup\\kept.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "boundary",
+        "root": "<sandbox>/boundary",
+      },
+    ],
+    "origin": "<sandbox>/boundary",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list prefix boundaries should record the boundary and empty selections 3`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "boundary",
+        "root": "<sandbox>/boundary",
+      },
+    ],
+    "origin": "<sandbox>/boundary",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list prefix boundaries should write the expected files 1`] = `
+[
+  {
+    "path": "absent.json",
+    "sha256": "54d27eb9216a05bbd5a7b03f90abc177f09f60a9ad8b5e1c7ae009dedac7759f",
+    "size": 622,
+  },
+  {
+    "path": "boundary/configs/kept.ltx",
+    "sha256": "103a539289a678adff8051e579582bc226aeccd3bcf7854bc6bc4d3cbd0c3b4f",
+    "size": 7,
+  },
+  {
+    "path": "boundary/configs_backup/kept.ltx",
+    "sha256": "5de1b9e21771847fc4e64095eb2d16d4db2e89001917d01e8675ca8daf1c5786",
+    "size": 10,
+  },
+  {
+    "path": "ignore.json",
+    "sha256": "781d0125bd205fd76ef9ec0d49417ab0f9b596237e376264b1aea391a3409564",
+    "size": 765,
+  },
+  {
+    "path": "prefix.json",
+    "sha256": "b2d77b65107e43e9542cf1506940e48cd011a6fa72f2411c058764633f545ae5",
+    "size": 758,
+  },
+]
+`;

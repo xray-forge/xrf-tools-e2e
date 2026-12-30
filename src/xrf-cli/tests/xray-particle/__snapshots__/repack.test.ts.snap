@@ -1,0 +1,138 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-particle repack and particle re-unpack should re-unpack an unpacked directory 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Re-unpacking <sandbox>/unpacked into <sandbox>/re-unpacked",
+    "Re-unpacked <sandbox>/re-unpacked in <duration>",
+  ],
+}
+`;
+
+exports[`xray-particle repack and particle re-unpack should re-unpack an unpacked directory 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-particle",
+    "re-unpack",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "destination": "<sandbox>/re-unpacked",
+    "readDuration": "<duration>",
+    "source": "<sandbox>/unpacked",
+    "writeDuration": "<duration>",
+  },
+}
+`;
+
+exports[`xray-particle repack and particle re-unpack should repack a container in one step 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Repacking <resources>/gamedata/particles.xr into <sandbox>/repacked.xr",
+    "Repacked <sandbox>/repacked.xr in <duration>",
+  ],
+}
+`;
+
+exports[`xray-particle repack and particle re-unpack should repack a container in one step 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-particle",
+    "repack",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "destination": "<sandbox>/repacked.xr",
+    "readDuration": "<duration>",
+    "source": "<resources>/gamedata/particles.xr",
+    "writeDuration": "<duration>",
+  },
+}
+`;
+
+exports[`xray-particle repack and particle re-unpack should unpack the source container 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Unpacking <resources>/gamedata/particles.xr into <sandbox>/unpacked",
+    "Unpacked <sandbox>/unpacked in <duration>",
+  ],
+}
+`;
+
+exports[`xray-particle repack and particle re-unpack should write the expected files 1`] = `
+[
+  {
+    "path": "re-unpack.json",
+    "sha256": "b9d2ea12e2bf3fbb70a21fc293a3acdff057c31934fd6e24063576c251c13de7",
+    "size": 463,
+  },
+  {
+    "path": "re-unpacked/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "re-unpacked/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
+    "path": "re-unpacked/header.ltx",
+    "sha256": "40a40cc067c5ae41dec907d61c4abf415bfe05aff3908ca9920aeb4b9768a08c",
+    "size": 49,
+  },
+  {
+    "path": "repack.json",
+    "sha256": "773058232ed2ae7de3887c7b385eeae874204147140936b144ad8c90ade8ce8a",
+    "size": 475,
+  },
+  {
+    "path": "repacked.xr",
+    "sha256": "0786f7746df643a37b6420b652744270d1fdc15787740bad1c1c33b222a81037",
+    "size": 1184775,
+  },
+  {
+    "path": "unpacked/effects.ltx",
+    "sha256": "883cd5b870743a27eec4c352b748e01eca0c17a62bc9da2d819079915658d400",
+    "size": 3251974,
+  },
+  {
+    "path": "unpacked/groups.ltx",
+    "sha256": "4efe646d5aaef8fbdd09f320a4dcb2a267973d505bd95aa0f5827e5e2e638105",
+    "size": 306686,
+  },
+  {
+    "path": "unpacked/header.ltx",
+    "sha256": "40a40cc067c5ae41dec907d61c4abf415bfe05aff3908ca9920aeb4b9768a08c",
+    "size": 49,
+  },
+]
+`;

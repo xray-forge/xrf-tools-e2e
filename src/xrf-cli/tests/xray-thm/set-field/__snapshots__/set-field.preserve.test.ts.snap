@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-thm set-field preservation should report the descriptor it changed 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Set fields; descriptors changed: 1, already as named: 0, skipped: 0",
+  ],
+}
+`;
+
+exports[`xray-thm set-field preservation should report the descriptor it changed 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-thm",
+    "set-field",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "changed": [
+      "<sandbox>/cat.thm",
+    ],
+    "isDryRun": false,
+    "skipped": 0,
+    "unchanged": 0,
+  },
+}
+`;
+
+exports[`xray-thm set-field preservation should write the expected files 1`] = `
+[
+  {
+    "path": "cat.thm",
+    "sha256": "228519bc2c03f5c90737d87b416be5eccfb1eb2bebc100dd26a124bf783c1d86",
+    "size": 138,
+  },
+  {
+    "path": "dry.json",
+    "sha256": "03ba1fb4915ea5532fd03929274b2fa3843725af597e4419d344ee5b6772597f",
+    "size": 419,
+  },
+  {
+    "path": "edit.json",
+    "sha256": "32fe5796acafe45dfed15829e383e1c7b18b58ca1400c5b02ec1b977547ef01d",
+    "size": 420,
+  },
+]
+`;

@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-thm patch-bump dry run should report a dry run without writing 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Dry run, nothing written, bump '' -> 'wpn\\wpn_pm\\wpn_pm_bump' and <sandbox>/never-written.thm would receive 160 bytes instead of 138",
+  ],
+}
+`;
+
+exports[`xray-thm patch-bump dry run should report the intended original and patched sizes 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-thm",
+    "patch-bump",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "isDryRun": true,
+    "originalSize": 138,
+    "patchedSize": 160,
+    "previousMode": 1,
+    "previousName": "",
+  },
+}
+`;
+
+exports[`xray-thm patch-bump dry run should write only the report and preserved destination 1`] = `
+[
+  {
+    "path": "dry.json",
+    "sha256": "0dc450733ba4e7041679c3a3e9f86c415e715e4c593021c692209bcac4615460",
+    "size": 428,
+  },
+  {
+    "path": "never-written.thm",
+    "sha256": "b343b3f1db388b598a3acf9374e81a50693dc37f8e9d652ffb2ba9b7991b6fc1",
+    "size": 138,
+  },
+]
+`;

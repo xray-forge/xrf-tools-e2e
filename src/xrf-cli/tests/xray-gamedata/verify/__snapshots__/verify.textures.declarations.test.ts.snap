@@ -1,0 +1,179 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify ineffective texture declarations should write the expected reports and files 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 0,
+      "misses": 3,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Texture descriptor declares bump 'detail' but its texture type 'Bump Map' is skipped by the engine",
+            "ruleId": "textures.bump-declaration",
+            "severity": "warning",
+            "subject": "textures/disqualified.thm",
+          },
+          {
+            "message": "Texture descriptor asks for a bump in mode 'Use' with an empty name",
+            "ruleId": "textures.bump-declaration",
+            "severity": "warning",
+            "subject": "textures/empty.thm",
+          },
+        ],
+        "id": "textures",
+        "status": "passed",
+        "summary": "0/0 textures valid; 0/0 declared bumps resolved, 2 bump declarations the engine never reads",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify ineffective texture declarations should write the expected reports and files 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 0,
+      "entries": 1,
+      "hits": 0,
+      "misses": 3,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Texture descriptor declares bump 'detail' but its texture type 'Bump Map' is skipped by the engine",
+            "ruleId": "textures.bump-declaration",
+            "severity": "warning",
+            "subject": "textures/disqualified.thm",
+          },
+          {
+            "message": "Texture descriptor asks for a bump in mode 'Use' with an empty name",
+            "ruleId": "textures.bump-declaration",
+            "severity": "warning",
+            "subject": "textures/empty.thm",
+          },
+        ],
+        "id": "textures",
+        "status": "failed",
+        "summary": "0/0 textures valid; 0/0 declared bumps resolved, 2 bump declarations the engine never reads",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify ineffective texture declarations should write the expected reports and files 3`] = `
+[
+  {
+    "path": "gamedata/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/textures/disqualified.thm",
+    "sha256": "2b5dfa6deebf257b8027dcdf9d227a87211d1cf0ca00744048e504ee0a054440",
+    "size": 35,
+  },
+  {
+    "path": "gamedata/textures/empty.thm",
+    "sha256": "361eea677401b3afbbf80fb08d3bef2375a7b92a868bc52912fcca1d7f8fb033",
+    "size": 29,
+  },
+  {
+    "path": "ordinary.json",
+    "sha256": "764afcbaf54822566421a19a8acb0d923a7936289f86150f4d8adda1c228a647",
+    "size": 1768,
+  },
+  {
+    "path": "strict.json",
+    "sha256": "bb381809277c06f3349a8f52369a483e3df3f37798ef2dbd3fe3c092c38f8a1f",
+    "size": 1768,
+  },
+]
+`;

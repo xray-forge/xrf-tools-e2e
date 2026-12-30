@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify info-portions should record only the report 1`] = `
+[
+  {
+    "path": "report.json",
+    "sha256": "099d534027eb42ec23e22ac890db2ea031aa0833559764144dcd91461b648254",
+    "size": 2222,
+  },
+]
+`;

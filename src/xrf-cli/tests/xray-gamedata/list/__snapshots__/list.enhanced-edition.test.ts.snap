@@ -1,0 +1,147 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata list enhanced edition should record both results 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/resources/configs.db",
+        "isArchived": true,
+        "logicalPath": "configs\\archive_only.ltx",
+      },
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+      {
+        "kind": "archive",
+        "label": "resources",
+        "root": "<sandbox>/install/resources",
+      },
+    ],
+    "origin": "<sandbox>/install",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list enhanced edition should record both results 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/resources/configs.db",
+        "isArchived": true,
+        "logicalPath": "configs\\archive_only.ltx",
+      },
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\system.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+      {
+        "kind": "archive",
+        "label": "resources",
+        "root": "<sandbox>/install/resources",
+      },
+    ],
+    "origin": "<sandbox>/install/gamedata/configs",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list enhanced edition should write the expected files 1`] = `
+[
+  {
+    "path": "auto.json",
+    "sha256": "d6c8f95a041059cc0ec2e2bbb9d15a1063b4c3a6c92e9b4b17633b99776a891e",
+    "size": 1054,
+  },
+  {
+    "path": "containing.json",
+    "sha256": "c1d46b06ad39874b36ce29be1a64ce04f40b1d57059d4fd519941e89bb87f67f",
+    "size": 1071,
+  },
+  {
+    "path": "install/fsgame_cop.ltx",
+    "sha256": "40b380f6ac51f7405976a04b5f9e82e038333a89738c507fc16b330f86749288",
+    "size": 257,
+  },
+  {
+    "path": "install/gamedata/configs/system.ltx",
+    "sha256": "ad8d5b2dcb036b55b03ba4be6958e6c2960d7f950ba7a9cfe4eee0ff2c863447",
+    "size": 15,
+  },
+  {
+    "path": "install/resources/configs.db",
+    "sha256": "ddb87623e585c5bed22aee824918988ad866ebb34fc1aba6bfbc62fd81e8bc74",
+    "size": 197,
+  },
+  {
+    "path": "stage/configs/archive_only.ltx",
+    "sha256": "8035b7683fe087337859fa46e61cb2fce21d560b49e34668d9756a153386fae5",
+    "size": 15,
+  },
+  {
+    "path": "stage/configs/system.ltx",
+    "sha256": "36b9d89fcd7c60540f0ede2e55e2a0d1e93cd0d929e321209bdb852cf4cd742c",
+    "size": 17,
+  },
+]
+`;

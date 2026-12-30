@@ -1,0 +1,165 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify sounds should record readable reports and only expected artifacts 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 37,
+      "entries": 1,
+      "hits": 1,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "sounds",
+        "status": "passed",
+        "summary": "1/1 sounds valid; 1/1 sound references valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify sounds should record readable reports and only expected artifacts 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 36,
+      "entries": 1,
+      "hits": 1,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Unknown sound reference: [test] snd_test = weapons\\missing",
+            "ruleId": "sounds.references",
+            "severity": "failure",
+            "subject": "configs/system.ltx",
+          },
+        ],
+        "id": "sounds",
+        "status": "failed",
+        "summary": "1/1 sounds valid; 0/1 sound references valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify sounds should record readable reports and only expected artifacts 3`] = `
+[
+  {
+    "path": "missing.json",
+    "sha256": "8ce77a694ac4271ff897239f89b0e7aedd18f1e0241617a431c43217cd37c0c8",
+    "size": 1417,
+  },
+  {
+    "path": "missing/configs/system.ltx",
+    "sha256": "afd254f41659a5311a8c4b585de42c283561aec0292ca108269494b877b1c013",
+    "size": 36,
+  },
+  {
+    "path": "missing/sounds/weapons/no_sound.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "2c1f37432b42a3fc92e325e42f143d2eb0db27d3a7659cc8bb6de557f629fa71",
+    "size": 1176,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "47fd0bbe73ce0436d72e0b31b953569c7d52ede4f1428c6dcd66bf20ca413a7f",
+    "size": 37,
+  },
+  {
+    "path": "valid/sounds/weapons/no_sound.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+]
+`;

@@ -1,0 +1,171 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify scripts should record readable reports and only expected artifacts 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 15,
+      "entries": 2,
+      "hits": 0,
+      "misses": 2,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "1/1 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify scripts should record readable reports and only expected artifacts 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "cache": {
+      "bytes": 28,
+      "entries": 3,
+      "hits": 0,
+      "misses": 3,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Invalid error: Failed to check LuaJIT script file: scripts\\broken.script, errors: error occurred while creating ast: unexpected token \`=\`. (starting from line 1, character 13 and ending on line 1, character 14)
+additional information: expected an expression",
+            "ruleId": "scripts.syntax",
+            "severity": "failure",
+            "subject": "scripts/broken.script",
+          },
+        ],
+        "id": "scripts",
+        "status": "failed",
+        "summary": "1/2 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "failed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify scripts should record readable reports and only expected artifacts 3`] = `
+[
+  {
+    "path": "malformed.json",
+    "sha256": "6d6ac0e76ad140abbf49e15b9aeb1f4a632aefbafabebec6272ac8b08d71f927",
+    "size": 1591,
+  },
+  {
+    "path": "malformed/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "malformed/scripts/broken.script",
+    "sha256": "72a6747c83219c0f0c4076d12bd896e51f9567ae9901ef6163a391d2d111159f",
+    "size": 13,
+  },
+  {
+    "path": "malformed/scripts/valid.script",
+    "sha256": "2969e19a8812f9d09420410ad6410bde7071d0bd197960cc8aaef06d6a119847",
+    "size": 15,
+  },
+  {
+    "path": "valid.json",
+    "sha256": "da38cefbf6f7e659f59b7e08f7f3672d5c9ff3390f21fe19eb26cfb845f98c9c",
+    "size": 1150,
+  },
+  {
+    "path": "valid/configs/system.ltx",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "valid/scripts/valid.script",
+    "sha256": "2969e19a8812f9d09420410ad6410bde7071d0bd197960cc8aaef06d6a119847",
+    "size": 15,
+  },
+]
+`;

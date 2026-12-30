@@ -12,7 +12,7 @@ describe("home screen", () => {
 
     // Every ready tool is an accessible control named after itself; planned ones expose no name.
     await expect($$('[data-testid="home-catalog"] [aria-label="Archives explorer"]')).toBeElementsArrayOfSize(1);
-    await expect($$('[data-testid="home-catalog"] [aria-label="Spawn editor"]')).toBeElementsArrayOfSize(1);
+    await expect($$('[data-testid="home-catalog"] [aria-label="X-Ray spawn editor"]')).toBeElementsArrayOfSize(1);
 
     await expect($("*=This tool stopped rendering")).not.toBeExisting();
     await expect($("*=This route does not exist")).not.toBeExisting();

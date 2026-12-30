@@ -223,7 +223,7 @@ export class Sandbox {
    * The environment is pinned because `RUST_LOG` and colour variables would otherwise let a shell
    * setting change recorded output.
    *
-   * @param command - Two-level command path, for example `ogf info`; empty for root help.
+   * @param command - Two-level command path, for example `xray-ogf info`; empty for root help.
    * @param args - Arguments, with absolute paths.
    * @param options - Expected exit code.
    * @returns Exit code and normalized streams.

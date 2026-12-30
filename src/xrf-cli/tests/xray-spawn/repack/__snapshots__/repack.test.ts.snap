@@ -1,0 +1,70 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-spawn repack should repack in one step 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Repacking <resources>/gamedata/spawns/all.spawn into <sandbox>/repacked.spawn",
+    "Repacked <sandbox>/repacked.spawn in <duration>",
+  ],
+}
+`;
+
+exports[`xray-spawn repack should report the second pass the same way 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Repacking <sandbox>/repacked.spawn into <sandbox>/twice.spawn",
+    "Repacked <sandbox>/twice.spawn in <duration>",
+  ],
+}
+`;
+
+exports[`xray-spawn repack should report what repacking read and wrote 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-spawn",
+    "repack",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "destination": "<sandbox>/repacked.spawn",
+    "readDuration": "<duration>",
+    "source": "<resources>/gamedata/spawns/all.spawn",
+    "writeDuration": "<duration>",
+  },
+}
+`;
+
+exports[`xray-spawn repack should write the expected files 1`] = `
+[
+  {
+    "path": "repacked.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
+  },
+  {
+    "path": "report.json",
+    "sha256": "92b3715ceb8e0b41fe8a13c20a176f24db8ee9c6232b29b2601a7677074f8a5c",
+    "size": 479,
+  },
+  {
+    "path": "twice.spawn",
+    "sha256": "14a85a4b6216ff8b1137a5f2ce2c268b4200d814d383aa0f0addc9103f41f987",
+    "size": 1053148,
+  },
+]
+`;

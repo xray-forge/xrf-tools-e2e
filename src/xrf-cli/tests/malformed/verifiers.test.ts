@@ -21,9 +21,9 @@ describe("verifiers meet damaged input", () => {
     // Damaged content is a judged verdict: every verifier answers 3 rather than the operational 1.
     const fail = { expectExit: 3 };
 
-    ogf = box.run("ogf verify", [box.copyTruncated(gamedata("meshes/ogf/part_none.ogf"), "bad.ogf", 200)], fail);
-    particles = box.run("particle verify", [box.copyTruncated(gamedata("particles.xr"), "bad.xr", 500)], fail);
-    spawn = box.run("spawn verify", [box.copyTruncated(gamedata("spawns/all.spawn"), "bad.spawn", 400)], fail);
+    ogf = box.run("xray-ogf verify", [box.copyTruncated(gamedata("meshes/ogf/part_none.ogf"), "bad.ogf", 200)], fail);
+    particles = box.run("xray-particle verify", [box.copyTruncated(gamedata("particles.xr"), "bad.xr", 500)], fail);
+    spawn = box.run("xray-spawn verify", [box.copyTruncated(gamedata("spawns/all.spawn"), "bad.spawn", 400)], fail);
 
     icons = box.run(
       "sprite verify-equipment",

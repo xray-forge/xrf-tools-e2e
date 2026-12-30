@@ -1,0 +1,370 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata verify meets a declared source it cannot open should carry the lost coverage as its own check and as a stable record 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 4,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "ruleId": "coverage.skipped-mount",
+            "severity": "failure",
+            "subject": "db",
+          },
+        ],
+        "id": "coverage",
+        "status": "incomplete",
+        "summary": "1 declared source(s) could not be opened, so no result covers them",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "ltx",
+        "status": "passed",
+        "summary": "1/1 LTX files formatted; 0/1 sections valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [
+      {
+        "origin": "$arch_dir$",
+        "path": "<sandbox>/install/db",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+      },
+    ],
+    "status": "incomplete",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets a declared source it cannot open should preserve its inputs and write readable reports 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "ruleId": "coverage.skipped-mount",
+            "severity": "failure",
+            "subject": "db",
+          },
+        ],
+        "id": "coverage",
+        "status": "incomplete",
+        "summary": "1 declared source(s) could not be opened, so no result covers them",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [
+      {
+        "origin": "$arch_dir$",
+        "path": "<sandbox>/install/db",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+      },
+    ],
+    "status": "incomplete",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets a declared source it cannot open should preserve its inputs and write readable reports 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: Gamedata project did not complete, status: incomplete",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+            "ruleId": "coverage.skipped-mount",
+            "severity": "failure",
+            "subject": "db",
+          },
+        ],
+        "id": "coverage",
+        "status": "incomplete",
+        "summary": "1 declared source(s) could not be opened, so no result covers them",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [
+      {
+        "origin": "$arch_dir$",
+        "path": "<sandbox>/install/db",
+        "reason": "Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+      },
+    ],
+    "status": "incomplete",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets a declared source it cannot open should preserve its inputs and write readable reports 3`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "cache": {
+      "bytes": 22,
+      "entries": 1,
+      "hits": 0,
+      "misses": 1,
+      "refused": 0,
+    },
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "coverage",
+        "status": "skipped",
+        "summary": "Every declared source opened",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "collisions",
+        "status": "skipped",
+        "summary": "No unreachable files",
+      },
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "scripts",
+        "status": "passed",
+        "summary": "0/0 scripts valid",
+      },
+    ],
+    "duration": "<duration>",
+    "engine": {
+      "engine": "vanilla",
+      "evidence": "noSigns",
+      "subject": null,
+    },
+    "skippedMounts": [],
+    "status": "passed",
+  },
+}
+`;
+
+exports[`xray-gamedata verify meets a declared source it cannot open should preserve its inputs and write readable reports 4`] = `
+[
+  {
+    "path": "clean.json",
+    "sha256": "4490564cc5358eb4b8b06480d0e3e24be17871fd1de17434696d3817cb200e37",
+    "size": 1150,
+  },
+  {
+    "path": "clean/fsgame.ltx",
+    "sha256": "d31945cf01c50ec21c79d3dfd311a0c9f5e52c01ff63018d4e18785cb1dd3ece",
+    "size": 156,
+  },
+  {
+    "path": "clean/gamedata/configs/system.ltx",
+    "sha256": "5cac9f20c4fbb6af5a0d925326f9f25b1f740554698bed99cab1fe6166d19b61",
+    "size": 22,
+  },
+  {
+    "path": "empty-check.json",
+    "sha256": "f6f850df94e0c7c93f5598b34eae1195ebed767b9474540a92b34c4e0c27ba7b",
+    "size": 1867,
+  },
+  {
+    "path": "ignore.json",
+    "sha256": "f6f850df94e0c7c93f5598b34eae1195ebed767b9474540a92b34c4e0c27ba7b",
+    "size": 1867,
+  },
+  {
+    "path": "install/db/files.db0",
+    "sha256": "46c16d807e5b386ffed5fc3d8bcbbdcf281590014d787d64e21d9a275c8fc421",
+    "size": 21,
+  },
+  {
+    "path": "install/fsgame.ltx",
+    "sha256": "d31945cf01c50ec21c79d3dfd311a0c9f5e52c01ff63018d4e18785cb1dd3ece",
+    "size": 156,
+  },
+  {
+    "path": "install/gamedata/configs/system.ltx",
+    "sha256": "5cac9f20c4fbb6af5a0d925326f9f25b1f740554698bed99cab1fe6166d19b61",
+    "size": 22,
+  },
+  {
+    "path": "report.json",
+    "sha256": "72c1bd1acbdbd8820169a3c3dbb51b25866f2041269b3d4bebfac05b069b970a",
+    "size": 1889,
+  },
+  {
+    "path": "silent.json",
+    "sha256": "72c1bd1acbdbd8820169a3c3dbb51b25866f2041269b3d4bebfac05b069b970a",
+    "size": 1889,
+  },
+]
+`;
+
+exports[`xray-gamedata verify meets a declared source it cannot open should warn which declared source went unread and answer non-zero 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "<sandbox>/install/db: Declared source '$arch_dir$' could not be opened, so no result covers it: Invalid error: archive <sandbox>/install/db/files.db0 declares a 1629515361-byte chunk at 8, beyond its 21-byte end",
+    "1 declared source(s) could not be opened, so no result covers them",
+    "Check 'coverage' is incomplete with 1 finding(s)",
+    "Error: Invalid error: Gamedata project did not complete, status: incomplete",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Opening gamedata project",
+    "Root: <sandbox>/install, ignored: [.git, .idea, particles_unpacked, textures_unpacked, .gitignore, .gitattributes, README.md, LICENSE]",
+    "Engine: vanilla (no extended engine signs)",
+    "Verifying gamedata project: <sandbox>/install",
+    "Verifying modules:",
+    "  -ltx",
+    "",
+    "Verify declared source coverage:",
+    "Verify path collisions:",
+    "Verified path collisions in <duration>, No unreachable files",
+    "Verify LTX files:",
+    "Verified LTX files in <duration>, 1/1 LTX files formatted; 0/1 sections valid",
+    "Gamedata project checked in <duration>",
+  ],
+}
+`;

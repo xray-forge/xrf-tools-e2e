@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-gamedata list containing installation should record the discovered installation 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "xray-gamedata",
+    "list",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "collisions": [],
+    "duration": "<duration>",
+    "entries": [
+      {
+        "container": "<sandbox>/install/gamedata",
+        "isArchived": false,
+        "logicalPath": "configs\\installed.ltx",
+      },
+    ],
+    "isShadowedIncluded": false,
+    "mounts": [
+      {
+        "kind": "directory",
+        "label": "gamedata",
+        "root": "<sandbox>/install/gamedata",
+      },
+    ],
+    "origin": "<sandbox>/install/gamedata/configs",
+    "shadowed": [],
+    "skipped": [],
+  },
+}
+`;
+
+exports[`xray-gamedata list containing installation should write the expected files 1`] = `
+[
+  {
+    "path": "containing.json",
+    "sha256": "8ab4a94c3c22b4dcb9e5a0373443a490b5e52fa1d2bf55125b7e2b93b81bf2f0",
+    "size": 795,
+  },
+  {
+    "path": "install/fsgame.ltx",
+    "sha256": "1b134540b8a1948da8b9af003e875d32032f7645d4bbb75ed3f7b65588311cc1",
+    "size": 47,
+  },
+  {
+    "path": "install/gamedata/configs/installed.ltx",
+    "sha256": "6d789b2a95ac2ded98ff4ea838ed7e8dfb736ed3663e449944b1d0b66dd4e660",
+    "size": 12,
+  },
+]
+`;

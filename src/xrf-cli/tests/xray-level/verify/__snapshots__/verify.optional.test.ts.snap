@@ -1,0 +1,88 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`xray-level verify optional files should pass a level compiled with no fast geometry 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Verifying compiled level <sandbox>/no-geomx",
+    "Read 1 visuals in <duration>, 1 drawable and 0 with a fast path",
+    "Addressed 3 vertices and 3 indices against a 4 entry shader table",
+    "0 sectors joined by 0 portals, named 0 times between them",
+    "Sectors reach 0 visuals, 0 drawables reached by more than one, 1 reached by none",
+    "0 static lights, none of them a sun",
+    "Decoded geometry spans (0.0, 0.0, 0.0) to (1.0, 1.0, 0.0), widest texture coordinate 0.0 tiles",
+    "No AI map was checked",
+    "Verification of the level: passed",
+  ],
+}
+`;
+
+exports[`xray-level verify optional files should preserve fixture bytes and write only the requested reports 1`] = `
+[
+  {
+    "path": "no-bundle.json",
+    "sha256": "fe2a13b820f57e5f3d5dde48c203c9246d855e22fd6f000bb8a2251450a68d1f",
+    "size": 2039,
+  },
+  {
+    "path": "no-bundle/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "no-bundle/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "no-geom.json",
+    "sha256": "60453f927fb11784bde46066db0074f398e3934186fd7ffd15f171e33c0e0168",
+    "size": 2048,
+  },
+  {
+    "path": "no-geom/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "no-geom/level.geomx",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+  {
+    "path": "no-geomx.json",
+    "sha256": "0bac0625c2d69d08acaeabd173c34a25bf8e7930dbbb1a49cab32f812960034a",
+    "size": 2048,
+  },
+  {
+    "path": "no-geomx/level",
+    "sha256": "3a400ff6f2067edf9d43cd4d6c9ca2fd46df220e173830ef73dc7794e358297c",
+    "size": 205,
+  },
+  {
+    "path": "no-geomx/level.geom",
+    "sha256": "7b8b4db201d312adf0620af0a8d361c2adc1a9f495a87dd704b75a22b5e6002c",
+    "size": 90,
+  },
+]
+`;
+
+exports[`xray-level verify optional files should report an absent bundle rather than passing with nothing to check 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "Check 'level.read' is failed with 1 finding(s)",
+    "Check failed: 1 finding(s)",
+  ],
+  "stdout": [
+    "Verifying compiled level <sandbox>/no-bundle",
+    "Read 0 visuals in <duration>, 0 drawable and 0 with a fast path",
+    "Addressed 0 vertices and 0 indices against a 0 entry shader table",
+    "0 sectors joined by 0 portals, named 0 times between them",
+    "Sectors reach 0 visuals, 0 drawables reached by more than one, 0 reached by none",
+    "0 static lights, none of them a sun",
+    "No AI map was checked",
+  ],
+}
+`;
