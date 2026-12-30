@@ -50,7 +50,7 @@ exports[`xray-gamedata verify meets unreachable files should carry the collision
     "cache": {
       "bytes": 22,
       "entries": 1,
-      "hits": 3,
+      "hits": 4,
       "misses": 1,
       "refused": 0,
     },
@@ -358,8 +358,8 @@ exports[`xray-gamedata verify meets unreachable files should preserve its inputs
 [
   {
     "path": "clean.json",
-    "sha256": "624cfad4884afe6ec65062dfb422d053065b38ae2b9fbb57eb141e0359d215c7",
-    "size": 1145,
+    "sha256": "4490564cc5358eb4b8b06480d0e3e24be17871fd1de17434696d3817cb200e37",
+    "size": 1150,
   },
   {
     "path": "clean/configs/system.ltx",
@@ -373,8 +373,8 @@ exports[`xray-gamedata verify meets unreachable files should preserve its inputs
   },
   {
     "path": "empty-check.json",
-    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
-    "size": 1478,
+    "sha256": "9e09f5f8947b49835d3a14e48b6b2c1f3c43e46ceaaa397a8239bd7b8ed89acf",
+    "size": 1483,
   },
   {
     "path": "gamedata/configs/system.ltx",
@@ -393,18 +393,18 @@ exports[`xray-gamedata verify meets unreachable files should preserve its inputs
   },
   {
     "path": "ignored-collision.json",
-    "sha256": "624cfad4884afe6ec65062dfb422d053065b38ae2b9fbb57eb141e0359d215c7",
-    "size": 1145,
+    "sha256": "4490564cc5358eb4b8b06480d0e3e24be17871fd1de17434696d3817cb200e37",
+    "size": 1150,
   },
   {
     "path": "report.json",
-    "sha256": "35448724b23b8c9c37de10ba5609a4366fd9344b231903e5f32f36ac7d89aee0",
-    "size": 1500,
+    "sha256": "c2fd172b216812f8a78d0d8230adf9aaa798b875655cc5b82f35077db02346f1",
+    "size": 1505,
   },
   {
     "path": "unrelated-ignore.json",
-    "sha256": "3576810db02ad5c5508ef0f18939286f357e87ee514f46422eb9cdc5baf590ea",
-    "size": 1478,
+    "sha256": "9e09f5f8947b49835d3a14e48b6b2c1f3c43e46ceaaa397a8239bd7b8ed89acf",
+    "size": 1483,
   },
 ]
 `;
