@@ -1,0 +1,135 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`sound import-xray should name a sound that has no settings 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "ambient\\wind: has no settings of its own, so it has the defaults",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Imported 3 of 3 sound(s) into <sandbox>/tree, with 1 rule(s) and 0 preset(s) in 1 file(s)",
+  ],
+}
+`;
+
+exports[`sound import-xray should name a sound that has no settings 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "sound",
+    "import-xray",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checked": 3,
+    "defaults": [
+      "ambient\\wind",
+    ],
+    "definitions": [
+      "definitions/sounds/weapons.ltx",
+    ],
+    "findings": [],
+    "gameTypes": {},
+    "imported": 3,
+    "leftovers": [],
+    "presets": 0,
+    "qualities": {},
+    "removed": [],
+    "rules": 1,
+  },
+}
+`;
+
+exports[`sound import-xray should refuse to replace sounds without force 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/tree already holds what this run writes (definitions/sounds/weapons.ltx, sounds/ambient/wind.wav, sounds/weapons/pistol/shot.ogg, sounds/weapons/reload.ogg); force it to replace them",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`sound import-xray should write a tree that passes its check 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/tree",
+    "Checked 3 sound file(s), 0 sound definition(s) and 1 rule(s) in <duration>",
+    "Sound verification: passed",
+  ],
+}
+`;
+
+exports[`sound import-xray should write nothing else 1`] = `
+[
+  {
+    "path": "game/sounds/ambient/wind.wav",
+    "sha256": "c2ceade948157334105ecc4156a650fa3b4977d7daa1ebd2bec88e93141ebc20",
+    "size": 244,
+  },
+  {
+    "path": "game/sounds/weapons/Pistol/Shot.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+  {
+    "path": "game/sounds/weapons/reload.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+  {
+    "path": "imported.json",
+    "sha256": "a786c939a2f1b127b13834b08497b9cea2caa18e5b4b08fed52c2e6055b3ab38",
+    "size": 595,
+  },
+  {
+    "path": "rules/definitions/sounds/weapons.ltx",
+    "sha256": "d81a76d23c96f0c3f899bb4e703f06fad69f9ce1b46b3a406a8b50d835eb9367",
+    "size": 65,
+  },
+  {
+    "path": "tree/definitions/sounds/weapons.ltx",
+    "sha256": "d81a76d23c96f0c3f899bb4e703f06fad69f9ce1b46b3a406a8b50d835eb9367",
+    "size": 65,
+  },
+  {
+    "path": "tree/sounds/ambient/wind.wav",
+    "sha256": "c2ceade948157334105ecc4156a650fa3b4977d7daa1ebd2bec88e93141ebc20",
+    "size": 244,
+  },
+  {
+    "path": "tree/sounds/weapons/pistol/shot.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+  {
+    "path": "tree/sounds/weapons/reload.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+]
+`;
+
+exports[`sound import-xray should write the settings as rules, a file for each directory 1`] = `
+[
+  "[sound_rule.weapons]",
+  "directory = weapons",
+  "noise_distance = 0.1",
+]
+`;

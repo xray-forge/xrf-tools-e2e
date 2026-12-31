@@ -1,0 +1,212 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`sound verify should fail a sound that does not decode and a definition of a file that is not there 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "sounds/weapons/shot.ogg: Invalid error: Failed to read sound from memory: Could not read Vorbis comment packet: I/O error",
+    "definitions/sounds/weapons.ltx:2: [sound.reload] files: sounds\\weapons\\reload.ogg is not there",
+    "Check failed: 2 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/faulty",
+    "Checked 1 sound file(s), 1 sound definition(s) and 0 rule(s) in <duration>",
+  ],
+}
+`;
+
+exports[`sound verify should fail a sound that does not decode and a definition of a file that is not there 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "sound",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 3,
+  "result": {
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [
+          {
+            "message": "[sound.reload] files: sounds\\weapons\\reload.ogg is not there",
+            "ruleId": "sound.missing-file",
+            "severity": "failure",
+            "subject": "definitions/sounds/weapons.ltx:2",
+          },
+          {
+            "message": "Invalid error: Failed to read sound from memory: Could not read Vorbis comment packet: I/O error",
+            "ruleId": "sound.unreadable",
+            "severity": "failure",
+            "subject": "sounds/weapons/shot.ogg",
+          },
+        ],
+        "id": "sounds",
+        "status": "failed",
+      },
+    ],
+    "status": "failed",
+    "totalFiles": 1,
+    "totalRules": 0,
+    "totalSounds": 1,
+  },
+}
+`;
+
+exports[`sound verify should find the sounds of a mod in a further root 1`] = `
+{
+  "exitCode": 3,
+  "stderr": [
+    "definitions/sounds/mod.ltx:2: [sound.mod_shot] files: sounds\\weapons\\shot.ogg is not there",
+    "Check failed: 1 finding(s)",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/mod",
+    "Checked 0 sound file(s), 1 sound definition(s) and 0 rule(s) in <duration>",
+  ],
+}
+`;
+
+exports[`sound verify should find the sounds of a mod in a further root 2`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/mod",
+    "Checked 0 sound file(s), 1 sound definition(s) and 0 rule(s) in <duration>",
+    "Sound verification: passed",
+  ],
+}
+`;
+
+exports[`sound verify should pass a tree whose sounds and definitions agree 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/game",
+    "Checked 1 sound file(s), 1 sound definition(s) and 0 rule(s) in <duration>",
+    "Sound verification: passed",
+  ],
+}
+`;
+
+exports[`sound verify should pass a tree whose sounds and definitions agree 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "sound",
+    "verify",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "checks": [
+      {
+        "duration": "<duration>",
+        "findings": [],
+        "id": "sounds",
+        "status": "passed",
+      },
+    ],
+    "status": "passed",
+    "totalFiles": 1,
+    "totalRules": 0,
+    "totalSounds": 1,
+  },
+}
+`;
+
+exports[`sound verify should refuse a further root that does not open 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: <sandbox>/sounds.db0 does not open: Invalid error: archive <sandbox>/sounds.db0 declares a 1768448882-byte chunk at 8, beyond its 10-byte end",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <sandbox>/mod",
+  ],
+}
+`;
+
+exports[`sound verify should refuse a tree without sounds 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: No sounds and no definitions of sounds in <resources>/base: give the directory that has sounds/ or definitions/sounds/",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying sounds in <resources>/base",
+  ],
+}
+`;
+
+exports[`sound verify should write nothing but the reports 1`] = `
+[
+  {
+    "path": "faulty.json",
+    "sha256": "46800152d11ce811dafcd9060428ce9455ecb702379d1b97747f8c7864e98b30",
+    "size": 1072,
+  },
+  {
+    "path": "faulty/definitions/sounds/weapons.ltx",
+    "sha256": "c880a255767a25c0ca94c4fec557fbfe3d768e7e403f2148f777fceca0b8cbc0",
+    "size": 49,
+  },
+  {
+    "path": "faulty/sounds/weapons/shot.ogg",
+    "sha256": "68c407ab01c5b14902ce3b00dd0f60ca520578408bad2c47dc81f455152bd66a",
+    "size": 100,
+  },
+  {
+    "path": "game/definitions/sounds/weapons.ltx",
+    "sha256": "67a4a0bbc4eb938f9a3983d185ae4aff742b550463ee1a7cc7b7171dc0ecd1d5",
+    "size": 45,
+  },
+  {
+    "path": "game/sounds/weapons/shot.ogg",
+    "sha256": "b74d4e310bb86f67bbffecd969223aa697eb25f5b36cc74551858e8fb5cb6742",
+    "size": 3573,
+  },
+  {
+    "path": "mod/definitions/sounds/mod.ltx",
+    "sha256": "c9f91fb3e31609a37a85776b8fbf9d2cc2a3d3264c24fefdda22e71df22f85bc",
+    "size": 49,
+  },
+  {
+    "path": "passed.json",
+    "sha256": "e573ed3165a4d725d671b7f20d57214311e022ccace9a70bf5c7b7d133dd54ae",
+    "size": 539,
+  },
+  {
+    "path": "sounds.db0",
+    "sha256": "7275b9d1e6c0314c52bfca6c77534b8eaa3a8454a5c74b20e3e5f983e32c6877",
+    "size": 10,
+  },
+]
+`;

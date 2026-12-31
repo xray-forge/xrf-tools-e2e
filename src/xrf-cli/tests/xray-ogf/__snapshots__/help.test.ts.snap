@@ -100,7 +100,7 @@ exports[`xray-ogf command help should keep each leaf command's help stable 1`] =
       "  <path>  Path to an OGF file, or to a directory of them",
       "",
       "Options:",
-      "      --root <root>    Root to search for textures after the visual's own tree. Repeatable",
+      "      --root <root>    Root to search for textures, after the input's own tree. Repeatable",
       "  -s, --silent         Turn off logging",
       "  -v, --verbose        Turn on verbose logging",
       "      --json           Write the run's JSON report to stdout and human output to stderr",
