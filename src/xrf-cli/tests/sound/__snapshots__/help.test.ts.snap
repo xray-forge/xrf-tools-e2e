@@ -16,7 +16,7 @@ exports[`sound command help should keep each leaf command's help stable 1`] = `
       "Options:",
       "  -d, --dest <dest>       Directory to write to. Sounds go under sounds/ and their rules under definitions/sounds/",
       "  -s, --silent            Turn off logging",
-      "  -f, --force             Replace sounds that are already at the destination, and every .ltx file under definitions/sounds/ there, those written by hand too",
+      "  -f, --force             Replace sounds that are already at the destination, and every .ltx file with a preset or a rule under definitions/sounds/ there, those written by hand too",
       "  -v, --verbose           Turn on verbose logging",
       "      --definitions-only  Write the rules without the sounds, for a tree whose sounds stay where they are",
       "      --json              Write the run's JSON report to stdout and human output to stderr",
