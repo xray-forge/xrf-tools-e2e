@@ -65,7 +65,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
 {
   "exitCode": 1,
   "stderr": [
-    "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf: Not found error: No model has all the bones the motions move, so nothing tells how they hang together. Name the root of one that has",
+    "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf: Not found error: No model that is searched has all the bones the motions move, so nothing tells how they hang together",
     "Error: Invalid error: The import met 1 error(s), and imported 0 of 0 model(s) and 0 of 1 motion bank(s)",
   ],
   "stdout": [
@@ -103,7 +103,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
     "droppedDefinitions": [],
     "findings": [
       {
-        "message": "Not found error: No model has all the bones the motions move, so nothing tells how they hang together. Name the root of one that has",
+        "message": "Not found error: No model that is searched has all the bones the motions move, so nothing tells how they hang together",
         "source": "<resources>/gamedata/meshes/omf/wpn_svd_hud_animation.omf",
       },
     ],
@@ -149,8 +149,8 @@ exports[`model import-xray should write nothing else 1`] = `
   },
   {
     "path": "lost.json",
-    "sha256": "f9db958f2f743e6982606b21245a8df91f5fe7ffa50d9d146367a40586c62ce3",
-    "size": 1170,
+    "sha256": "1ba6ea8186f8716fa2bd3d91181d36d88785a2244558943c95f6a800f252fb37",
+    "size": 1156,
   },
   {
     "path": "models/definitions/models/ogf/wpn_pm_lod.ltx",
