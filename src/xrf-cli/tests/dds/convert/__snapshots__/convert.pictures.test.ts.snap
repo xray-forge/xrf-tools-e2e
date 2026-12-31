@@ -1,0 +1,88 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`dds convert pictures should convert a PNG 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Converted <sandbox>/whole.png to <sandbox>/whole.dds as BC3 (DXT5), 7 levels, 2896 bytes",
+  ],
+}
+`;
+
+exports[`dds convert pictures should refuse an extension that names no picture 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Failed to read image <sandbox>/sheet.webp: The image format WebP is not supported",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`dds convert pictures should refuse to write over the picture itself 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: A texture is written as .dds, not '<sandbox>/cut.png'",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`dds convert pictures should warn of a side that ends inside a block and keep the size 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "62x33 is not a whole number of the 4x4 blocks of BC3 (DXT5), so a renderer may refuse the texture",
+  ],
+  "stdout": [
+    "Converted <sandbox>/cut.png to <sandbox>/cut.dds as BC3 (DXT5), 6 levels, 3136 bytes",
+  ],
+}
+`;
+
+exports[`dds convert pictures should write the expected files 1`] = `
+[
+  {
+    "path": "cut.dds",
+    "sha256": "69145379a6fb8b419e47f11ddc4beb93e96aa0e57dec26a1582c4cb7587fbab7",
+    "size": 3136,
+  },
+  {
+    "path": "cut.json",
+    "sha256": "4c3ce1019d2e5900fbebdc13e11f97276f4d61366c1c0f7b5ff6f6865cdcd140",
+    "size": 1056,
+  },
+  {
+    "path": "cut.png",
+    "sha256": "e05c1f1e1440d5d06ea9d019e999fbf542c0839592eab4840ba1852184b20909",
+    "size": 3347,
+  },
+  {
+    "path": "sheet.webp",
+    "sha256": "7c3b7b767f4d9aec695041276d13db7c6798e1485004f213a668716d22021a5a",
+    "size": 16512,
+  },
+  {
+    "path": "uncompressed.dds",
+    "sha256": "64d8f3e95624ca9fae78b87ab024adc995a3ffd27644f123ed689d79c5116b27",
+    "size": 10916,
+  },
+  {
+    "path": "whole.dds",
+    "sha256": "05ba0f10691dc33681c1336710dd2d34a755180c32d7bdd8df44eb4206c7d636",
+    "size": 1512,
+  },
+  {
+    "path": "whole.json",
+    "sha256": "7f2b6dbc2ac7cb9b219ef82754c71c31cf5161e168fd7db45e952d38cc0bf145",
+    "size": 1058,
+  },
+  {
+    "path": "whole.png",
+    "sha256": "b13843b8fe7bfeb0d260bcdef0e87a15d5f7289df6f8ce398e6105452af29d1d",
+    "size": 3317,
+  },
+]
+`;

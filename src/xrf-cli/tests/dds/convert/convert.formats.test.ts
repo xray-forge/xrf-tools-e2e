@@ -109,6 +109,8 @@ describe("dds convert formats", () => {
       SHEET,
       "--dest",
       box.at(`${flag}.dds`),
+      // Two of the names are written above already.
+      "--force",
       "--format",
       flag,
       "--quality",
