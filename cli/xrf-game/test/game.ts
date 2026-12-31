@@ -173,13 +173,25 @@ export class Game {
   }
 
   /**
+   * Runs an action of the game on the player, and fails when the game refuses it.
+   *
+   * @param action - Name of the action.
+   * @param parameters - Its parameters, in the order of its console line.
+   */
+  public async act(action: string, ...parameters: Array<string | number>): Promise<void> {
+    const { id } = await this.readObject();
+
+    await this.console(["action", action, id, ...parameters].join(" "));
+  }
+
+  /**
    * Gives the player items, which go to their slots as taken ones do.
    *
    * @param entities - Entity of each item.
    */
   public async give(...entities: Array<string>): Promise<void> {
     for (const entity of entities) {
-      await this.console(`inventory give ${entity}`);
+      await this.act("give_item", entity);
     }
 
     await this.wait(COMMAND_TICKS);

@@ -8,7 +8,7 @@ describe("travel", () => {
 
   it("should take the player to the link's arrival with its items and effects", async () => {
     await game.give("tonic");
-    await game.console("effects apply burden");
+    await game.act("apply_effect", "burden");
     await game.wait(5);
     await game.travel("south");
 

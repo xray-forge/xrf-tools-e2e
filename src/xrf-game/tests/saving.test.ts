@@ -13,8 +13,8 @@ describe("saving", () => {
 
   it("should bring back the player as saved, whatever came after", async () => {
     await game.give("tonic");
-    await game.console("attributes set satiety 0.5");
-    await game.console("effects apply burden");
+    await game.act("set_attribute", "satiety", 0.5);
+    await game.act("apply_effect", "burden");
     await game.wait(5);
     await game.console(`save ${SAVE}`);
 
@@ -23,8 +23,8 @@ describe("saving", () => {
     expect(saved.inventory).toMatchObject({ weightKg: 0.5, maxWeightKg: 40 });
 
     await game.give("tonic");
-    await game.console("attributes set satiety 0.9");
-    await game.console("effects clear");
+    await game.act("set_attribute", "satiety", 0.9);
+    await game.act("clear_effects");
     await game.hold("W", 500);
 
     const changed: IGameObject = await game.readObject();
@@ -49,7 +49,7 @@ describe("saving", () => {
 
   it("should forget the events of the game that a load replaced", async () => {
     await game.console(`save ${SAVE}`);
-    await game.console("effects apply burden");
+    await game.act("apply_effect", "burden");
     await game.wait(5);
 
     expect(await game.readEffectEvents()).toHaveLength(1);
@@ -63,7 +63,7 @@ describe("saving", () => {
 
   it("should open the level a save was made on, from a game on another", async () => {
     await game.give("tonic");
-    await game.console("effects apply burden");
+    await game.act("apply_effect", "burden");
     await game.wait(5);
     await game.travel("south");
     await game.hold("W", 500);
