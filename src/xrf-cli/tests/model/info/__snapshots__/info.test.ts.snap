@@ -1,0 +1,136 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`model info should print what is in a model 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Written by",
+    "  xrf-model-xray-import",
+    "Parts: 1",
+    "  wpn\\wpn_pm\\models.model on wpn_pm_lod_mesh",
+    "    105 vertices, 44 triangles",
+    "    surface 0.0377 m2, on the texture 0.696",
+    "    from -0.016 0.000 -0.058 to 0.015 0.140 0.114",
+    "Materials: 1",
+    "  wpn\\wpn_pm\\models.model: no picture",
+    "Bones: 1",
+    "  lod: at 0.000 0.000 0.000",
+    "Other nodes: 1",
+    "  wpn_pm_lod_model: at 0.000 0.000 0.000",
+  ],
+}
+`;
+
+exports[`model info should print what is in a model 2`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "model",
+    "info",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "bones": [
+      {
+        "angle": 0,
+        "axis": [
+          1,
+          0,
+          0,
+        ],
+        "bone": null,
+        "depth": 0,
+        "name": "lod",
+        "position": [
+          0,
+          0,
+          0,
+        ],
+        "scale": [
+          1,
+          1,
+          1,
+        ],
+      },
+    ],
+    "clips": [],
+    "generator": "xrf-model-xray-import",
+    "hitShapes": [],
+    "materials": [
+      {
+        "name": "wpn\\wpn_pm\\models.model",
+        "pictureBytes": null,
+        "pictureKey": null,
+        "picturePath": null,
+      },
+    ],
+    "otherNodes": [
+      {
+        "angle": 0,
+        "axis": [
+          1,
+          0,
+          0,
+        ],
+        "bone": null,
+        "depth": 0,
+        "name": "wpn_pm_lod_model",
+        "position": [
+          0,
+          0,
+          0,
+        ],
+        "scale": [
+          1,
+          1,
+          1,
+        ],
+      },
+    ],
+    "parts": [
+      {
+        "bone": null,
+        "bounds": [
+          [
+            -0.016226405277848244,
+            0.0002621883759275079,
+            -0.05770045146346092,
+          ],
+          [
+            0.01484864205121994,
+            0.13977794349193573,
+            0.1142464354634285,
+          ],
+        ],
+        "material": "wpn\\wpn_pm\\models.model",
+        "node": "wpn_pm_lod_mesh",
+        "surfaceArea": 0.037699113134541315,
+        "textureArea": 0.6958114002725971,
+        "triangles": 44,
+        "vertices": 105,
+      },
+    ],
+  },
+}
+`;
+
+exports[`model info should refuse a file that is no model 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: The glTF document does not read: expected value at line 1 column 1",
+  ],
+  "stdout": [],
+}
+`;
