@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`icon render of a glTF model should read the model and refuse to hide a bone it lacks 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: The model has no bone 'wpn_scope'",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`icon render of a glTF model should refuse a file that is no glTF 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Failed to read visual 'broken.glb': Invalid error: The glTF document does not read: expected value at line 1 column 1",
+  ],
+  "stdout": [],
+}
+`;

@@ -12,7 +12,7 @@ exports[`icon command help should keep each leaf command's help stable 1`] = `
       "",
       "Arguments:",
       "  <path>",
-      "          Path to the model (.ogf) to draw",
+      "          Path to the model (.glb, .gltf or .ogf) to draw",
       "",
       "Options:",
       "  -d, --dest <dest>",
