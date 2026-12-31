@@ -43,6 +43,7 @@ describe("xray-omf rename-motions dry run", () => {
       "--dry-run",
       "--report",
       box.at("dry-run.json"),
+      "--force",
     ]);
   });
 

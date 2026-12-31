@@ -104,6 +104,14 @@ describe("dds crop bounds", () => {
     expect(unforced.stderr.join("\n")).toContain("already holds what this run writes (preserved.dds)");
   });
 
+  it("should refuse an extension that names neither a DDS nor a PNG", () => {
+    const region = ["--x", "0", "--y", "0", "--width", "64", "--height", "64"];
+    const refused = box.run("dds crop", [SHEET, "--dest", box.at("region.tga"), ...region], { expectExit: 1 });
+
+    expect(refused.stderr.join("\n")).toContain("A region is written as .dds or .png");
+    expect(fs.existsSync(box.at("region.tga"))).toBe(false);
+  });
+
   it("should not create an absent output on refusal", () => {
     expect(destinationWasAbsent).toBe(true);
   });

@@ -43,6 +43,7 @@ describe("xray-thm patch-bump dry run", () => {
       "--dry-run",
       "--report",
       box.at("dry.json"),
+      "--force",
     ]);
   });
 

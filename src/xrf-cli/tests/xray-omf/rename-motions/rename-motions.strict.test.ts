@@ -31,7 +31,7 @@ describe("xray-omf rename-motions strict map", () => {
     destinationBefore = box.sha("never-strict.omf");
     box.run(
       "xray-omf rename-motions",
-      [SOURCE, "--dest", destination, "--map", map, "--strict", "--report", box.at("strict.json")],
+      [SOURCE, "--dest", destination, "--map", map, "--strict", "--report", box.at("strict.json"), "--force"],
       { expectExit: 1 }
     );
   });

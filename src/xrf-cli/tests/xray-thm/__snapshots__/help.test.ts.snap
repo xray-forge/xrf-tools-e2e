@@ -85,6 +85,7 @@ exports[`xray-thm command help should keep each leaf command's help stable 1`] =
       "      --off            Declare no bump, clearing the mode and the name, for a bump texture that does not exist",
       "      --dry-run        Validate the change and report the result without writing any file",
       "      --report <PATH>  Write the run's JSON report to a file",
+      "  -f, --force          Overwrite an existing file at --dest. Not needed when that is the source file itself",
       "  -h, --help           Print help",
     ],
   },
