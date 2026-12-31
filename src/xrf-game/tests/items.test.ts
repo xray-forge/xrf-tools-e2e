@@ -7,11 +7,7 @@ describe("items", () => {
   const game: Game = useGame();
 
   it("should spend a used item, whose effect runs out after its time", async () => {
-    await game.console("inventory give tonic");
-    await game.wait(5);
-
-    expect((await game.console("inventory")).join("\n")).toContain("tonic");
-
+    await game.give("tonic");
     await game.console("inventory quick_slot 1 tonic");
     await game.console("pause on");
     await game.console("inventory quick_use 1");
@@ -37,16 +33,14 @@ describe("items", () => {
   });
 
   it("should leave a dropped item on the ground of its level", async () => {
-    await game.console("inventory give tonic");
-    await game.wait(5);
+    await game.give("tonic");
 
-    const [, tonic] = await game.console("inventory");
-    const id: string = tonic?.trim().split(/\s+/)[0] ?? "";
+    const { id } = await game.findItem("tonic");
 
     await game.console(`inventory drop ${id}`);
     await game.wait(5);
 
     expect((await game.readObject()).inventory.weightKg).toBe(0);
-    expect(await game.readObject(id)).toMatchObject({ entity: "tonic", level: "north" });
+    expect(await game.readObject(String(id))).toMatchObject({ entity: "tonic", level: "north" });
   });
 });

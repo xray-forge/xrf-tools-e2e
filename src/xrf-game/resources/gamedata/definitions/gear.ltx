@@ -1,0 +1,115 @@
+; Gear that changes its wearer, and items that hold others. The numbers are round, so that a test reads them exactly.
+
+[equip_type.outfit]
+[equip_type.artefact]
+[equip_type.armor_plate]
+[equip_type.medical]
+[equip_type.throwable]
+
+[slot.throwable]
+order = 10
+takes = throwable
+fills_from = throwable
+is_refilled = true
+
+[slot.outfit]
+order = 20
+takes = outfit
+fills_from = outfit
+worn_share = full
+
+[slot.belt]
+order = 30
+takes = artefact
+fills_from = artefact
+worn_share = full
+
+[slot.plate]
+order = 40
+takes = armor_plate
+worn_share = full
+
+[slot.pouch]
+order = 50
+takes = medical
+
+; Lets its wearer carry 10 kg more, with one place on the belt, and halves a cut of power 1.
+[entity.jacket]
+item = jacket
+armor = jacket
+
+[item.jacket]
+type = outfit
+weight = 3
+cost = 100
+equip_types = outfit
+grants.belt = 1
+gear.modifiers.1 = { attribute = carry_weight, magnitude = 10 }
+
+[armor.jacket]
+bullets.hit_fraction = 1
+protection.cut = 0.5
+
+[entity.amulet]
+item = amulet
+
+[item.amulet]
+type = artefact
+weight = 1
+cost = 100
+equip_types = artefact
+gear.modifiers.1 = { attribute = carry_weight, magnitude = 5 }
+
+; Stops nothing by itself. Its plate lets a quarter of a bullet through.
+[entity.plate_carrier]
+item = plate_carrier
+
+[item.plate_carrier]
+type = outfit
+weight = 2
+cost = 100
+equip_types = outfit
+slots.plate = 1
+
+[entity.steel_plate]
+item = steel_plate
+armor = steel_plate
+
+[item.steel_plate]
+type = miscellaneous
+weight = 4
+cost = 100
+equip_types = armor_plate
+
+[armor.steel_plate]
+bullets.hit_fraction = 0.25
+bullets.default_armor = 1
+
+; One place for something medical, and room for 5 kg of anything.
+[entity.field_bag]
+item = field_bag
+
+[item.field_bag]
+type = miscellaneous
+weight = 1
+cost = 100
+slots.pouch = 1
+container.max_weight = 5
+
+[entity.bandage]
+item = bandage
+
+[item.bandage]
+type = miscellaneous
+weight = 0.5
+cost = 100
+equip_types = medical
+
+[entity.rock]
+item = rock
+
+[item.rock]
+type = miscellaneous
+weight = 0.5
+cost = 1
+equip_types = throwable

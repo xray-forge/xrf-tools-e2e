@@ -26,8 +26,7 @@ describe("new game", () => {
   });
 
   it("should start over with nothing of the game before", async () => {
-    await game.console("inventory give tonic");
-    await game.wait(5);
+    await game.give("tonic");
 
     expect((await game.readObject()).inventory.weightKg).toBe(0.5);
 

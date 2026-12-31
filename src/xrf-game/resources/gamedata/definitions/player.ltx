@@ -5,14 +5,21 @@ inventory = actor
 [creature.actor]
 type = actor
 body = human
+health = human
 
 [creature_body.human]
 height = 1.8
 radius = 0.35
 mass = 80
 
+[creature_health.human]
+
+; The belt has a place only while something worn gives it one.
 [creature_inventory.actor]
 max_weight = 50
+slots.throwable = 1
+slots.outfit = 1
+slots.belt = 0
 
 [placement.north.player]
 entity = actor

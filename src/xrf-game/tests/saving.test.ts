@@ -12,7 +12,7 @@ describe("saving", () => {
     player.attributes.find((it) => it.attribute === "satiety")?.base ?? Number.NaN;
 
   it("should bring back the player as saved, whatever came after", async () => {
-    await game.console("inventory give tonic");
+    await game.give("tonic");
     await game.console("attributes set satiety 0.5");
     await game.console("effects apply burden");
     await game.wait(5);
@@ -22,7 +22,7 @@ describe("saving", () => {
 
     expect(saved.inventory).toMatchObject({ weightKg: 0.5, maxWeightKg: 40 });
 
-    await game.console("inventory give tonic");
+    await game.give("tonic");
     await game.console("attributes set satiety 0.9");
     await game.console("effects clear");
     await game.hold("W", 500);
@@ -62,7 +62,7 @@ describe("saving", () => {
   });
 
   it("should open the level a save was made on, from a game on another", async () => {
-    await game.console("inventory give tonic");
+    await game.give("tonic");
     await game.console("effects apply burden");
     await game.wait(5);
     await game.travel("south");
