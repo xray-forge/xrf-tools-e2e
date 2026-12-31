@@ -36,6 +36,7 @@ exports[`model import-xray should name the textures it did not find 2`] = `
     "checkedBanks": 0,
     "clipFiles": 0,
     "clips": 0,
+    "droppedDefinitions": [],
     "findings": [],
     "imported": 1,
     "importedBanks": 0,
@@ -99,6 +100,7 @@ exports[`model import-xray should refuse a motion bank when no model has the bon
     "checkedBanks": 1,
     "clipFiles": 0,
     "clips": 0,
+    "droppedDefinitions": [],
     "findings": [
       {
         "message": "Not found error: No model has all the bones the motions move, so nothing tells how they hang together. Name the root of one that has",
@@ -130,7 +132,7 @@ exports[`model import-xray should refuse to replace a model without force 1`] = 
 {
   "exitCode": 1,
   "stderr": [
-    "Error: IO error: <sandbox>/models already holds what this run writes (meshes/ogf/wpn_pm_lod.glb, meshes/ogf/wpn_pm_lod.ltx); force it to replace them",
+    "Error: IO error: <sandbox>/models already holds what this run writes (models/ogf/wpn_pm_lod.glb, definitions/models/ogf/wpn_pm_lod.ltx, definitions/models/ogf/wpn_pm_lod.rig.ltx); force it to replace them",
   ],
   "stdout": [
     "Workers: <workers> (auto)",
@@ -142,35 +144,45 @@ exports[`model import-xray should write nothing else 1`] = `
 [
   {
     "path": "imported.json",
-    "sha256": "3353312a772e1c4e9e7493de6d4ab57265f419efb245e09b5f05e3683293fb5f",
-    "size": 803,
+    "sha256": "cc661b358f2db8b626b126b07ee9eb52829b1b166b019b7afd6b645b2b455750",
+    "size": 833,
   },
   {
     "path": "lost.json",
-    "sha256": "34703bab2c2449ad1c489ac43c4b0de8a5d1a47aa3e9134272a2d74413ef3f8a",
-    "size": 1140,
+    "sha256": "f9db958f2f743e6982606b21245a8df91f5fe7ffa50d9d146367a40586c62ce3",
+    "size": 1170,
   },
   {
-    "path": "models/meshes/ogf/wpn_pm_lod.glb",
+    "path": "models/definitions/models/ogf/wpn_pm_lod.ltx",
+    "sha256": "25839c49c88b33265db5c37d7361428fa7317d399f94d178e56f8692912483fb",
+    "size": 183,
+  },
+  {
+    "path": "models/definitions/models/ogf/wpn_pm_lod.rig.ltx",
+    "sha256": "1f97c580892f01cf7c64cfebd481fca3cb440e4d0c15ec0b94996156a3c2459a",
+    "size": 73,
+  },
+  {
+    "path": "models/models/ogf/wpn_pm_lod.glb",
     "varies": true,
   },
   {
-    "path": "models/meshes/ogf/wpn_pm_lod.ltx",
-    "sha256": "1584fc356aa357c23c27511f009dbaf76bac6425d59f69f2df5fb5742c7ad7d9",
-    "size": 257,
+    "path": "texts/definitions/models/ogf/wpn_pm_lod.ltx",
+    "sha256": "0a3b366054bc3e1fd1a35aada91c43cc54a575d155c668b1994a22f7ce3574cd",
+    "size": 184,
   },
   {
-    "path": "texts/meshes/ogf/wpn_pm_lod.bin",
+    "path": "texts/definitions/models/ogf/wpn_pm_lod.rig.ltx",
+    "sha256": "1f97c580892f01cf7c64cfebd481fca3cb440e4d0c15ec0b94996156a3c2459a",
+    "size": 73,
+  },
+  {
+    "path": "texts/models/ogf/wpn_pm_lod.bin",
     "varies": true,
   },
   {
-    "path": "texts/meshes/ogf/wpn_pm_lod.gltf",
+    "path": "texts/models/ogf/wpn_pm_lod.gltf",
     "varies": true,
-  },
-  {
-    "path": "texts/meshes/ogf/wpn_pm_lod.ltx",
-    "sha256": "cb22e2f43ab24f198fa8472d12bea619d0450d347eae92b971e7f0a84017de25",
-    "size": 258,
   },
   {
     "path": "tree/meshes/first.ogf",
@@ -183,18 +195,28 @@ exports[`model import-xray should write nothing else 1`] = `
     "size": 7321,
   },
   {
-    "path": "twins/meshes/first.glb",
+    "path": "twins/definitions/models/first.ltx",
+    "sha256": "02bbecd788321f9cf819628a0e740b05511ca65ec2dcde6c932344f8fe171002",
+    "size": 147,
+  },
+  {
+    "path": "twins/definitions/models/first.rig.ltx",
+    "sha256": "eff72117bd169175c770bd3192557fcec7fa52ebc7d592d427e7815ee73962ce",
+    "size": 64,
+  },
+  {
+    "path": "twins/definitions/models/second.ltx",
+    "sha256": "e3da948aad85d676e3b739fd310f9db44abe47242893846b76062802a9a53433",
+    "size": 150,
+  },
+  {
+    "path": "twins/definitions/models/second.rig.ltx",
+    "sha256": "dc44cefcd04a8bf7dfeeb396a873c5aacadd517e93a77a09637d2309a7bab333",
+    "size": 65,
+  },
+  {
+    "path": "twins/models/first.glb",
     "varies": true,
-  },
-  {
-    "path": "twins/meshes/first.ltx",
-    "sha256": "7048966eca37dbffb2306006cfdba2edf700972aef47ddbf5c0a8482366d4ede",
-    "size": 212,
-  },
-  {
-    "path": "twins/meshes/second.ltx",
-    "sha256": "b33e1eff28314665eb3cbfa0f9ba2893c9e05b46a3db5a62bbc6f0a23cd6ea43",
-    "size": 216,
   },
 ]
 `;
@@ -213,17 +235,21 @@ exports[`model import-xray should write one file for two models of one shape 1`]
 }
 `;
 
-exports[`model import-xray should write the model's definitions beside it 1`] = `
+exports[`model import-xray should write the definitions of the model and of its rig under definitions/models 1`] = `
 [
   "[model.ogf.wpn_pm_lod]",
-  "source = meshes\\ogf\\wpn_pm_lod.glb",
+  "source = models\\ogf\\wpn_pm_lod.glb",
   "rig = ogf.wpn_pm_lod",
   "",
   "[model.ogf.wpn_pm_lod.provenance]",
   "created_by = \\\\YURIY\\YuriyN",
   "created = 2007-11-27",
   "edited = 2018-11-29",
-  "",
+]
+`;
+
+exports[`model import-xray should write the definitions of the model and of its rig under definitions/models 2`] = `
+[
   "[rig.ogf.wpn_pm_lod.bones]",
   "lod = { surface = default_object, mass = 10 }",
 ]

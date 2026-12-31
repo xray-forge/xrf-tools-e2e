@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`sound command help should keep each leaf command's help stable 1`] = `
+{
+  "import-xray": {
+    "exitCode": 0,
+    "stderr": [],
+    "stdout": [
+      "Copy X-Ray sounds, .ogg or the .wav of the SDK, and write the settings in their comments and .thm files as rules in .ltx files",
+      "",
+      "Usage: xrf-cli sound import-xray [OPTIONS] --dest <dest> <path>",
+      "",
+      "Arguments:",
+      "  <path>  Path to a game data tree or to its sounds directory",
+      "",
+      "Options:",
+      "  -d, --dest <dest>       Directory to write to. Sounds go under sounds/ and their rules under definitions/sounds/",
+      "  -s, --silent            Turn off logging",
+      "  -f, --force             Replace sounds that are already at the destination, and every .ltx file under definitions/sounds/ there, those written by hand too",
+      "  -v, --verbose           Turn on verbose logging",
+      "      --definitions-only  Write the rules without the sounds, for a tree whose sounds stay where they are",
+      "      --json              Write the run's JSON report to stdout and human output to stderr",
+      "  -j, --jobs <JOBS>       Number of parallel workers: 'auto', a count, or a share of the machine such as '50%' [default: auto]",
+      "      --report <PATH>     Write the run's JSON report to a file",
+      "  -h, --help              Print help",
+      "",
+      "Examples:",
+      "  Import the sounds of a game:",
+      "    xrf-cli sound import-xray ./gamedata --dest ./tree",
+      "  Write rules for the sounds of a tree into it, and copy nothing:",
+      "    xrf-cli sound import-xray ./gamedata --dest ./gamedata --definitions-only",
+      "  Import the sources of the SDK, and list what the settings do not hold:",
+      "    xrf-cli sound import-xray ./rawdata/sounds --dest ./tree --report ./sounds.json",
+    ],
+  },
+}
+`;

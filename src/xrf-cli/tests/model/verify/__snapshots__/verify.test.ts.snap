@@ -4,12 +4,12 @@ exports[`model verify should fail a model whose material names no texture 1`] = 
 {
   "exitCode": 3,
   "stderr": [
-    "meshes/ogf/wpn_pm_lod.glb: it has materials that are not named <texture>\\<shader>: Material___________.model",
+    "models/ogf/wpn_pm_lod.glb: wpn_pm_lod_mesh has a part of the material Material___________.model, which is not named <texture>\\<shader>",
     "Check failed: 1 finding(s)",
   ],
   "stdout": [
     "Workers: <workers> (auto)",
-    "Verifying models in <sandbox>/models/meshes/ogf/wpn_pm_lod.glb",
+    "Verifying models in <sandbox>/models/models/ogf/wpn_pm_lod.glb",
     "Checked 1 glTF file(s) with 0 clip(s), and the definitions of 1 model(s), in <duration>",
   ],
 }
@@ -39,10 +39,10 @@ exports[`model verify should fail a model whose material names no texture 2`] = 
         "duration": "<duration>",
         "findings": [
           {
-            "message": "it has materials that are not named <texture>\\<shader>: Material___________.model",
-            "ruleId": "model.unknown-material",
+            "message": "wpn_pm_lod_mesh has a part of the material Material___________.model, which is not named <texture>\\<shader>",
+            "ruleId": "model.refused",
             "severity": "failure",
-            "subject": "meshes/ogf/wpn_pm_lod.glb",
+            "subject": "models/ogf/wpn_pm_lod.glb",
           },
         ],
         "id": "models",
@@ -61,7 +61,7 @@ exports[`model verify should pass an imported model and warn of a texture that i
 {
   "exitCode": 0,
   "stderr": [
-    "meshes/ogf/wpn_pm_lod.glb: textures of its materials are not found: wpn\\wpn_pm",
+    "models/ogf/wpn_pm_lod.glb: textures of its materials are not found: wpn\\wpn_pm",
   ],
   "stdout": [
     "Workers: <workers> (auto)",
@@ -99,7 +99,7 @@ exports[`model verify should pass an imported model and warn of a texture that i
             "message": "textures of its materials are not found: wpn\\wpn_pm",
             "ruleId": "model.missing-texture",
             "severity": "warning",
-            "subject": "meshes/ogf/wpn_pm_lod.glb",
+            "subject": "models/ogf/wpn_pm_lod.glb",
           },
         ],
         "id": "models",

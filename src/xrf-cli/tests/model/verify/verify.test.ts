@@ -13,7 +13,7 @@ describe("model verify", () => {
   let empty: CliResult;
 
   beforeAll(() => {
-    const model: string = "models/meshes/ogf/wpn_pm_lod.glb";
+    const model: string = "models/models/ogf/wpn_pm_lod.glb";
 
     box.run("model import-xray", [gamedata("meshes/ogf/wpn_pm_lod.ogf"), "--dest", box.at("models")]);
     imported = box.run("model verify", [box.at("models"), "--report", box.at("imported.json")]);

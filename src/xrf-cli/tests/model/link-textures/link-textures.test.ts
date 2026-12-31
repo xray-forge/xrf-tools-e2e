@@ -10,7 +10,7 @@ describe("model link-textures", () => {
   let before: string;
 
   beforeAll(() => {
-    const model: string = box.at("models/meshes/ogf/wpn_pm_lod.glb");
+    const model: string = box.at("models/models/ogf/wpn_pm_lod.glb");
 
     box.run("model import-xray", [gamedata("meshes/ogf/wpn_pm_lod.ogf"), "--dest", box.at("models")]);
     before = sha(model);
@@ -20,6 +20,6 @@ describe("model link-textures", () => {
   it("should leave a model without pictures as it is", () => {
     expect(linked).toMatchSnapshot();
     expect(box.json("linked.json")).toMatchSnapshot();
-    expect(sha(box.at("models/meshes/ogf/wpn_pm_lod.glb"))).toBe(before);
+    expect(sha(box.at("models/models/ogf/wpn_pm_lod.glb"))).toBe(before);
   });
 });
