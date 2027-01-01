@@ -4,7 +4,7 @@ exports[`model verify should fail a model whose material names no texture 1`] = 
 {
   "exitCode": 3,
   "stderr": [
-    "models/ogf/wpn_pm_lod.glb: wpn_pm_lod_mesh has a part of the material Material___________.model, which is not named <texture>\\<shader>",
+    "models/ogf/wpn_pm_lod.glb: failure: wpn_pm_lod_mesh has a part of the material Material___________.model, which is not named <texture>\\<shader>",
     "Check failed: 1 finding(s)",
   ],
   "stdout": [
@@ -57,11 +57,27 @@ exports[`model verify should fail a model whose material names no texture 2`] = 
 }
 `;
 
+exports[`model verify should only warn of a definition file of another root that does not read 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [
+    "models/ogf/wpn_pm_lod.glb: warning: textures of its materials are not found: wpn\\wpn_pm",
+    "-: warning: what definitions say of each other was not checked, as these files do not read: <sandbox>/game/definitions/models/broken.ltx",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Verifying models in <sandbox>/models",
+    "Checked 1 glTF file(s) with 0 clip(s), and the definitions of 1 model(s), in <duration>",
+    "Model verification: passed",
+  ],
+}
+`;
+
 exports[`model verify should pass an imported model and warn of a texture that is not there 1`] = `
 {
   "exitCode": 0,
   "stderr": [
-    "models/ogf/wpn_pm_lod.glb: textures of its materials are not found: wpn\\wpn_pm",
+    "models/ogf/wpn_pm_lod.glb: warning: textures of its materials are not found: wpn\\wpn_pm",
   ],
   "stdout": [
     "Workers: <workers> (auto)",

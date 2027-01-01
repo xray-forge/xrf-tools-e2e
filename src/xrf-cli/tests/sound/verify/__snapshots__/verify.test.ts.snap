@@ -4,8 +4,8 @@ exports[`sound verify should fail a sound that does not decode and a definition 
 {
   "exitCode": 3,
   "stderr": [
-    "sounds/weapons/shot.ogg: Invalid error: Failed to read sound from memory: Could not read Vorbis comment packet: I/O error",
-    "definitions/sounds/weapons.ltx:2: [sound.reload] files: sounds\\weapons\\reload.ogg is not there",
+    "sounds/weapons/shot.ogg: failure: Invalid error: Failed to read sound from memory: Could not read Vorbis comment packet: I/O error",
+    "definitions/sounds/weapons.ltx:2: failure: [sound.reload] files: sounds\\weapons\\reload.ogg is not there",
     "Check failed: 2 finding(s)",
   ],
   "stdout": [
@@ -68,7 +68,7 @@ exports[`sound verify should find the sounds of a mod in a further root 1`] = `
 {
   "exitCode": 3,
   "stderr": [
-    "definitions/sounds/mod.ltx:2: [sound.mod_shot] files: sounds\\weapons\\shot.ogg is not there",
+    "definitions/sounds/mod.ltx:2: failure: [sound.mod_shot] files: sounds\\weapons\\shot.ogg is not there",
     "Check failed: 1 finding(s)",
   ],
   "stdout": [

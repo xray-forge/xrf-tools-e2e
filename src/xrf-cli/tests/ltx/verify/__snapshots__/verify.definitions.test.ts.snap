@@ -31,10 +31,9 @@ exports[`ltx verify --schemas should report every mistake at its file and line 1
     "<sandbox>/broken/weapons.ltx:2: failure: [weapon.wpn_ak74] magazine_size: is 0, and takes a number from 1",
     "<sandbox>/broken/weapons.ltx:3: failure: [weapon.wpn_ak74] scope: nothing declares [scope.pso_2]",
     "<sandbox>/broken/weapons.ltx:4: warning: [weapon.wpn_ak74] colour: nothing reads it",
-    "<sandbox>/broken/weapons.ltx:5: failure: [weapon.wpn_ak74] fire.rate: is missing",
     "<sandbox>/broken/weapons.ltx:5: failure: [weapon.wpn_ak74] fire.modes: 'burst' is none of single, automatic",
+    "<sandbox>/broken/weapons.ltx:5: failure: [weapon.wpn_ak74] fire.rate: is missing",
     "<sandbox>/broken/weapons.ltx:7: failure: [grenade.f1]: no schema governs the kind 'grenade'",
-    "Check 'definitions' is failed with 6 finding(s)",
     "Check failed: 6 finding(s)",
   ],
   "stdout": [

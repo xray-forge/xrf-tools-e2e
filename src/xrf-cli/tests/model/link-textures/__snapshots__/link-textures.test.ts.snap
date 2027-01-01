@@ -41,3 +41,16 @@ exports[`model link-textures should leave a model without pictures as it is 2`] 
   },
 }
 `;
+
+exports[`model link-textures should name the texture in place of its copy, and tell that the copy is not used any more 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "models/ogf/wpn_pm_lod.gltf: 1 picture(s) replaced, 0 B smaller",
+    "models/ogf/wpn_pm_lod.gltf: it does not name these files beside it any more: copy.png",
+    "Changed 1 of 1 model(s) in <sandbox>/texts: 1 picture(s) replaced, 0 B smaller",
+  ],
+}
+`;
