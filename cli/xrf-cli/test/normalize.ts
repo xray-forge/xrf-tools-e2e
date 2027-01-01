@@ -5,8 +5,12 @@ const ANSI_PATTERN = /\u001b\[[0-9;]*m/g;
 
 /**
  * Durations printed with their unit, such as `130ms` or `0 sec`.
+ *
+ * @remarks
+ * A map's scale (`0.01 m a pixel`) and its heights (`heights -1.0 to 2.5 m`) are metres, not minutes, and stay.
  */
-const DURATION_PATTERN = /\b\d+(\.\d+)?\s?(ms|milliseconds|seconds|secs|sec|minutes|mins|min|hours|s|m|h)\b/gi;
+const DURATION_PATTERN =
+  /(?<!\bheights \S+ to \S*)\b\d+(\.\d+)?\s?(ms|milliseconds|seconds|secs|sec|minutes|mins|min|hours|s|m|h)\b(?! a pixel\b)/gi;
 
 /**
  * The resolved width a command states before it starts, on the commands that let a caller change it.

@@ -1,0 +1,179 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`level render-map dry run should fail with the reason of the only level 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Failed to read 'level' of level 'levels\\broken': Invalid error: Chunk 0x20746f6e at position 8 declares 1701584993 bytes, 3 remain before source end 11",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map dry run should plan every level with geometry at one scale and report the one that fails 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "level",
+    "render-map",
+  ],
+  "duration": "<duration>",
+  "error": "Invalid error: 1 of 3 maps were not made",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 1,
+  "result": {
+    "failed": [
+      {
+        "level": "broken",
+        "reason": "Invalid error: Failed to read 'level' of level 'levels\\broken': Invalid error: Chunk 0x20746f6e at position 8 declares 1701584993 bytes, 3 remain before source end 11",
+      },
+    ],
+    "isDryRun": true,
+    "maps": [
+      {
+        "area": {
+          "maxX": 6,
+          "maxZ": 6,
+          "minX": -6,
+          "minZ": -6,
+        },
+        "bottom": -0.0010000000474974513,
+        "destination": "<sandbox>/maps/map_chain.png",
+        "height": 120,
+        "level": "chain",
+        "metresPerPixel": 0.1,
+        "supersampling": 2,
+        "tiles": 1,
+        "top": 1.0010000467300415,
+        "weather": null,
+        "width": 120,
+      },
+      {
+        "area": {
+          "maxX": 8,
+          "maxZ": 4,
+          "minX": -8,
+          "minZ": -4,
+        },
+        "bottom": -0.0010000000474974513,
+        "destination": "<sandbox>/maps/map_of_another_name.png",
+        "height": 80,
+        "level": "placed",
+        "metresPerPixel": 0.1,
+        "supersampling": 2,
+        "tiles": 1,
+        "top": 1.0010000467300415,
+        "weather": null,
+        "width": 160,
+      },
+    ],
+  },
+}
+`;
+
+exports[`level render-map dry run should plan every level with geometry at one scale and report the one that fails 2`] = `
+[
+  "Workers: <workers> (auto)",
+  "Left out unbuilt, which has no geometry",
+  "No map of broken: Invalid error: Failed to read 'level' of level 'levels\\broken': Invalid error: Chunk 0x20746f6e at position 8 declares 1701584993 bytes, 3 remain before source end 11",
+  "Map of chain: 120x120 pixels in 1 tiles, 0.10 m a pixel, from -6,-6 to 6,6, heights -0.0 to 1.0 m, weather none",
+  "Would write <sandbox>/maps/map_chain.png",
+  "Map of placed: 160x80 pixels in 1 tiles, 0.10 m a pixel, from -8,-4 to 8,4, heights -0.0 to 1.0 m, weather none",
+  "Would write <sandbox>/maps/map_of_another_name.png",
+  "Error: Invalid error: 1 of 3 maps were not made",
+]
+`;
+
+exports[`level render-map dry run should print the size, the area and the file of each map 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Map of chain: 2048x2048 pixels in 1 tiles, 0.01 m a pixel, from -6,-6 to 6,6, heights -0.0 to 1.0 m, weather none",
+    "Would write <sandbox>/maps/map_chain.png",
+    "Map of placed: 2048x1024 pixels in 1 tiles, 0.01 m a pixel, from -8,-4 to 8,4, heights -0.0 to 1.0 m, weather none",
+    "Would write <sandbox>/maps/map_of_another_name.png",
+  ],
+}
+`;
+
+exports[`level render-map dry run should refuse a weather the game lacks 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: There is no weather cycle 'storm'",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map dry run should report a map of the size its format takes, with its annotations 1`] = `
+{
+  "build": {
+    "commit": "<build>",
+    "isDirty": "<build>",
+    "kind": "<build>",
+    "profile": "<build>",
+    "version": "<build>",
+  },
+  "command": [
+    "level",
+    "render-map",
+  ],
+  "duration": "<duration>",
+  "execution": {
+    "workers": "<workers>",
+  },
+  "exitCode": 0,
+  "result": {
+    "failed": [],
+    "isDryRun": true,
+    "maps": [
+      {
+        "annotations": "<sandbox>/maps/map_of_another_name.svg",
+        "area": {
+          "maxX": 8,
+          "maxZ": 4,
+          "minX": -8,
+          "minZ": -4,
+        },
+        "bottom": -1,
+        "destination": "<sandbox>/maps/map_of_another_name.dds",
+        "height": 52,
+        "level": "placed",
+        "metresPerPixel": 0.16,
+        "supersampling": 2,
+        "tiles": 1,
+        "top": 1,
+        "weather": null,
+        "width": 100,
+      },
+    ],
+  },
+}
+`;
+
+exports[`level render-map dry run should take the area of the geometry in place of the one the level places 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Map of placed: 2048x2048 pixels in 1 tiles, 0.01 m a pixel, from -6.001,-6.001 to 6.001,6.001, heights -0.0 to 1.0 m, weather none",
+    "Would write <sandbox>/maps/map_of_another_name.png",
+  ],
+}
+`;

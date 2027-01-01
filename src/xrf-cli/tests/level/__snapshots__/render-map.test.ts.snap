@@ -30,7 +30,7 @@ exports[`level render-map should plan the map of the asked size and area without
   "stderr": [],
   "stdout": [
     "Workers: <workers> (auto)",
-    "Map of chain: 512x512 pixels in 1 tiles, <duration> a pixel, from -6,-6 to 6,6, heights -0.0 to <duration>, weather none",
+    "Map of chain: 512x512 pixels in 1 tiles, 0.02 m a pixel, from -6,-6 to 6,6, heights -0.0 to 1.0 m, weather none",
     "Would write <sandbox>/maps/map_chain.png",
   ],
 }

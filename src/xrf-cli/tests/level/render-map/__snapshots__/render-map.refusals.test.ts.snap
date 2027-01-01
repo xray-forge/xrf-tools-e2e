@@ -1,0 +1,343 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`level render-map refusals should ask for the levels to draw 1`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: the following required arguments were not provided:",
+    "  <--level <level>|--all-levels>",
+    "",
+    "Usage: xrf-cli level render-map --dest <dest> --source <source> <--level <level>|--all-levels> <path>...",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`level render-map refusals should ask for the levels to draw 2`] = `
+{
+  "exitCode": 2,
+  "stderr": [
+    "error: the argument '--level <level>' cannot be used with '--all-levels'",
+    "",
+    "Usage: xrf-cli level render-map --dest <dest> --source <source> <--level <level>|--all-levels> <path>...",
+    "",
+    "For more information, try '--help'.",
+  ],
+  "stdout": [],
+}
+`;
+
+exports[`level render-map refusals should name the levels there are for one there is not 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: There is no level 'missing'. The given roots have bare, copied, flat, original, unbuilt",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse a destination that is a file 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: <sandbox>/maps/map_bare.png is a file, not a directory",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse a level without geometry 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Level 'unbuilt' has no geometry to map",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse a scale or a supersampling too large for the map 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Level original has no such map: Invalid error: A level map's longer side is 1 to 16384 pixels, not 200000",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse a scale or a supersampling too large for the map 2`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: A level map of 2048 pixels is supersampled one of [1, 2] times, not 4",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse an area the level does not place, and one that covers nothing 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: The level.ltx of bare places no map, so its area is --area level-geometry or a --rect",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse an area the level does not place, and one that covers nothing 2`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: Failed to read 'level.ltx' of level 'levels\\flat': Invalid error: [level_map] bound_rect: Invalid error: A level map's area spans no ground: 10, 10, -10, -10",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse heights with nothing between them 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: --top 0 is not above --bottom 10",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse the arguments --annotate houses 1`] = `
+[
+  "error: invalid value 'houses' for '--annotate <annotate>'",
+  "  [possible values: props, items, weapons, lamps, actor-start, stalkers, creatures, traders, squads, smart-terrains, restrictors, anomalies, level-changers, ladders, smart-covers, patrols, graph-points, static-particles, static-sounds, sound-environments, fog-volumes, weather-modifiers, respawn-points, lights]",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --annotations over 1`] = `
+[
+  "error: the following required arguments were not provided:",
+  "  --annotate <annotate>",
+  "",
+  "Usage: xrf-cli level render-map --dest <dest> --annotate <annotate> --source <source> --annotations <annotations> <--level <level>|--all-levels> <path>...",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --backdrop blue 1`] = `
+[
+  "error: invalid value 'blue' for '--backdrop <RRGGBB>': expected six hex digits, such as 20262b, not 'blue'",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --console r__gamma 1`] = `
+[
+  "error: invalid value 'r__gamma' for '--console <COMMAND>': Invalid error: 'r__gamma' is not one lighting, exposure or colour command with a value in its range",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --format jpg 1`] = `
+[
+  "error: invalid value 'jpg' for '--format <format>'",
+  "  [possible values: png, dds, tga]",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --label 1`] = `
+[
+  "error: the following required arguments were not provided:",
+  "  --annotate <annotate>",
+  "",
+  "Usage: xrf-cli level render-map --dest <dest> --annotate <annotate> --source <source> --label <--level <level>|--all-levels> <path>...",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --rect 0,0,10 1`] = `
+[
+  "error: invalid value '0,0,10' for '--rect <MIN_X,MIN_Z,MAX_X,MAX_Z>': expected four numbers, not 3",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --rect 100,100,-100,-100 1`] = `
+[
+  "error: invalid value '100,100,-100,-100' for '--rect <MIN_X,MIN_Z,MAX_X,MAX_Z>': Invalid error: A level map's area spans no ground: 100, 100, -100, -100",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --size 0 1`] = `
+[
+  "error: invalid value '0' for '--size <size>': 0 is not in 1..=16384",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --size 1024 --pixels-per-metre 1 1`] = `
+[
+  "error: the argument '--size <size>' cannot be used with '--pixels-per-metre <pixels-per-metre>'",
+  "",
+  "Usage: xrf-cli level render-map --dest <dest> --source <source> --size <size> <--level <level>|--all-levels> <path>...",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --size 20000 1`] = `
+[
+  "error: invalid value '20000' for '--size <size>': 20000 is not in 1..=16384",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse the arguments --time 24:00 1`] = `
+[
+  "error: invalid value '24:00' for '--time <HH:MM>': expected hours and minutes, from 00:00 to 23:59",
+  "",
+  "For more information, try '--help'.",
+]
+`;
+
+exports[`level render-map refusals should refuse to replace a map, or its annotations alone, in a dry run too 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/maps already holds what this run writes (map_bare.png); force it to replace them",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse to replace a map, or its annotations alone, in a dry run too 2`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/maps already holds what this run writes (map_original.svg); force it to replace them",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should refuse two levels whose maps have one file 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Invalid error: The maps of original and copied have the same file map_original.png, so each needs a run with its own --dest",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map refusals should write nothing 1`] = `
+[
+  {
+    "path": "gamedata/levels/bare/level",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/bare/level.geom",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/copied/level",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/copied/level.geom",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/copied/level.ltx",
+    "sha256": "be8d7d84e165622fafb838f710979ef0cdb937f5303d17cb5a4847887f065366",
+    "size": 71,
+  },
+  {
+    "path": "gamedata/levels/flat/level",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/flat/level.geom",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/flat/level.ltx",
+    "sha256": "52244412a77f3f99e60e08bea75fd3422c772ec101ed441a179ffc19c0bcba51",
+    "size": 65,
+  },
+  {
+    "path": "gamedata/levels/original/level",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/original/level.geom",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "gamedata/levels/original/level.ltx",
+    "sha256": "be8d7d84e165622fafb838f710979ef0cdb937f5303d17cb5a4847887f065366",
+    "size": 71,
+  },
+  {
+    "path": "gamedata/levels/unbuilt/level",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+  },
+  {
+    "path": "maps/map_bare.png",
+    "sha256": "f9d536e22bb80e7b5d230e94c18e23103e4794c6e518043de44c7057b1487c83",
+    "size": 19,
+  },
+  {
+    "path": "maps/map_original.svg",
+    "sha256": "1e57ea830dfac0d81cb4d5a3fa56f6b08a8e68a6f7c264eecc51bd0f848e54a4",
+    "size": 25,
+  },
+]
+`;
