@@ -16,6 +16,7 @@ describe("level render-map dry run", () => {
   const box = new Sandbox(__filename);
 
   let plain: CliResult;
+  let rectangle: CliResult;
   let geometry: CliResult;
   let annotated: CliResult;
   let annotatedOver: CliResult;
@@ -77,6 +78,7 @@ describe("level render-map dry run", () => {
     before = box.manifest();
 
     plain = plan(["--level", "chain", "--level", "placed"]);
+    rectangle = plan(["--level", "CHAIN", "--rect", "-4,-2,4,2", "--size", "512"]);
     geometry = plan(["--level", "placed", "--area", "level-geometry"]);
     annotated = plan(["--level", "chain", "--annotate", "actor-start", "--annotate", "graph-points", "--label"]);
     annotatedOver = plan(["--level", "chain", "--annotate", "actor-start", "--annotations", "over"]);
@@ -103,6 +105,10 @@ describe("level render-map dry run", () => {
 
   it("should print the size, the area and the file of each map", () => {
     expect(plain).toMatchSnapshot();
+  });
+
+  it("should take the asked area and size, and a level named in any case", () => {
+    expect(rectangle).toMatchSnapshot();
   });
 
   it("should take the area of the geometry in place of the one the level places", () => {

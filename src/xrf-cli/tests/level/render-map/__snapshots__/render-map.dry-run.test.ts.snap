@@ -177,3 +177,15 @@ exports[`level render-map dry run should take the area of the geometry in place 
   ],
 }
 `;
+
+exports[`level render-map dry run should take the asked area and size, and a level named in any case 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Map of chain: 512x256 pixels in 1 tiles, 0.02 m a pixel, from -4,-2 to 4,2, heights -0.0 to 1.0 m, weather none",
+    "Would write <sandbox>/maps/map_chain.png",
+  ],
+}
+`;
