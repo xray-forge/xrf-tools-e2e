@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`level render-map should keep an existing map unless forced 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: IO error: <sandbox>/existing already holds what this run writes (map_chain.png); force it to replace them",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map should list the levels there are when none has the name 1`] = `
+{
+  "exitCode": 1,
+  "stderr": [
+    "Error: Not found error: There is no level 'zaton'. The given roots have chain",
+  ],
+  "stdout": [
+    "Workers: <workers> (auto)",
+  ],
+}
+`;
+
+exports[`level render-map should plan the map of the asked size and area without writing it 1`] = `
+{
+  "exitCode": 0,
+  "stderr": [],
+  "stdout": [
+    "Workers: <workers> (auto)",
+    "Map of chain: 512x512 pixels in 1 tiles, <duration> a pixel, from -6,-6 to 6,6, heights -0.0 to <duration>, weather none",
+    "Would write <sandbox>/maps/map_chain.png",
+  ],
+}
+`;
+
+exports[`level render-map should plan the map of the asked size and area without writing it 2`] = `
+{
+  "failed": [],
+  "isDryRun": true,
+  "maps": [
+    {
+      "area": {
+        "maxX": 6,
+        "maxZ": 6,
+        "minX": -6,
+        "minZ": -6,
+      },
+      "bottom": -0.0010000000474974513,
+      "destination": Any<String>,
+      "height": 512,
+      "level": "chain",
+      "metresPerPixel": 0.0234375,
+      "supersampling": 2,
+      "tiles": 1,
+      "top": 1.0010000467300415,
+      "weather": null,
+      "width": 512,
+    },
+  ],
+}
+`;
