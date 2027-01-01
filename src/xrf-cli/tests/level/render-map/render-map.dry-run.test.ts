@@ -20,6 +20,8 @@ describe("level render-map dry run", () => {
   let geometry: CliResult;
   let annotated: CliResult;
   let annotatedOver: CliResult;
+  let unreadable: CliResult;
+  let unconcerned: CliResult;
   let forced: CliResult;
   let report: CliResult;
   let every: CliResult;
@@ -71,6 +73,7 @@ describe("level render-map dry run", () => {
       "gamedata/levels/placed/level.ltx",
       "[level_map]\nbound_rect = -8, -4, 8, 4\ntexture = map\\map_of_another_name\n"
     );
+    box.write("gamedata/levels/placed/level.fog_vol", "no fog");
     box.write("gamedata/levels/broken/level", "not a level");
     box.write("gamedata/levels/broken/level.geom", "");
     box.write("gamedata/levels/unbuilt/level", "");
@@ -82,6 +85,8 @@ describe("level render-map dry run", () => {
     geometry = plan(["--level", "placed", "--area", "level-geometry"]);
     annotated = plan(["--level", "chain", "--annotate", "actor-start", "--annotate", "graph-points", "--label"]);
     annotatedOver = plan(["--level", "chain", "--annotate", "actor-start", "--annotations", "over"]);
+    unreadable = plan(["--level", "placed", "--annotate", "fog-volumes", "--json"]);
+    unconcerned = plan(["--level", "placed", "--annotate", "actor-start", "--json"]);
     forced = plan(["--level", "chain", "--force"], 0, "drawn");
     report = plan([
       "--level",
@@ -118,6 +123,15 @@ describe("level render-map dry run", () => {
   it("should name the annotations beside the map, and none drawn into it", () => {
     expect(annotated.stdout.at(-1)).toBe("Would write <sandbox>/maps/map_chain.png and <sandbox>/maps/map_chain.svg");
     expect(annotatedOver.stdout.at(-1)).toBe("Would write <sandbox>/maps/map_chain.png");
+  });
+
+  it("should tell of a file that does not read when its objects are asked for", () => {
+    expect(envelopeOf(unreadable).result).toMatchObject({
+      maps: [{ level: "placed", unreadable: [{ name: "level.fog_vol" }] }],
+    });
+    expect(unreadable.stderr.join("\n")).toContain("The map of placed lacks some marks");
+    expect(unconcerned.stderr.join("\n")).not.toContain("lacks some marks");
+    expect(JSON.stringify(envelopeOf(unconcerned))).not.toContain("unreadable");
   });
 
   it("should plan over a map there is when forced", () => {
